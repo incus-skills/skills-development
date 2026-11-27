@@ -1,0 +1,3 @@
+[submodule "oe-skills"]
+	path = oe-skills
+	url = https://github.com/incus-skills/oe-skills.git
