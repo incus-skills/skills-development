@@ -98,27 +98,26 @@ The README now expresses a broader conceptual position than the operational proc
 
 No export parser or adapter has been implemented or operationally validated. No actual session export has yet been used here to validate the proposed chunking/import representation. Do not claim otherwise.
 
-## 4. Outstanding pull requests in this repository
+## 4. Pull-request state and policy dependency
 
-Checked on 2026-12-06. The repository search returned two open pull requests:
+At the original checkpoint on 2026-12-06, the repository had two open pull requests:
 
-| PR | Title | Current relevance |
+| PR | Title | Checkpoint relevance |
 |---|---|---|
-| [#6](https://github.com/incus-skills/skills-development/pull/6) | Add session thread mining skill | Current working PR. Contains the skill and the conceptual README/index updates from this continuation. |
-| [#5](https://github.com/incus-skills/skills-development/pull/5) | Clarify semantic compression in diagram labels | Separate diagram-policy change. Its description says the policy revision is updated to 2.3 and the diagram-policy skill compatibility declaration is aligned. |
+| [#6](https://github.com/incus-skills/skills-development/pull/6) | Add session thread mining skill | Current working PR containing this skill and its conceptual README/index updates. |
+| [#5](https://github.com/incus-skills/skills-development/pull/5) | Clarify semantic compression in diagram labels | Separate change to the canonical diagram policy and portable diagram-policy skill. |
 
-### Dependency to resolve
+### Dependency resolution
 
-The current `session-thread-mining/SKILL.md` declares diagram policy revision **2.2**. PR #5 proposes revision **2.3**. PR #5 is still open at this checkpoint, so do not assume its proposed revision is already the canonical merged policy.
+PR #5 was subsequently merged into `master` using squash merge on 2026-12-06:
 
-When resuming:
+- Merge commit: `2b6a325cb50251a031157b88323be69d8f0e59cc`
+- Canonical diagram policy revision: `2.3`
+- The Session Thread Mining skill's policy compatibility declaration has been updated from `2.2` to `2.3` on the PR #6 branch.
 
-1. Check the current state and outcome of PR #5.
-2. Inspect the canonical policy and diagram-policy skill at the resulting authoritative revision.
-3. If revision 2.3 becomes authoritative, update Session Thread Mining's compatibility declaration and verify any affected diagram requirements.
-4. If PR #5 changes, closes, or is superseded, establish the actual governing policy revision rather than relying on this trace.
+The compatibility dependency is therefore resolved at the policy level. The remaining merge work is to verify PR #6 against the updated base branch, review the final diff and available checks, and confirm its mergeability.
 
-This is a real outstanding compatibility dependency, not merely administrative PR bookkeeping.
+At the time of this continuation update, no GitHub Actions workflow runs or commit status checks were returned for the PR #5 or PR #6 head commits. This records the absence of reported checks, not a successful test result.
 
 ## 5. Next consideration
 
@@ -157,7 +156,7 @@ A subsequent session should:
 
 1. Read this trace and the linked `session-thread-mining/README.md` first.
 2. Inspect the current `session-thread-mining/SKILL.md`, rather than assuming it has already incorporated the expanded C role.
-3. Check the live state of PRs #5 and #6 and the governing diagram-policy revision.
+3. Check the live state of PR #6 and verify the governing diagram-policy revision is 2.3. PR #5 has been merged as recorded in Section 4.
 4. Resume with Section 5, **Next consideration**.
 5. Preserve the distinctions in Section 2 and update this trace only when repository state or the investigation's position materially changes.
 
@@ -165,4 +164,4 @@ Do not rename the skill at this point. Do not claim parser implementation, cross
 
 ## 8. Continuity statement
 
-> Continue by examining how the operational Session Thread Mining procedure can make the reconstructed, provenance-bearing source representation available to C for further AI interpretation. C must be able to expose insufficiencies and infer candidate responses while preserving the distinction between source-supported reconstruction, inferred supplementation, and unresolved insufficiency. Resolve the outstanding diagram-policy compatibility dependency, then test the resulting method against an actual session source before making broader claims.
+> Continue by examining how the operational Session Thread Mining procedure can make the reconstructed, provenance-bearing source representation available to C for further AI interpretation. C must be able to expose insufficiencies and infer candidate responses while preserving the distinction between source-supported reconstruction, inferred supplementation, and unresolved insufficiency. The diagram-policy compatibility dependency has been resolved by PR #5 and the Session Thread Mining declaration has been aligned to revision 2.3. Continue with the procedural investigation, then test the resulting method against an actual session source before making broader claims.
