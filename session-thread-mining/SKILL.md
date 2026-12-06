@@ -495,33 +495,21 @@ This diagram describes the operational procedure. The observer analyses and thei
 
 ```mermaid
 flowchart TD
-    A["Receive session source"] --> B["Inspect representation and available structure"]
-    B --> C{"Tree relationships available?"}
-    C -->|Yes| D["Index messages, ancestry, and branches"]
-    C -->|No| E["Index linear messages and ordering"]
-    D --> F["Record source limitations"]
-    E --> F
-    F --> G["Select observation point and anchor, if applicable"]
-    G --> H["Select traversal scope and direction"]
-    H --> I{"Which observer position is requested?"}
-    I -->|Reconstructive| J["Perform reconstructive analysis"]
-    I -->|Intentional| K["Perform intentional analysis"]
-    I -->|Both| L["Perform both analyses independently"]
-    J --> M["Record chunks, A-B-C relations, and provenance"]
-    K --> M
-    L --> M
-    M --> N{"Further traversal or reinterpretation needed?"}
-    N -->|Yes| G
-    N -->|No| O["Preserve independent findings"]
-    O --> P{"Both observers completed?"}
-    P -->|Yes| Q["Reconcile without erasing differences"]
-    P -->|No| R["Retain single-observer result"]
-    Q --> S["Validate coverage and reconstructability"]
-    R --> S
-    S --> T{"Validation sufficient for claimed scope?"}
-    T -->|No| U["Record gaps and target further analysis"]
-    U --> G
-    T -->|Yes| V["Publish artifacts and limitations"]
+    A["Receive session source"] --> B["Inspect linear or tree structure and record limitations"]
+    B --> C["Select observation point and end anchor, if applicable"]
+    C --> D["Select traversal and observer position"]
+    D --> E["Analyse chunks and record A-B-C relationships"]
+    E --> F{"Further traversal or reinterpretation needed?"}
+    F -->|Yes| C
+    F -->|No| G["Preserve observer findings separately"]
+    G --> H{"Both observer positions completed?"}
+    H -->|Yes| I["Reconcile without erasing differences"]
+    H -->|No| J["Retain single-observer result"]
+    I --> K["Validate provenance, coverage, and reconstructability"]
+    J --> K
+    K --> L{"Validation sufficient for claimed scope?"}
+    L -->|No| C
+    L -->|Yes| M["Publish artifacts and limitations"]
 ```
 
 ### 9.1 Analysis lifecycle
