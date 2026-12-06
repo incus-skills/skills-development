@@ -4,7 +4,7 @@ description: Extracts, chunks, and analyses AI conversation sessions while prese
 version: "1.0.0"
 metadata:
   version: "1.0.0"
-  policy_revision: "2.2"
+  policy_revision: "2.3"
 ---
 
 # Session Thread Mining
@@ -660,7 +660,7 @@ All diagrams in this skill and its derivative artifacts must use Mermaid and com
 
 This skill does not reproduce the policy as a second normative source. The canonical policy governs diagram type selection, explicit decisions and cycles, edge semantics, node labels, boundaries, semantic styling, source preservation, independent semantic validation, and meaning-preserving edits.
 
-**Policy compatibility gate:** this skill declares diagram policy revision `2.2`. Before diagram work, inspect the governing policy and verify its revision. If the policy is missing or unreadable, stop the affected diagram operation and report compatibility as unverified. If the skill is behind the policy, stop until updated. If the skill declares a later revision than the available policy, verify the authoritative policy distribution. If policy and skill conflict, identify the provisions and impact, then stop the affected operation until an authorized resolution is recorded. Missing policy does not mean absence of constraints.
+**Policy compatibility gate:** this skill declares diagram policy revision `2.3`. Before diagram work, inspect the governing policy and verify its revision. If the policy is missing or unreadable, stop the affected diagram operation and report compatibility as unverified. If the skill is behind the policy, stop until updated. If the skill declares a later revision than the available policy, verify the authoritative policy distribution. If policy and skill conflict, identify the provisions and impact, then stop the affected operation until an authorized resolution is recorded. Missing policy does not mean absence of constraints.
 
 Successful Mermaid parsing or rendering is not semantic validation. Compare the diagrams with an independently established intended structure. Do not use the diagram being tested as the sole source of its own intended meaning.
 
