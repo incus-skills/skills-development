@@ -126,6 +126,8 @@ The current skill therefore remains named **Session Thread Mining**. That name i
 
 The operational procedure is in [SKILL.md](SKILL.md). It specifies source inspection, observation-point selection, traversal, chunk formation, independent observer analysis, A–B–C recording, reconciliation, validation, and artifact expectations.
 
+The current repository position and next work are recorded in [CONTINUATION.md](CONTINUATION.md). Resume from that trace rather than assuming that the expanded conceptual position has already been incorporated into the operational procedure.
+
 The parser or adapter for a particular export format remains open until an actual export is inspected. A parser can expose source structure; it cannot by itself establish the meaning of that structure, guarantee reconstructive sufficiency, or validate AI interpretation.
 
 The governing diagram requirements are maintained separately in the repository's [canonical diagram policy](../diagram-policy/POLICY.md).
