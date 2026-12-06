@@ -17,8 +17,9 @@ metadata:
 4. Form stable, provenance-preserving chunks without confusing source boundaries with observation boundaries.
 5. Analyse interactional relationships and accumulate observer interpretations without substituting them for source evidence.
 6. Complete independent observer analyses before reconciliation.
-7. Validate provenance, coverage, uncertainty, and reconstructability.
-8. Publish the analysis artifacts with their limitations and unresolved matters.
+7. Where further AI interpretation is in scope, make a scoped, provenance-bearing import available to C; keep insufficiencies and inferred supplementation separately attributable.
+8. Validate provenance, coverage, uncertainty, and reconstructability.
+9. Publish the analysis artifacts with their limitations and unresolved matters.
 
 Do not treat a linear export as a complete conversation tree, a chunk as a summary, or a final outcome as proof of historical intention.
 
@@ -61,6 +62,9 @@ This is not a generic conversation summariser. Its preservation target is the ev
 | Correction is evidence | Treat corrections as evidence of requirements, constraints, or interpretive failures, without assuming historical intent. |
 | Uncertainty is preserved | Do not turn inference into historical fact. |
 | Reconstructability is the preservation target | Preserve the information needed to repeat or challenge the analysis. |
+| Interpretation does not rewrite the source | Keep source-supported reconstruction, AI-inferred supplementation, and unresolved insufficiency separately attributable. |
+| Import preserves provenance | Make selected source references, relationships, observer findings, and limitations available together; do not turn an import package into new source evidence. |
+| Inference remains challengeable | Link each candidate supplementation to the insufficiency it addresses, its reasoning, assumptions, and validation needs. |
 
 ## 2. Source representations and terminology
 
@@ -427,6 +431,13 @@ Apply this interactional record within each selected observer position. Do not c
 
 Not every source message has a neat one-to-one A/B pairing. Preserve the actual interactional relationships and record ambiguity rather than forcing a pairing.
 
+C has two related but distinct aspects that must not be collapsed:
+
+- **C interpretation record:** an attributable observer interpretation of the relationship between A and B, produced from a stated observer position and linked to evidence, rationale, and uncertainty.
+- **C interpretive space:** the AI-facing context in which reconstructed source material, relevant relationships, observer interpretations, and identified insufficiencies can be considered together to support further interpretation.
+
+The C interpretation record is not itself the entire interpretive space. Nor is the interpretive space a new source or an additional historical participant. The reconstructive and intentional observers may each produce distinct C records. Those records can be made available within an interpretive space without first reconciling them or erasing their separate provenance.
+
 ### 7.6 Accumulation and reinterpretation
 
 C observations accumulate across the selected chunks and traversal paths. Later observations may expose relationships, tensions, or implications that require earlier C interpretations to be reconsidered.
@@ -441,6 +452,74 @@ Where an end-definition anchor is used, revisit it from the accumulated observer
 - what is inferred only from the accumulated observer position.
 
 Do not project the accumulated interpretation back into the source as if it had been explicit there.
+
+### 7.7 Importing reconstructed material into C interpretive space
+
+Where the requested work extends beyond source reconstruction, make a scoped import of the relevant reconstructed material available for further AI interpretation. This is an optional extension of the analysis, not a mandatory stage in every mining operation and not a replacement for the independent observer analyses.
+
+The import should make the following available, by reference where possible:
+
+- source identity and the source representation's known limitations;
+- stable chunk identities and original source locations;
+- relevant message, parent, reply, branch, and cross-chunk context relationships where available;
+- the observation point, traversal path, and question that define the current scope;
+- reconstructive and intentional observer findings, kept separately attributable;
+- A–B–C records, with each C interpretation linked to its observer position;
+- coverage information, ambiguity, provenance gaps, and known insufficiencies;
+- any prior candidate supplementations and their current evidential status, without presenting them as source facts.
+
+The import is a selection for a stated interpretive purpose, not an assertion that the selected material is complete. Record what was included, excluded, or unavailable and why. Prefer references to stable source and analysis artifacts over detached copying. If content must be copied into the interpretive context, retain its source identity and location.
+
+Do not assume a particular serialization, schema, context-window strategy, or tool interface at this stage. Determine what representation is adequate from the actual source and the interpretive task. A technically successful import does not establish that the relationships needed for interpretation have been preserved.
+
+### 7.8 Identifying and recording insufficiency
+
+C may expose a limitation that prevents the requested reconstruction or interpretation from being adequately supported. Record the insufficiency explicitly rather than silently filling it.
+
+An insufficiency may concern a missing or ambiguous:
+
+- distinction;
+- relationship or branch connection;
+- dependency or contextual condition;
+- source location or provenance link;
+- transition, decision, or rationale;
+- coverage area or corroborating evidence.
+
+For each material insufficiency, record:
+
+| Field | Description |
+|---|---|
+| Insufficiency ID | Stable identifier for the specific gap or limitation. |
+| Related question or claim | What the analysis is trying to establish. |
+| Missing or ambiguous element | What the available representation does not establish. |
+| Relevant source and chunk references | What was examined and where the limit appears. |
+| Coverage and observer position | Which material and interpretive position expose the insufficiency. |
+| Consequence | Why the gap matters to the requested reconstruction or interpretation. |
+| Resolution evidence needed | Further source material, independent evidence, or investigation that could resolve it. |
+| Status | Open, partially addressed, externally corroborated, contradicted, or otherwise explicitly qualified. |
+
+An unavailable relationship in an export is not proof that the relationship never existed. Distinguish a limitation of the available record from a demonstrated absence in the historical interaction. A finding that an insufficiency cannot presently be resolved is a valid result.
+
+### 7.9 AI-inferred supplementation
+
+When useful and within the requested scope, C interpretive activity may propose candidate explanations, relationships, conditions, or solutions that address an identified insufficiency. This is generative interpretation beyond what the source establishes. It is not required for every insufficiency, and no candidate need be produced where the evidence or reasoning does not support one.
+
+For each candidate supplementation, record:
+
+| Field | Description |
+|---|---|
+| Supplementation ID | Stable identifier for the candidate. |
+| Addressed insufficiency | One or more insufficiency IDs the candidate is intended to address. |
+| Candidate proposal | The proposed distinction, relationship, explanation, condition, or solution. |
+| Reasoning and source basis | How the candidate was inferred and which imported material informed it. |
+| Assumptions and alternatives | Assumptions, competing candidates, and unresolved dependencies. |
+| Provenance and authoring position | The AI/observer context in which it was produced; never attribute it to the source without evidence. |
+| Validation requirement | What source material, external evidence, experiment, or independent analysis would support or challenge it. |
+| Evidential status | Unverified, provisionally supported, independently corroborated, contradicted, superseded, or unresolved, with rationale. |
+
+Keep the candidate linked to the insufficiency it addresses. Do not silently insert it into the reconstructed source, rewrite a source-supported finding, or describe it as historical intent. Multiple candidates may remain in parallel. A candidate can be useful while unverified, provided its status and validation needs remain visible.
+
+If later evidence supports or contradicts a candidate, add that evidence with its own provenance and update the candidate's status. Do not retrospectively reclassify the original inference as source content. Preserve the history of the inference and the evidence that changed its status.
 
 ## 8. Independent analysis and reconciliation
 
@@ -549,6 +628,10 @@ Artifact names may be adapted to the project, but the logical separation should 
 | Reconstructive analysis | Records the source-led reconstruction. |
 | Intentional analysis | Records inferred intention and communication requirements. |
 | Interactional observation register | Records A, B, and independent C interpretations with provenance. |
+| Imported interpretive context | Records the scoped source and analysis references made available for further AI interpretation, including exclusions and limitations. |
+| Insufficiency register | Records unsupported or indeterminate elements, why they matter, and what evidence could resolve them. |
+| Supplementation register | Records candidate AI-inferred responses linked to the insufficiencies they address, with reasoning and evidential status. |
+| Corroboration record | Records independent evidence that supports, challenges, or changes the status of a candidate without rewriting its origin. |
 | Cross-observer comparison | Records agreements, tensions, and contradictions. |
 | Integrated reconstruction | Relates findings while preserving their provenance. |
 | Coverage and validation report | Records what was examined, omitted, or left unresolved. |
@@ -637,7 +720,24 @@ Check for:
 - confusion between source evidence and C interpretation;
 - confusion between chunk boundaries and observation boundaries.
 
-### 11.4 Reconstructability test
+### 11.4 Import and inference validation
+
+Where the optional C interpretive extension is used, verify:
+
+- Does the imported context identify its source and preserve stable references to the relevant chunks and relationships?
+- Are the observation point, traversal path, scope, and interpretive question explicit?
+- Are reconstructive and intentional findings still separately attributable?
+- Are C interpretation records distinguishable from the wider AI interpretive context?
+- Is each material insufficiency linked to the source limitation and the consequence it creates?
+- Is each candidate supplementation linked to the insufficiency it addresses?
+- Are reasoning, assumptions, alternatives, and validation needs recorded?
+- Can a reader distinguish unverified inference from independently corroborated evidence?
+- Has any candidate been silently promoted into source reconstruction or historical intent?
+- Are exclusions and import limitations visible?
+
+Do not treat a plausible candidate as a resolved insufficiency merely because it is coherent. Resolution requires the evidence or independent check identified for that claim. Where no such evidence is available, retain the insufficiency as open or qualified.
+
+### 11.5 Reconstructability test
 
 A subsequent analyst should be able to use the produced artifacts to answer:
 
@@ -651,6 +751,8 @@ A subsequent analyst should be able to use the produced artifacts to answer:
 8. How were A, B, and C distinguished?
 9. Which findings remain unresolved?
 10. Could the analysis be repeated or challenged without the original analyst's undocumented assumptions?
+11. If an interpretive import was made, what exactly was imported and what was excluded?
+12. Which candidate supplementations were inferred, what insufficiencies do they address, and what evidence would validate them?
 
 If not, the artifacts are not sufficiently reconstructable for the claimed scope.
 
@@ -696,6 +798,10 @@ Successful Mermaid parsing or rendering is not semantic validation. Compare the 
 | Chunk fragmentation | Context needed for interpretation is lost | Record context dependencies |
 | False reconciliation | Contradictions become invisible | Preserve reconciliation categories |
 | A/B/C collapse | Observer interpretation is mistaken for source content | Keep C separate and attributable |
+| C/workspace collapse | An observer's C record is confused with the wider AI interpretive context | Distinguish attributable C interpretations from the context into which they are imported |
+| Import flattening | Selected material loses source identity or relationships | Import stable references, context dependencies, observer position, and limitations |
+| Inference promotion | A candidate solution is treated as recovered source evidence | Link supplementation to an insufficiency and retain evidential status and validation needs |
+| Premature gap filling | A coherent proposal hides what the source cannot establish | Record insufficiency before, and separately from, any candidate response |
 | Anchor fixation | Initial end formulation is treated as final authority | Reinterpret anchor from accumulated observer position |
 
 ## 14. Completion criteria
@@ -711,6 +817,10 @@ A session-mining operation is complete only when its requested scope has been ex
 | Traversal | Selected directions and paths documented |
 | Chunking | Chunks have stable identifiers and source references |
 | Interactional analysis | A/B source relationship and independent C interpretation retained where applicable |
+| Interpretive import | Where requested, imported scope, references, exclusions, and limitations recorded; otherwise explicitly not performed |
+| Insufficiency handling | Material gaps recorded with consequences and resolution evidence, or explicitly not applicable |
+| Supplementation | Candidate inferences remain separately attributable and evidentially qualified; no candidate is required |
+| Corroboration | Independent supporting or challenging evidence is traceable and does not rewrite the origin of an inference |
 | Reconstructive analysis | Completed when requested |
 | Intentional analysis | Completed when requested |
 | Independence | Observer findings remain separately identifiable |
@@ -727,7 +837,11 @@ A single-observer analysis can be complete within its requested scope. It must n
 >
 > Preserve source structure, select observation points deliberately, and traverse the relationships that expose the relevant evidence. Maintain independent observer positions until reconciliation.
 >
-> Distinguish the external contribution, the AI response, and the independent observer's interpretation of their relationship. Preserve not only what was concluded, but the evidence, distinctions, relationships, corrections, and uncertainties necessary to reconstruct why that conclusion became possible.
+> Distinguish the external contribution, the AI response, and the independent observer's interpretation of their relationship. Where further AI interpretation is in scope, make the reconstructed representation available to C without collapsing the C interpretation record into the wider interpretive context.
+>
+> Allow C to expose insufficiencies and, where justified, infer candidate responses. Preserve those candidates as supplementation rather than source recovery, linked to the insufficiencies they address and to the evidence needed to support or challenge them. An unresolved insufficiency remains a legitimate result.
+>
+> Preserve not only what was concluded, but the evidence, distinctions, relationships, corrections, and uncertainties necessary to reconstruct why that conclusion became possible and to challenge what is inferred beyond it.
 
 The preservation target is reconstructability, not merely the final summary or artifact.
 
