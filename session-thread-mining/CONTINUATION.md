@@ -1,8 +1,8 @@
 # Session Thread Mining — Continuation Trace
 
 **Checkpoint:** 2026-12-06  
-**Working branch:** `add/session-thread-mining`  
-**Current pull request:** [#6 — Add session thread mining skill](https://github.com/incus-skills/skills-development/pull/6)  
+**Merged pull request:** [#6 — Add session thread mining skill](https://github.com/incus-skills/skills-development/pull/6)  
+**Merge commit:** `ab6411dd10e77e8da404feba74378ea96ad01431`  
 **Purpose of this trace:** allow a later session or contributor to resume from the current conceptual and repository position without treating this checkpoint as a completed methodology.
 
 ## 1. Current position
@@ -88,7 +88,7 @@ Reference: [MFHIS glossary](https://github.com/incus-skills/MFHIS/blob/master/3-
 
 ## 3. Repository state at this checkpoint
 
-The following changes are on `add/session-thread-mining`:
+The following changes were merged into `master` through PR #6:
 
 - `session-thread-mining/SKILL.md` — the existing operational procedure, including source representations, observation-point selection, traversal, stable chunks, reconstructive and intentional observer positions, A–B–C records, reconciliation, validation, and the parser implementation boundary.
 - `session-thread-mining/README.md` — conceptual overview of the expanded scope, C's interpretive role, preservation concerns, and the terrain boundary.
@@ -115,9 +115,13 @@ PR #5 was subsequently merged into `master` using squash merge on 2026-12-06:
 - Canonical diagram policy revision: `2.3`
 - The Session Thread Mining skill's policy compatibility declaration has been updated from `2.2` to `2.3` on the PR #6 branch.
 
-The compatibility dependency is therefore resolved at the policy level. The remaining merge work is to verify PR #6 against the updated base branch, review the final diff and available checks, and confirm its mergeability.
+The compatibility dependency was resolved before PR #6 was merged. PR #6 was subsequently squash-merged into `master` on 2026-12-06:
 
-At the time of this continuation update, no GitHub Actions workflow runs or commit status checks were returned for the PR #5 or PR #6 head commits. This records the absence of reported checks, not a successful test result.
+- PR #6 merge commit: `ab6411dd10e77e8da404feba74378ea96ad01431`
+- Both PRs #5 and #6 are closed as merged.
+- The final `session-thread-mining/SKILL.md` declares diagram policy revision `2.3`.
+
+No GitHub Actions workflow runs or commit status checks were returned for either PR head commit during the merge work. This records the absence of reported checks, not a successful test result.
 
 ## 5. Next consideration
 
@@ -152,11 +156,11 @@ These are investigation questions, not missing requirements to be filled by assu
 
 ## 7. Resumption instructions
 
-A subsequent session should:
+PR #6 is merged. A subsequent session should:
 
 1. Read this trace and the linked `session-thread-mining/README.md` first.
 2. Inspect the current `session-thread-mining/SKILL.md`, rather than assuming it has already incorporated the expanded C role.
-3. Check the live state of PR #6 and verify the governing diagram-policy revision is 2.3. PR #5 has been merged as recorded in Section 4.
+3. Verify the merged repository state and the governing diagram-policy revision `2.3`; PRs #5 and #6 were merged as recorded in Section 4.
 4. Resume with Section 5, **Next consideration**.
 5. Preserve the distinctions in Section 2 and update this trace only when repository state or the investigation's position materially changes.
 
