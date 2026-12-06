@@ -1,6 +1,6 @@
 # Canonical Diagram Policy
 
-**Revision:** 2.2  
+**Revision:** 2.3  
 **Status:** Initial published baseline  
 **Authority:** This document is normative for diagram work in this repository and for consumers that explicitly adopt it.
 
@@ -69,6 +69,11 @@ A normative routing graph may express the complete task-to-action path (module s
 12. **Validate semantics, not just syntax.** Successful parsing or rendering is not proof of correctness. Compare nodes, edges, direction, labels, outcomes, cycles, boundaries, and invariants against an independently established intended structure.
 13. **Preserve meaning across edits.** Preserve explicit graph relationships and intended meaning. Do not silently repair, simplify, rename, merge, reorder, or remove structures if that changes meaning. Proposed semantic changes require explicit authorization and a recorded rationale.
 14. **Make the source independently interpretable.** Do not rely on color, layout, or surrounding prose alone to convey essential relationships. Mermaid improves extractability but does not guarantee correct interpretation.
+15. **Treat labels as semantic carriers.** Node labels, edge labels, and relationship terms are not merely identifiers attached to an otherwise self-explanatory graph. They contribute meaning and can carry substantial conceptual structure in compact form. Choose terms for their semantic productivity: a well-chosen domain term can invoke an established model or set of relations without spelling out every implication in prose. This semantic compression complements Mermaid's explicit encoding of nodes, topology, direction, and edge type.
+    
+    Semantic compression is not simply shortening text, using acronyms, or substituting jargon. Prefer terms whose relevant meaning is established in the diagram's domain and accessible to its intended audiences. Avoid labels whose associations are ambiguous, contested, or broader than the intended meaning unless that ambiguity is deliberate and recorded. Expand or qualify a term when necessary to prevent a misleading interpretation. Concision must not come at the expense of the intended relationship or independent interpretability.
+    
+    Apply this to both node and edge labels. A label should identify the element or relationship while also conveying the most useful domain meaning it can reliably carry. Where a diagram serves human and AI readers, choose labels that remain intelligible to people while making productive use of the semantic associations available to AI readers. Do not assume those associations guarantee faithful interpretation; validate the intended meaning against the independent reference.
 
 ## 3. Authority and conflict handling
 
@@ -108,6 +113,7 @@ Report syntax and semantic results separately. An acceptance report should inclu
 - semantic status and which intended-structure reference was used;
 - reference ID, revision, status, and authoritative location;
 - missing, extra, renamed, redirected, or relabelled nodes and edges;
+- whether node and edge labels preserve the intended domain meaning, including any ambiguity or misleading associations identified;
 - cycle, decision-outcome, boundary, terminal-state, and invariant checks;
 - differences from the reference and whether each semantic change was authorized;
 - unresolved ambiguity, limitations, and checks not performed;
@@ -135,6 +141,7 @@ These are candidate tests, not existing or validated diagrams. Self-application 
 
 | Revision | Summary |
 |---|---|
+| 2.3 | Clarified that node and edge labels are semantic carriers: domain terminology provides semantic compression alongside Mermaid's explicit structural encoding; added label-meaning checks to acceptance reporting. |
 | 2.2 | Added normative Mermaid diagram-type selection: flowcharts for process/control flow, state diagrams for state-dependent behaviour, and complementary diagrams when both concerns are material. |
 | 2.1 | Added a bounded exception allowing normative routing graphs to preserve the complete task-to-action path in one diagram; clarified that the exception does not authorize unrelated concerns. |
 | 2.0 | Formalized the 14-rule policy; added semantic validation, meaning preservation, independent interpretability, intended-structure references, and explicit authority/conflict handling. |

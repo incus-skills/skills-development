@@ -1,10 +1,10 @@
 ---
 name: diagram-policy
 description: Authors, reads, extracts, reviews, and validates Mermaid diagrams against the canonical diagram policy. Use when creating, editing, reviewing, or explaining diagrams in project artifacts.
-version: "1.2.0"
+version: "1.2.1"
 metadata:
-  version: "1.1.1"
-  policy_revision: "2.2"
+  version: "1.2.1"
+  policy_revision: "2.3"
 ---
 
 # Diagram Policy Skill
@@ -23,7 +23,7 @@ Do not skip step 2 just because a diagram already exists.
 
 Apply the canonical requirements in [`POLICY.md`](POLICY.md) when authoring, reading, extracting, reviewing, or validating diagrams. This skill is procedural; the policy is normative.
 
-**Policy compatibility gate:** this skill declares policy revision `2.2`. Before use, inspect the governing policy and verify its revision. If the policy is missing or unreadable, stop the affected operation and report compatibility as unverified. If the skill is behind the policy, stop until updated. If the skill declares a later revision than the available policy, stop and verify the authoritative policy distribution. If policy and skill conflict, identify the conflicting provisions and impact, then stop the affected operation until an authorized resolution is recorded. Do not treat missing policy as absence of constraints.
+**Policy compatibility gate:** this skill declares policy revision `2.3`. Before use, inspect the governing policy and verify its revision. If the policy is missing or unreadable, stop the affected operation and report compatibility as unverified. If the skill is behind the policy, stop until updated. If the skill declares a later revision than the available policy, stop and verify the authoritative policy distribution. If policy and skill conflict, identify the conflicting provisions and impact, then stop the affected operation until an authorized resolution is recorded. Do not treat missing policy as absence of constraints.
 
 ## 2. Establish intended structure
 
@@ -73,14 +73,14 @@ If no structured baseline exists, build the smallest reference that the authorit
        Active --> [*]: complete
        Rejected --> [*]
    ```
-4. Use Mermaid source only. Prefer clear node IDs and labels that preserve domain terms.
-4. Use `{"Decision?"}` for flowchart decision nodes and label every outcome edge.
-5. Represent cycles and feedback as explicit edges.
-6. Use edge styles consistently: `-->` transition/flow; `-.-` observational/relational; `-.->` directional observational. Label relationships where style alone would be ambiguous.
-7. Use labelled `subgraph` blocks for meaningful phases, scopes, and boundaries.
-8. Apply only semantic styling: red fill for error paths, grey fill for terminal states, green fill for primary output. Essential meaning must remain available without color.
-9. Keep one concern per diagram, subject to the canonical policy’s scoped exceptions. Review diagrams exceeding approximately 15 nodes for splitting, but do not split a normative routing graph whose complete task-to-action path is the unit of meaning. Keep that path together; exclude unrelated concerns and validate the full path semantically.
-10. Preserve the Mermaid source as canonical; any rendered image is derivative.
+4. Use Mermaid source only. Prefer clear node IDs and labels that preserve domain terms. Treat node and edge labels as semantic carriers, not merely captions: choose domain terms for the useful conceptual associations they reliably convey. This is semantic compression, not a demand for the shortest wording or for unexplained jargon. Qualify or expand terms when their associations could mislead the intended audience. The labels should work with the explicit graph structure: Mermaid expresses topology and relationship direction/type, while semantically productive labels carry domain meaning compactly.
+5. Use `{"Decision?"}` for flowchart decision nodes and label every outcome edge.
+6. Represent cycles and feedback as explicit edges.
+7. Use edge styles consistently: `-->` transition/flow; `-.-` observational/relational; `-.->` directional observational. Label relationships where style alone would be ambiguous.
+8. Use labelled `subgraph` blocks for meaningful phases, scopes, and boundaries.
+9. Apply only semantic styling: red fill for error paths, grey fill for terminal states, green fill for primary output. Essential meaning must remain available without color.
+10. Keep one concern per diagram, subject to the canonical policy’s scoped exceptions. Review diagrams exceeding approximately 15 nodes for splitting, but do not split a normative routing graph whose complete task-to-action path is the unit of meaning. Keep that path together; exclude unrelated concerns and validate the full path semantically.
+11. Preserve the Mermaid source as canonical; any rendered image is derivative.
 
 Do not add a relationship because it makes the diagram visually smoother. Do not remove an awkward relationship because it makes the diagram simpler.
 
@@ -100,6 +100,7 @@ Compare the diagram with the independent intended-structure reference:
 
 - required and unexpected nodes;
 - required and unexpected edges, endpoints, direction, type, and labels;
+- whether node and edge labels preserve the intended domain meaning, and whether their semantic associations introduce ambiguity, misleading implications, or unsupported meaning;
 - decision branches and their explicit outcomes;
 - cycles and feedback paths;
 - subgraph boundaries and grouping constraints;
@@ -128,9 +129,10 @@ When interpreting or extracting an existing diagram:
 1. Read the Mermaid source rather than relying only on a rendered image.
 2. Extract node IDs and labels, edge endpoints and directions, edge labels/types, decision outcomes, cycles, subgraphs, and explicit terminal states.
 3. Separate facts explicit in source from inferred meaning.
-4. Preserve ambiguous, conflicting, or malformed elements in the report rather than silently repairing them.
-5. Compare extracted structure with the authoritative source where one exists.
-6. State what cannot be determined from the source alone.
+4. Treat labels as semantic content: record the domain meaning they appear to invoke, while distinguishing that interpretation from what the source explicitly establishes. Do not assume a compact or familiar term has only one interpretation.
+5. Preserve ambiguous, conflicting, or malformed elements in the report rather than silently repairing them.
+6. Compare extracted structure with the authoritative source where one exists.
+7. State what cannot be determined from the source alone.
 
 Mermaid improves extractability but does not guarantee that the diagram is semantically correct or independently interpretable.
 
