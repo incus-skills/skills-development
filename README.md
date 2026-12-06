@@ -27,7 +27,7 @@ This repository is independent of any one skills tree. In particular, it does no
 | [diagram-policy/SKILL.md](diagram-policy/SKILL.md) | Portable operational skill implementing the diagram policy |
 | [session-thread-mining/README.md](session-thread-mining/README.md) | Conceptual overview of the investigation's scope, observer model, C interpretive role, preservation concerns, and terrain boundary |
 | [session-thread-mining/SKILL.md](session-thread-mining/SKILL.md) | Portable procedure for conversation source inspection, chunking, traversal, independent observer analysis, A–B–C interpretation, reconciliation, and validation |
-| [session-thread-mining/CONTINUATION.md](session-thread-mining/CONTINUATION.md) | Dated continuation trace recording the current conceptual position, repository and open-PR state, policy compatibility dependency, next consideration, and unresolved questions |
+| [session-thread-mining/CONTINUATION.md](session-thread-mining/CONTINUATION.md) | Dated continuation trace recording the conceptual position, repository history, resolved policy dependency, next consideration, and unresolved questions |
 | [heredoc/POLICY.md](heredoc/POLICY.md) | Proposed general-purpose heredoc and content-emission requirements for adopting scripts and projects |
 | [heredoc/SKILL.md](heredoc/SKILL.md) | Portable skill for filesystem emission, terminal reporting, and standalone `emit_*` scripts |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contributor workflow and review expectations |
