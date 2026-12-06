@@ -11,6 +11,7 @@ This repository is independent of any one skills tree. In particular, it does no
 - **Development framework** — criteria and method for creating and extending skills.
 - **Canonical diagram policy** — normative rules for Mermaid diagrams.
 - **Portable diagram-policy skill** — an operational procedure that applies the diagram policy.
+- **Portable session-thread-mining skill** — a procedure for structurally preserving, chunking, and independently analysing conversation sessions.
 - **Domain-scoped policies** — reusable normative requirements with an explicit subject, applicability boundary, provenance, adoption conditions, and validation expectations.
 - **Portable content-emission skill** — an operational procedure for applying the heredoc and content-emission policy.
 - **Contribution and validation practice** — how changes are assessed and how uncertainty is recorded.
@@ -24,6 +25,7 @@ This repository is independent of any one skills tree. In particular, it does no
 | [SKILL_DEVELOPMENT.md](SKILL_DEVELOPMENT.md) | Canonical development framework and preserved observer position |
 | [diagram-policy/POLICY.md](diagram-policy/POLICY.md) | Normative Mermaid diagram requirements |
 | [diagram-policy/SKILL.md](diagram-policy/SKILL.md) | Portable operational skill implementing the diagram policy |
+| [session-thread-mining/SKILL.md](session-thread-mining/SKILL.md) | Portable skill for conversation source inspection, chunking, traversal, independent observer analysis, and reconstruction |
 | [heredoc/POLICY.md](heredoc/POLICY.md) | Proposed general-purpose heredoc and content-emission requirements for adopting scripts and projects |
 | [heredoc/SKILL.md](heredoc/SKILL.md) | Portable skill for filesystem emission, terminal reporting, and standalone `emit_*` scripts |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contributor workflow and review expectations |
