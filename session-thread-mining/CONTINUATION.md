@@ -94,53 +94,50 @@ The following changes were merged into `master` through PR #6:
 - `session-thread-mining/README.md` — conceptual overview of the expanded scope, C's interpretive role, preservation concerns, and the terrain boundary.
 - Root `README.md` — index updated to describe the expanded session-thread-mining scope and link to the conceptual overview.
 
-The README now expresses a broader conceptual position than the operational procedure. That is intentional at this checkpoint: the next work is to examine the implications for the procedure rather than silently treating the conceptual extension as already implemented.
+The conceptual README and operational procedure have now been brought into closer alignment. The procedure explicitly distinguishes the attributable C interpretation record from the wider AI interpretive context, defines a scoped import boundary, and provides separate records for insufficiencies, inferred supplementations, and later corroborating evidence. This is a procedural specification change, not evidence that a parser, import mechanism, or live interpretive workflow has been implemented or validated.
 
 No export parser or adapter has been implemented or operationally validated. No actual session export has yet been used here to validate the proposed chunking/import representation. Do not claim otherwise.
 
-## 4. Pull-request state and policy dependency
+## 4. Pull-request state and policy dependency — resolved
 
-At the original checkpoint on 2026-12-06, the repository had two open pull requests:
+The two pull requests that established the current baseline are both merged:
 
-| PR | Title | Checkpoint relevance |
+| PR | Title | Result |
 |---|---|---|
-| [#6](https://github.com/incus-skills/skills-development/pull/6) | Add session thread mining skill | Current working PR containing this skill and its conceptual README/index updates. |
-| [#5](https://github.com/incus-skills/skills-development/pull/5) | Clarify semantic compression in diagram labels | Separate change to the canonical diagram policy and portable diagram-policy skill. |
+| [#5](https://github.com/incus-skills/skills-development/pull/5) | Clarify semantic compression in diagram labels | Squash-merged into `master` on 2026-12-06; merge commit `2b6a325cb50251a031157b88323be69d8f0e59cc`. |
+| [#6](https://github.com/incus-skills/skills-development/pull/6) | Add session thread mining skill | Squash-merged into `master` on 2026-12-06; merge commit `ab6411dd10e77e8da404feba74378ea96ad01431`. |
 
-### Dependency resolution
-
-PR #5 was subsequently merged into `master` using squash merge on 2026-12-06:
-
-- Merge commit: `2b6a325cb50251a031157b88323be69d8f0e59cc`
-- Canonical diagram policy revision: `2.3`
-- The Session Thread Mining skill's policy compatibility declaration has been updated from `2.2` to `2.3` on the PR #6 branch.
-
-The compatibility dependency was resolved before PR #6 was merged. PR #6 was subsequently squash-merged into `master` on 2026-12-06:
-
-- PR #6 merge commit: `ab6411dd10e77e8da404feba74378ea96ad01431`
-- Both PRs #5 and #6 are closed as merged.
-- The final `session-thread-mining/SKILL.md` declares diagram policy revision `2.3`.
+PR #5 established canonical diagram policy revision `2.3`. The Session Thread Mining skill declares compatibility with revision `2.3`; the dependency is resolved. Post-merge continuation and repository-index updates were recorded in commits `c051aea9d87a0c229b521feb9c48d8322f72cbe0` and `1924a083cbf225985c98958ac01adcda74c3ae33`.
 
 No GitHub Actions workflow runs or commit status checks were returned for either PR head commit during the merge work. This records the absence of reported checks, not a successful test result.
 
-## 5. Next consideration
+### Subsequent procedural revision
 
-**The next substantive task is to extend the operational procedure so that C's import-and-inference role is explicit and usable, without turning it into a prescriptive pipeline or conflating inference with source reconstruction.**
+The operational procedure was then extended on `master` to make the C import-and-inference role explicit:
 
-The README already states the conceptual position. The procedure now needs to be examined against it.
+- Commit: `ff6ce0311e18ac8b777cf144e56385cd9b507abf`
+- File: `session-thread-mining/SKILL.md`
+- Change: distinguish C interpretation records from the wider AI interpretive context; specify a scoped import boundary; define insufficiency and supplementation records; preserve validation and corroboration provenance.
 
-A suitable next investigation is:
+This is a documentation/procedure revision. No parser, source adapter, automated import, or actual-session validation is claimed.
 
-1. **Define the import boundary.** Establish what the chunking/reconstruction work makes available to AI interpretive space: source references, stable chunk identities, relationships, observer findings, context dependencies, coverage, and known gaps. Do not assume a particular data schema before examining the actual source and use case.
-2. **Make insufficiency observable.** Determine how the procedure records a missing or unsupported distinction, relationship, dependency, condition, or provenance link, and why it matters to the requested reconstruction.
-3. **Support inferential supplementation.** Allow C to reason about candidate explanations or solutions to an identified insufficiency. Keep these attributable to the observer/AI interpretation and linked to the insufficiency they address.
-4. **Preserve epistemic status and provenance.** Distinguish explicit source content, source-supported reconstruction, observer interpretation, AI-inferred supplementation, externally corroborated findings, and unresolved matters. Do not let a candidate solution silently become source evidence.
-5. **Record validation needs.** For each candidate resolution, record what evidence, source material, or independent check would be required to support it. An inference can remain useful while unverified.
-6. **Revisit observer independence.** Establish how the reconstructive and intentional positions can each produce C interpretations and how those interpretations enter the wider interpretive space without premature reconciliation or contamination.
-7. **Keep AOR/TLR/RSR/RSS distinct.** Assess how the source and its surrounding ecology support their different preservation targets. Do not turn them into four mandatory stages or assume every source can satisfy all four.
-8. **Only then consider implementation artifacts.** Use an actual session export to test whether the chunk representation and import boundary preserve the relationships needed for the proposed interpretation. Keep parser-specific work separate from the methodological claims.
+## 5. Next task — test the revised procedure against an actual session source
 
-The immediate deliverable should be a considered revision to `SKILL.md` (and any supporting schema or artifact description only if the investigation justifies one), not an assumed universal chunking algorithm.
+**The procedural investigation of C's import-and-inference role has been addressed in `SKILL.md`. The next substantive task is now to examine an actual session export and determine whether the revised records and import boundary preserve the relationships needed for the intended reconstruction and further interpretation.**
+
+The procedural revision deliberately does not prescribe a universal schema or parser. The next investigation should therefore proceed from an actual source representation rather than inventing an abstract export model.
+
+1. **Select and inspect an actual session export.** Record its format, message identity model, ordering, parent/reply relationships, branch representation, metadata, omissions, and ambiguities. Do not assume that the export is tree-preserving merely because it is structured.
+2. **Construct a source assessment and structural index.** Separate what the export explicitly preserves from what must be treated as unavailable or ambiguous. Do not infer missing links from proximity alone.
+3. **Form a small, traceable set of chunks.** Retain stable source references, context dependencies, and the relationships needed by the chosen investigative question. Test whether chunk identity remains independent of observer position and traversal.
+4. **Apply the observer positions independently.** Produce reconstructive and intentional analyses only where requested; retain their separate C interpretations before any reconciliation.
+5. **Create a scoped C import.** Record exactly which chunks, relationships, observer findings, and limitations are made available for further AI interpretation, and what is excluded. The import should be sufficient for the question being investigated, not assumed to be complete.
+6. **Exercise insufficiency and supplementation records.** Identify at least one genuine source limitation if one is present. Determine whether the record can express why it matters, what evidence would resolve it, and whether a candidate supplementation can be linked to it without becoming source evidence. Do not manufacture a gap or candidate merely to satisfy a test.
+7. **Assess corroboration and status change.** If independent evidence is available, record how it supports or challenges a candidate while preserving the inference's origin. If no independent evidence is available, leave the candidate unverified.
+8. **Evaluate the preservation records without forcing them.** Observe what the source and its wider ecology support for AOR, TLR, RSR, and RSS. Keep lineage and reconstructive sufficiency distinct; do not turn the records into sequential stages or assume all are satisfiable from one export.
+9. **Record operational findings and limitations.** Identify which parts of the procedure worked, which distinctions were missing or unnecessary, and what source-specific changes are justified. Only then consider parser or adapter implementation.
+
+The immediate deliverable is an evidence-based assessment of the revised procedure against one actual session source. Parser implementation, reusable schema design, and cross-terrain generality remain separate decisions contingent on what that investigation reveals.
 
 ## 6. Questions deliberately left open
 
@@ -160,12 +157,12 @@ PR #6 is merged. A subsequent session should:
 
 1. Read this trace and the linked `session-thread-mining/README.md` first.
 2. Inspect the current `session-thread-mining/SKILL.md`, rather than assuming it has already incorporated the expanded C role.
-3. Verify the merged repository state and the governing diagram-policy revision `2.3`; PRs #5 and #6 were merged as recorded in Section 4.
-4. Resume with Section 5, **Next consideration**.
+3. Verify the merged repository state, the procedural revision, and the governing diagram-policy revision `2.3`; PRs #5 and #6 and the subsequent procedural change are recorded in Section 4.
+4. Resume with Section 5, **Next task — test the revised procedure against an actual session source**.
 5. Preserve the distinctions in Section 2 and update this trace only when repository state or the investigation's position materially changes.
 
 Do not rename the skill at this point. Do not claim parser implementation, cross-terrain generality, or operational validation. Do not convert the next consideration into a fixed pipeline before the observer and preservation relationships have been examined.
 
 ## 8. Continuity statement
 
-> Continue by examining how the operational Session Thread Mining procedure can make the reconstructed, provenance-bearing source representation available to C for further AI interpretation. C must be able to expose insufficiencies and infer candidate responses while preserving the distinction between source-supported reconstruction, inferred supplementation, and unresolved insufficiency. The diagram-policy compatibility dependency has been resolved by PR #5 and the Session Thread Mining declaration has been aligned to revision 2.3. Continue with the procedural investigation, then test the resulting method against an actual session source before making broader claims.
+> The C import-and-inference role has been incorporated into the operational procedure. Continue by testing that procedure against an actual session export: inspect the source structure, construct traceable chunks, retain independent observer findings, make a scoped import available to C, and exercise insufficiency and supplementation records where the source warrants them. Keep source-supported reconstruction, AI-inferred supplementation, and unresolved insufficiency distinct. The diagram-policy dependency is resolved at revision 2.3. Do not claim parser implementation, operational validation, or cross-terrain generality until supported by evidence.
