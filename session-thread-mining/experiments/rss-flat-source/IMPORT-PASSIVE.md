@@ -96,7 +96,7 @@ The following candidates may be explored, challenged, or replaced:
 - The development-partner prompt may function as a compact set of interpretive constraints that conditions a new model context to preserve distinctions and resist premature closure.
 - AOR, TLR, and RSR may be understood as artifacts crystallizing around repeatedly exposed preservation requirements.
 
-Each candidate remains linked to G1–G5 as appropriate. Preserve alternatives and the evidence needed to challenge them.
+Keep each candidate's source basis, uncertainty, and alternatives visible. Do not use a candidate to establish historical attribution, chronology, or prompt effect beyond what the available evidence supports.
 
 ## 8. C interpretation task
 
