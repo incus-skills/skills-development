@@ -136,27 +136,40 @@ The following changes have been made on `cross-terrain-structural-chunking`:
 
 These are conceptual and procedural specifications. They do not establish that the new capability is empirically adequate, that a chunking implementation exists, or that a parser/import mechanism has been validated.
 
-## 5. Next task — test structural adequacy, not turn partitioning
+## 5. Next task — investigate source representations and structural adequacy
 
-The next task is to test the new separation against an actual conversation export, but the test must be designed around load-bearing structure rather than a turn-by-turn chunking exercise.
+The test landscape has been broadened. The current RSS Markdown document is one available source representation, not a substitute for other candidate sources and not a complete conversation export. Candidate work should distinguish **terrain** from **source representation/serialization**: multiple formats may represent the same terrain, while different terrains may expose different kinds of load-bearing structure.
 
-1. **Inspect an actual session export.** Record its format, message identities, ordering, parent/reply relationships, branch representation, metadata, omissions, and ambiguities. Do not assume a structured export is necessarily tree-preserving.
-2. **Select a specific investigative question.** State what the representation must enable an observer to reconstruct or challenge. Sufficiency cannot be assessed without a purpose.
-3. **Reconstruct a small but meaningful development.** Select a case in which a distinction or requirement develops across non-adjacent turns, if the source contains one. Preserve the initial formulation, correction, relevant example, and qualification as linked evidence rather than defaulting to separate turn chunks.
-4. **Construct one or more analytical representations.** Record the boundary rationale, cross-chunk relationships, source references, included/excluded material, observer position, and uncertainty. Alternative representations may be retained if their adequacy is unresolved.
-5. **Assess reduction and sufficiency together.** Ask whether omitted material could change the interpretation or impair reconstruction, and whether included material contributes to the stated purpose. Do not use token count as the adequacy criterion.
-6. **Exercise observer and C relationships.** Keep reconstructive and intentional findings independent. If import is in scope, make a selected representation available to C without asking import to perform chunking again.
-7. **Record insufficiencies and supplementation only when warranted.** Do not manufacture a gap or candidate merely to satisfy a checklist. Preserve inference provenance and validation requirements.
-8. **Observe local versus shared responsibility.** Identify which findings are reusable structural-chunking concerns and which are specific to conversation exports or Session Thread Mining.
-9. **Only then consider implementation.** Parser, adapter, serialization, and context-window strategy remain separate decisions dependent on observed source structure and representation adequacy.
+See [TEST-LANDSCAPE.md](../cross-terrain-structural-chunking/TEST-LANDSCAPE.md) for the current candidate landscape and comparison boundaries.
 
-A contrasting terrain may later be used as a perturbation to challenge claims of cross-terrain reuse. Do not delay the conversation-terrain test until a second terrain is selected, and do not treat a successful session example as proof of generality.
+### 5.1 Candidate source representations and terrains
 
-### 5.1 Source availability constraint
+1. **Curated Markdown transcript (available):** use the RSS document for an exploratory content-structure exercise. It can support examination of non-contiguous conceptual development, repeated formulations, editorial organization, and dependencies. Its curation and Markdown form do not establish original speaker attribution, message identities, timestamps, or branch lineage.
+2. **Official ChatGPT session export (prospective):** inspect the actual exported structure before deciding what it preserves, including message identities, branching, parent/child relationships, metadata, and alternative continuations where present. Do not assume that the export preserves every aspect of the live session.
+3. **DeepSeek JSON export with embedded Markdown (prospective):** inspect the actual JSON schema, message records, metadata, content representation, and any explicit conversation relationships. Do not infer capabilities from the format description alone.
+4. **Scientific papers (prospective terrain):** investigate the relationships that matter for a stated question, potentially including claims, argument structure, methods, results, figures, tables, qualifications, limitations, and cited research. These are candidate observations, not a mandatory paper schema.
 
-A Library search was performed for a suitable conversation-session export or equivalent source artifact. No relevant export was found. The empirical test has therefore not been performed.
+ChatGPT and DeepSeek are different source representations of conversation sessions; they should not automatically be counted as separate terrains. Scientific papers offer a contrasting terrain. Curated Markdown is a representation whose relationship to an original source must be established rather than presumed.
 
-The next test requires an actual export selected or supplied for this purpose. Do not substitute partial remembered excerpts, a flattened summary, or unrelated project files and describe them as an export. If a partial transcript is deliberately selected as the source, declare that scope and its missing structural information before assessing chunk adequacy.
+### 5.2 Test sequence
+
+1. **Describe the source and its limits.** Record the actual file format, source scope, units, identities, ordering, relationships, metadata, omissions, flattening, editorial transformations, and ambiguities that can be observed. Separate explicit structure from reconstructed relationships and unknowns.
+2. **State an investigative purpose.** Identify what another observer should be able to reconstruct, interpret, or challenge. Do not assess sufficiency without this purpose.
+3. **Reconstruct a bounded development or argument.** Select a meaningful case supported by the source. For conversation sources, this may involve non-adjacent contributions, corrections, branches, or qualifications. For papers, it may involve a claim and its evidential, methodological, or qualifying dependencies.
+4. **Construct purpose-relative analytical representation(s).** Record selected source references, relationship evidence, boundary rationale, cross-chunk dependencies, exclusions, observer position, and uncertainty. Do not let source-format boundaries dictate chunk boundaries.
+5. **Assess reduction and sufficiency together.** Determine whether omissions could change the interpretation or impair reconstruction, and whether included material serves the stated purpose. Token count alone is not an adequacy criterion.
+6. **Compare representations only where comparison is grounded.** If the same or related material is available in more than one format, distinguish structure explicitly encoded in one representation from relationships reconstructed from content in another. Do not treat one format as the universal reference model.
+7. **Keep local and shared findings separate.** Format-specific extraction, parsing, and serialization belong with the relevant adapter or terrain application. The shared capability concerns structural observation, purpose-relative selection, provenance, dependencies, uncertainty, reduction, and adequacy—not a catalogue of parsers or local recipes.
+8. **Record limits and counterexamples.** A successful example in one source or terrain does not establish cross-terrain generality. Feed back to the shared skill only observations that genuinely challenge or support a reusable capability.
+9. **Consider implementation only after observation.** Parser, adapter, schema, and context-window strategy remain separate decisions justified by actual source structure and demonstrated representational needs.
+
+### 5.3 Current evidence and source availability
+
+The supplied RSS Markdown document has supported a preliminary structural exercise and candidate non-contiguous analytical groupings. Treat that exercise as evidence about this curated textual representation only. It does not validate original conversation reconstruction, message-level A–B relationships, branch handling, or the full Session Thread Mining procedure. Any proposed chunk groupings remain purpose-relative and should be retained with their source references, rationale, dependencies, and limitations.
+
+No official ChatGPT export, DeepSeek JSON export, or scientific paper has yet been examined as part of this test sequence. Do not claim their structural properties before inspecting actual specimens. The next empirical step can use whichever candidate source becomes available; it need not wait for every format.
+
+If a partial transcript or curated document is used, declare its scope and missing structural information before assessing adequacy. Do not substitute remembered excerpts or summaries while describing them as raw exports.
 
 ## 6. Questions deliberately left open
 
