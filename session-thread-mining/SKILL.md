@@ -1,9 +1,9 @@
 ---
 name: session-thread-mining
 description: Extracts, chunks, and analyses AI conversation sessions while preserving source structure, observation position, traversal, independent observer analyses, provenance, and reconstructability.
-version: "1.3.0"
+version: "1.3.1"
 metadata:
-  version: "1.3.0"
+  version: "1.3.1"
   policy_revision: "2.3"
 ---
 
@@ -19,7 +19,7 @@ metadata:
 6. Complete independent observer analyses before reconciliation.
 7. Where further AI interpretation is in scope, make a scoped, provenance-bearing import available to C; carry unresolved insufficiencies as active interpretive structure where useful, not merely as passive missing-item notes.
 8. Observe how the imported representation affects further interpretation; revise the representation, active tensions, and candidate supplementations as new distinctions emerge.
-9. Check applicable collapse diagnostics, re-enter the observer discipline where a warning is detected, and record whether the warning changed; validate provenance, coverage, uncertainty, and reconstructability.
+9. Validate provenance, coverage, uncertainty, and reconstructability; examine any interpretive distortion that becomes visible without assuming a fixed diagnostic profile.
 10. Publish the analysis artifacts with their limitations and unresolved matters.
 
 Do not treat a linear export as a complete conversation tree, a chunk as a summary, or a final outcome as proof of historical intention.
@@ -605,55 +605,6 @@ This creates a recursive relationship between reconstruction and interpretation.
 A useful test is to compare two imports of the same source-supported material and investigative question: one that records an insufficiency only as missing information, and one that also carries its structural position and intended interpretive role. Observe whether the latter changes the distinctions, candidate completions, questions, alternatives, or premature closures in the resulting interpretation. Keep the comparison qualitative and inspect the actual outputs; do not assume a fixed score or that one treatment must always be superior.
 
 If later evidence supports or contradicts a candidate, add that evidence with its own provenance and update the candidate's status. Do not retrospectively reclassify the original inference as source content. Preserve the history of the inference and the evidence that changed its status.
-
-### 7.12 Collapse warnings and tensions as diagnostic control surfaces
-
-An unresolved tension can do more than preserve alternatives or invite completion. Where an investigative terrain has identifiable collapse patterns, a tension can be retained as a **diagnostic control surface**: its relationship to a warning indicates what kind of interpretive degeneration may be occurring and where the observer can re-enter the discipline.
-
-Do not assume that every tension is a warning, that every warning has a single cause, or that every terrain shares the same collapse profile. The skill must support terrain-specific diagnostic profiles rather than impose a universal list.
-
-A diagnostic profile should make the following relationship explicit:
-
-| Element | Function |
-|---|---|
-| Collapse warning | A recognizable pattern indicating that the interpretive movement may be degenerating |
-| Observable signal | What in the current reasoning, representation, or interaction indicates that the warning may be active |
-| Tension/control surface | The distinction, unresolved relation, or pressure whose preservation makes the degeneration detectable |
-| Discipline re-entry point | The observer move to return to when the warning is detected |
-| Re-entry action | What the observer should inspect, distinguish, reconstruct, or reorient |
-| Feedback evidence | What changed after re-entry, including whether the warning was misdiagnosed or remains active |
-
-The following diagnostic cascade is a terrain-specific profile supplied for the RSS/MFHIS observer discipline. Preserve its wording and mapping when applying that profile; do not generalize its six stages to every other terrain without observation.
-
-| Collapse warning | Degeneration to detect | Observer-discipline re-entry |
-|---|---|---|
-| Premature Compression | Treating emerging structure as already understood | Observation |
-| Semantic Gravitation | Treating terms by conventional definition rather than observed functional role | Relation |
-| Representation Substitution | Treating a projection as the thing projected | Topology |
-| Summary Collapse | Replacing reconstructable structure with compressed description | Reconstruction |
-| Provenance Loss | Retaining conclusions while discarding emergence pathways | Reorientation |
-| Position Drift | Losing the observational position while retaining the vocabulary | Recursive Loop |
-
-The warnings are described as a cascade because one degeneration may enable or intensify another. Do not force them into a mandatory linear sequence or assume that all six must occur. Detect the warning that is actually visible and re-enter at its corresponding discipline point.
-
-Operationally:
-
-1. Preserve the relevant tension and its relation to the structure under interpretation.
-2. Notice a possible warning through observable features of the current reasoning or representation; do not diagnose solely from a label.
-3. Identify the corresponding re-entry point in the applicable diagnostic profile.
-4. Re-enter the discipline there rather than reflexively restarting the entire analysis or resolving the tension.
-5. Record what was inspected or changed and whether the warning diminished, persisted, or was reclassified.
-6. Revisit the representation if the diagnostic exposes a missing distinction, lost dependency, or altered observer position.
-
-The collapse itself is not automatically the failure. The failure is allowing a collapse pattern to remain undetected and therefore to govern the continuing interpretation without examination. Detection does not guarantee correction; the observer must test whether re-entry actually restores the relevant conditions.
-
-This adds a control function to active insufficiency representation. A preserved tension may:
-- maintain competing possibilities;
-- invite candidate completion;
-- shape subsequent attention;
-- signal a specific collapse pattern and indicate where to re-enter the observer discipline.
-
-These functions can coexist, but must not be presumed. Record which function is relevant and what was observed.
 
 ## 8. Independent analysis and reconciliation
 
