@@ -56,7 +56,7 @@ Dependencies: RSS-02 depends on RSS-01; RSS-03 relates the preservation targets 
 
 ## 6. Unresolved insufficiencies
 
-The following limitations are retained as unresolved information. Their consequences and the evidence that could resolve them are recorded, but no continuing interpretive role or prompt is assigned here. Do not infer missing historical relationships merely to complete the account.
+The following limitations are recorded as unresolved information, together with their consequences and the evidence that could resolve them.
 
 ### G1 — Wider speaker and turn attribution
 
