@@ -131,25 +131,29 @@ Accordingly:
 - this record's C interpretation is independently authored now and linked to the document, not attributed to a historical message;
 - the document's observer position can be reconstructed at the level of its expressed methodological structure even where authorship and interactional lineage remain indeterminate.
 
-## 6. Active insufficiencies
+## 6. Unresolved relations and their consequences
 
-These gaps are carried forward as part of the working representation. They are not simply a list of missing facts.
+The unresolved matters in this source do not form five equivalent gaps. They constrain different parts of the reconstruction and investigation, and their relationships determine what can responsibly be done with each.
 
-| ID | Insufficiency | Structural position and consequence | Active interpretive role | What could resolve or challenge it |
-|---|---|---|---|---|
-| G1 | Speaker/turn attribution beyond the opening request and response | The methodological formulations and prompt are present, but their exact author/message boundaries are not | Keep authorship open; allow competing hypotheses about which formulations were user corrections, AI crystallizations, or jointly stabilized, while preventing source attribution | Original session export or a contemporaneous record with speaker/message identities |
-| G2 | Full chronological and branch lineage | The explicit “Older discussion below this point” marker proves that file order is not global chronology; other sequence and branch relations remain unavailable | Force non-linear traversal; compare textual strata without narrating them as a continuous chronological progression | Original session history or reliable editorial provenance |
-| G3 | Emergence conditions for AOR, TLR, and RSR | The source relates each record to a preservation target but does not retain all perturbations, alternatives, and pressures that made each necessary | Invite candidate antecedent reconstructions while keeping causal lineage claims qualified; direct attention to the missing emergence events | Earlier records, source sessions, or independent lineage evidence |
-| G4 | Actual effect of the development-partner prompt | The prompt's intended function is explicit, but no subsequent clean-session output or comparison is included | Turn the gap into a behavioural test: compare what a later model notices, preserves, questions, and prematurely closes with and without the structured prompt | A controlled paired application using the same task and source material |
-| G5 | MFHIS context required by the prompt | The opening request recommends pre-alignment to MFHIS, but this specimen does not provide the complete MFHIS context | Keep the dependency visible; do not mistake the RSS prompt alone for a complete reproduction of the intended clean-session conditions | The relevant MFHIS alignment material and evidence of how it was supplied |
+**G1 — Wider speaker and turn attribution.** Beyond the opening request/response relationship, the document does not reliably identify who authored the methodological formulations or development-partner prompt. This limits historical attribution, not the ability to reconstruct the observer position expressed by the document. Competing authorship hypotheses may help investigate how the formulations arose, but the present source cannot establish them. An original session export or contemporaneous message-level record could change this position.
 
-### 6.1 Example of productive incompleteness
+**G2 — Chronology and branch lineage.** The explicit “Older discussion below this point” marker establishes one relative temporal relation: the material below it is older than the organized formulation above it. This is positive structural evidence, not simply an absence. It invalidates a global line-order reading and supports comparison between textual strata. It does not establish the complete sequence, intervening transitions, or branch relations. G2 therefore changes how the source is traversed while leaving much of its historical lineage unresolved. Original session history or reliable editorial provenance could extend or challenge the partial ordering.
 
-G2 is not merely a note that chronology is missing. Its active constraint changed the present analysis: inspection of the source exposed the “Older discussion below this point” marker, which invalidates a chronological reading of the entire file and reveals an editorially reordered older stratum.
+**G3 — Emergence conditions for AOR, TLR, and RSR.** The source relates these records to emergence, lineage, and reconstructive sufficiency as preservation targets, but does not retain all the perturbations, alternatives, pressures, and reorientations through which each became necessary. Candidate antecedents can be explored, including the source's own heuristic that a repeatedly recurring reconstructability condition may induce a preservation artifact. Such candidates are useful for developing questions and provisional lineage hypotheses, but G1 and G2 constrain their attribution and ordering. Earlier records, source sessions, or independent lineage evidence would be needed to strengthen or revise them.
 
-G4 is not merely a missing evaluation. Its active role is to generate a testable question about whether the prompt changes subsequent model behaviour. Until that test is performed, the intended effect and the demonstrated effect must remain separate.
+**G4 — Actual effect of the development-partner prompt.** The prompt's intended function is visible in the source; its achieved effect is not. This is not a historical gap that can be repaired by a plausible candidate explanation. It calls for observation of subsequent model behaviour under a suitable comparison. The relevant evidence would be what a later model actually notices, preserves, questions, infers, neglects, or prematurely closes—not merely whether it repeats the prompt's vocabulary.
 
-G1 can invite candidate authorship hypotheses, but it must simultaneously constrain the analysis from promoting those hypotheses into source facts.
+**G5 — MFHIS pre-alignment dependency.** The opening request recommends pre-alignment to MFHIS, but this specimen does not include the complete context or establish how it was supplied. This qualifies the interpretation of the prompt and, importantly, the design of any G4 behavioural comparison: a test that omits a condition assumed by the original request may test a different configuration. The relevant MFHIS material and evidence of its application would be needed to reconstruct that condition.
+
+### 6.1 How the unresolved matters constrain one another
+
+G1 and G2 jointly bound claims about historical interactional development: one limits attribution, the other limits ordering and branch lineage. G3 sits within those limits. Its candidate antecedents may help construct a provisional account of how preservation requirements became visible, but they cannot be promoted into a historical TLR merely because they form a coherent sequence.
+
+This exposes a useful distinction between the preservation targets. A provisional RSR may be adequate for a bounded continuation because the current observer position, major relationships, dependencies, and known limits are recoverable. A complete historical TLR is not thereby established: its lineage conditions remain partly unavailable. Reconstructive sufficiency for continuing the investigation and sufficiency for recovering its history are different claims.
+
+G4 and G5 concern another relation. G4 requires behavioural evidence; G5 qualifies the conditions under which that evidence would answer the intended question. The two should not be collapsed into one generic “prompt effectiveness” gap. A comparison can be conducted without fully recovering MFHIS, but its result must then be scoped to the tested context rather than treated as a reproduction of the source's intended clean-session conditions.
+
+These relations also show why the five identifiers remain useful here: they allow later evidence and candidate interpretations to refer back to specific unresolved matters. The identifiers do not imply that each matter has a fixed interpretive role or requires a separate record. Their significance emerges from how they constrain this particular reconstruction.
 
 ## 7. Candidate supplementation kept separate from reconstruction
 
@@ -190,7 +194,7 @@ A subsequent AI context should receive:
 2. the source-supported structures in Section 2;
 3. the non-linear editorial warning in Section 4;
 4. the local A–B recovery and wider attribution limits in Section 5;
-5. the active insufficiencies G1–G5, including what each should invite and what it must constrain;
+5. the unresolved relations described in Section 6, including how attribution, chronology, candidate lineage, prompt-effect evidence, and the missing MFHIS condition constrain one another;
 6. the candidate supplementations in Section 7 with their evidential status;
 7. the downstream question: how can the development-partner prompt and active insufficiencies change further interpretation without being mistaken for recovered source history?
 
@@ -203,7 +207,7 @@ The import should not require the entire 1,415-line document to be repeated if t
 - a coherent observer position can be reconstructed from a curated flattened document without claiming recovery of its original conversation tree;
 - source-supported content, reconstructed relationships, observer interpretation, candidate supplementation, and unresolved insufficiency can be kept distinct;
 - an editorial marker can reveal non-linear ordering and change the traversal strategy;
-- an unresolved gap can be represented with an active role that changes what the next analysis should attend to;
+- unresolved matters can change traversal, constrain candidate lineage, or qualify an experiment in different ways, without assigning every gap a prescribed interpretive role;
 - the document contains a prompt explicitly intended to shape a later AI interpretive context.
 
 **Not demonstrated:**
@@ -214,3 +218,17 @@ The import should not require the entire 1,415-line document to be repeated if t
 - general adequacy of the skill across conversation exports or other terrains.
 
 The next empirical test should use this representation in a new interpretive pass and compare it with a version that records the same gaps only as passive missing information. The comparison should inspect the resulting distinctions, questions, candidate completions, preserved tensions, and premature closures. This is a test of the representation's effect, not proof that a model can introspect its training corpus.
+
+## 10.1 Re-application after the skill revision
+
+A subsequent pass using Session Thread Mining 1.3.2 replaces the earlier five-row insufficiency treatment with the relational account in Section 6. This is a revision of the working reconstruction, not a claim that the earlier interpretive pass used the revised skill.
+
+The re-application makes three consequences more explicit:
+
+- G2 is not simply a gap: the older-discussion marker is surviving evidence that changes traversal and supports a partial ordering.
+- G1 and G2 jointly constrain G3: candidate antecedents for AOR, TLR, and RSR can be explored, but cannot supply missing authorship or historical sequence.
+- G5 changes the scope of G4: a behavioural comparison without the assumed MFHIS pre-alignment may still be informative, but it would test a different context from the one the source recommends.
+
+It also separates two adequacy claims that the earlier account risked running together: the representation may be sufficient for a bounded continuation (a provisional RSR claim) while remaining insufficient for a complete historical lineage reconstruction (a TLR claim).
+
+No new source evidence has been introduced in this re-application. The change is in the reconstruction of relationships among known limits and in the claims those relationships permit. The behavioural effect of the prompt remains untested, and no controlled comparison is claimed.
