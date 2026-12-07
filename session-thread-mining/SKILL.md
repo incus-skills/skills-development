@@ -66,6 +66,14 @@ This is not a generic conversation summariser. Its preservation target is the ev
 | Import preserves provenance | Make selected source references, relationships, observer findings, and limitations available together; do not turn an import package into new source evidence. |
 | Inference remains challengeable | Link each candidate supplementation to the insufficiency it addresses, its reasoning, assumptions, and validation needs. |
 
+### 1.3 Relationship to Cross-Terrain Structural Chunking
+
+This skill applies the shared [Cross-Terrain Structural Chunking capability](../cross-terrain-structural-chunking/SKILL.md). The shared skill owns the reusable method for observing load-bearing structure, constructing purpose-relative analytical representations, preserving provenance and uncertainty, and assessing task-sufficiency.
+
+Session Thread Mining owns the conversation-specific application: message and branch structures, observation-point selection, traversal, reconstructive and intentional observer positions, A–B–C relationships, and C import-and-inference concerns.
+
+The shared skill is not a universal conversation parser, and this skill does not define a general chunking recipe for other terrains. Conversation-export parsing and other specialist extraction strategies remain local to this skill or its adapters. Cross-terrain reuse requires observing what is load-bearing in each terrain rather than transferring conversation-derived categories unchanged.
+
 ## 2. Source representations and terminology
 
 ### 2.1 Source representations
@@ -461,7 +469,7 @@ Keep distinct:
 
 These boundaries may interact, but they are not interchangeable.
 
-### 7.5 Interactional A–B–C record
+### 7.6 Interactional A–B–C record
 
 Where the material contains an identifiable contribution and response, preserve the relationship as an interactional unit:
 
@@ -484,7 +492,7 @@ C has two related but distinct aspects that must not be collapsed:
 
 The C interpretation record is not itself the entire interpretive space. Nor is the interpretive space a new source or an additional historical participant. The reconstructive and intentional observers may each produce distinct C records. Those records can be made available within an interpretive space without first reconciling them or erasing their separate provenance.
 
-### 7.6 Accumulation and reinterpretation
+### 7.7 Accumulation and reinterpretation
 
 C observations accumulate across the selected chunks and traversal paths. Later observations may expose relationships, tensions, or implications that require earlier C interpretations to be reconsidered.
 
@@ -499,7 +507,7 @@ Where an end-definition anchor is used, revisit it from the accumulated observer
 
 Do not project the accumulated interpretation back into the source as if it had been explicit there.
 
-### 7.7 Importing reconstructed material into C interpretive space
+### 7.8 Importing reconstructed material into C interpretive space
 
 Where the requested work extends beyond source reconstruction, make a scoped import of the relevant reconstructed material available for further AI interpretation. This is an optional extension of the analysis, not a mandatory stage in every mining operation and not a replacement for the independent observer analyses.
 
@@ -518,7 +526,7 @@ The import is a selection for a stated interpretive purpose, not an assertion th
 
 Do not assume a particular serialization, schema, context-window strategy, or tool interface at this stage. Determine what representation is adequate from the actual source and the interpretive task. A technically successful import does not establish that the relationships needed for interpretation have been preserved.
 
-### 7.8 Identifying and recording insufficiency
+### 7.9 Identifying and recording insufficiency
 
 C may expose a limitation that prevents the requested reconstruction or interpretation from being adequately supported. Record the insufficiency explicitly rather than silently filling it.
 
@@ -546,7 +554,7 @@ For each material insufficiency, record:
 
 An unavailable relationship in an export is not proof that the relationship never existed. Distinguish a limitation of the available record from a demonstrated absence in the historical interaction. A finding that an insufficiency cannot presently be resolved is a valid result.
 
-### 7.9 AI-inferred supplementation
+### 7.10 AI-inferred supplementation
 
 When useful and within the requested scope, C interpretive activity may propose candidate explanations, relationships, conditions, or solutions that address an identified insufficiency. This is generative interpretation beyond what the source establishes. It is not required for every insufficiency, and no candidate need be produced where the evidence or reasoning does not support one.
 
@@ -668,7 +676,7 @@ Artifact names may be adapted to the project, but the logical separation should 
 |---|---|
 | Source assessment | Records source representation, completeness, and limitations. |
 | Structural index | Records messages, ranges, parent relationships, and branches. |
-| Chunk index | Defines stable chunk boundaries and references. |
+| Analytical chunk index | Defines purpose-bounded representations, their source references, boundary rationale, and dependencies. |
 | Observation register | Records selected observation points, anchors, and rationale. |
 | Traversal register | Records paths, directions, and branches examined. |
 | Reconstructive analysis | Records the source-led reconstruction. |
@@ -695,7 +703,7 @@ State:
 
 ### 10.2 Structural and chunk index
 
-Make it possible to locate every chunk in the original source. For tree-preserving sources, retain message identifiers and relationships. For linear sources, retain line ranges and message boundaries where available.
+Make it possible to trace every analytical chunk to its supporting source units and reconstructed relationships. For tree-preserving sources, retain message identifiers and available structural relationships. For linear sources, retain line ranges and message boundaries where available. The source-unit index and analytical chunk index serve different purposes and must not be conflated.
 
 ### 10.3 Observer analysis artifacts
 
@@ -741,7 +749,7 @@ For every material analytical claim, verify:
 
 Verify:
 
-- All supplied source ranges have been accounted for.
+- The examined scope, selected source units, exclusions, and unexamined ranges are recorded; exhaustive inclusion of every source unit is not required unless the investigative purpose calls for it.
 - Excluded ranges have an explicit reason.
 - Branches have not been silently discarded.
 - The selected observation point and any end-definition anchor are recorded.
