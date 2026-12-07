@@ -1,6 +1,6 @@
 # RSS Flat-Source — Paired Import Test
 
-**Purpose:** investigate whether representing the same unresolved insufficiencies with structural position, interpretive roles, and continuing constraints changes subsequent interpretation, and whether any change is useful, distorting, or neutral.
+**Purpose:** investigate whether representing the same unresolved matters as separate missing items or as related constraints changes subsequent interpretation, and whether any difference is useful, distorting, or neutral.
 
 **Specimen:** `the-development-process_Recursive-Specification-Stabilization__RSS_chat.md` (curated flattened Markdown, 1,415 lines).
 
@@ -8,7 +8,7 @@
 - [Passive import](IMPORT-PASSIVE.md): same source-supported reconstruction, chunks, dependencies, candidate supplementations, and interpretive task; insufficiencies are recorded as unresolved information with consequences and resolution evidence.
 - [Active import](IMPORT.md): same material; insufficiencies additionally retain their structural position, interpretive role where warranted, and continuing prompt or constraint.
 
-The intended difference is the treatment of insufficiencies. The task, source-supported material, observer position, and candidate supplementation content are otherwise held constant.
+The intended difference is whether the unresolved matters are presented as separate local limitations or as an interacting set of constraints. The task, source-supported content, observer position, chunk map, and candidate supplementation content are otherwise held constant. Compare the exact current files; if either changes, record its version or commit before running.
 
 ## 1. What this test can establish
 
@@ -97,4 +97,4 @@ Preserve both outputs. Do not overwrite either import with a synthesis of the re
 
 ## 7. Current status
 
-**Prepared, not executed.** The passive counterpart and comparison conditions are specified. No independent fresh-session passive/active output pair has yet been collected, so no comparative effect is claimed.
+**Prepared, not executed.** The passive and relational imports now share the same interpretive task. No independent fresh-session output pair has been collected, so no comparative effect is claimed. The relational import was revised after the first exploratory interpretive pass; that pass is not an independent trial of either current import.
