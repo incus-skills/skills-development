@@ -4,8 +4,9 @@ This area keeps two related investigations distinct:
 
 1. [Investigative ecology and projections](investigative-ecology/README.md) examines the conceptual and methodological decomposition currently under investigation.
 2. [Substrate affordances](substrate-affordances/README.md) examines existing systems for structures and capabilities that might be adopted, extended, or used to inform that decomposition.
+3. [Selective activation and interpretive expenditure](selective-activation-and-interpretive-expenditure/README.md) examines the relationship between maintained information, selectively activated context, reconstruction work, and cumulative token expenditure—including candidate substrate and multi-agent strategies.
 
-The first is not an implementation specification. The second is not a platform-selection or adoption exercise. They can inform one another, but neither is subordinate to the other.
+These investigations are related but distinct. The first is not an implementation specification. The second is not a platform-selection or adoption exercise. The third does not prescribe a retrieval architecture, substrate, agent topology, or chunking strategy. They can inform one another, but none is subordinate to another.
 
 ## Current distinction
 
@@ -24,6 +25,6 @@ The accumulated projections are intended to provide RSR in aggregate. This does 
 
 Substrate examination may reveal affordances, constraints, and alternative decompositions that change how the current investigation is understood. Such findings should be brought back as observations with their source and limitations, not silently converted into architectural requirements.
 
-Conversely, the current investigation provides questions with which to examine a substrate. It should not predetermine the substrate's form or force it into a model already chosen.
+The selective-activation investigation asks a different question: how maintained structure is activated and worked with under finite interpretive contexts, and what expenditure is incurred in doing so. Substrate affordances and agent arrangements may become candidate responses, but remain subject to investigation rather than being promoted to requirements.
 
-Neither investigation is a prescribed sequence of stages. They may proceed independently, intersect, or perturb one another when evidence warrants it.
+The investigations are not a prescribed sequence of stages. They may proceed independently, intersect, or perturb one another when evidence warrants it.
