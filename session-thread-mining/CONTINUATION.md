@@ -187,10 +187,10 @@ These are investigation questions, not requirements to be filled by assumption.
 ## 7. Resumption instructions
 
 1. Read this trace.
-2. Read [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md).
+2. Read [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md) and its [test landscape](../cross-terrain-structural-chunking/TEST-LANDSCAPE.md).
 3. Read [CHUNKING-APPLICATION.md](CHUNKING-APPLICATION.md), then the conceptual [README.md](README.md).
 4. Read the operational [SKILL.md](SKILL.md), now version `1.1.0`, and verify that its conversation-specific procedure remains consistent with the shared capability.
-5. Obtain or select an actual conversation export, then resume with Section 5: inspect its structure and test task-sufficient representation, especially across non-adjacent turns. The export is not currently present in the Library.
+5. Select an available specimen from the test landscape and resume with Section 5: inspect its actual structure and test task-sufficient representation. An official ChatGPT export, DeepSeek JSON export, and scientific paper remain prospective; the next test need not wait for all of them.
 6. Preserve the distinctions in Sections 1–3 and update this trace only when repository state or the investigation's position materially changes.
 
 Do not claim parser implementation, automated import, operational validation, or cross-terrain generality. Do not convert the shared capability into a universal chunking recipe or a catalogue of terrain-specific strategies.
