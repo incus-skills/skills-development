@@ -60,7 +60,7 @@ Do not infer original speaker attribution, message order, or branch lineage from
 
 Any analytical chunks should be constructed in service of this reconstruction objective, with source references, boundary rationale, dependencies, exclusions, uncertainty, and observer position retained. Chunking is a means of preserving the reconstructed third-observer position, not a replacement objective.
 
-### 5.1 Paired import-effect probe
+### 5.1 Paired relational-import probe
 
 The relational C-facing import is retained in [IMPORT.md](../session-thread-mining/experiments/rss-flat-source/IMPORT.md). A passive counterpart, [IMPORT-PASSIVE.md](../session-thread-mining/experiments/rss-flat-source/IMPORT-PASSIVE.md), preserves the same source-supported reconstruction, chunks, dependencies, candidate supplementations, and interpretive task while presenting unresolved matters separately with their local consequences and possible resolution evidence.
 
