@@ -136,40 +136,51 @@ The following changes have been made on `cross-terrain-structural-chunking`:
 
 These are conceptual and procedural specifications. They do not establish that the new capability is empirically adequate, that a chunking implementation exists, or that a parser/import mechanism has been validated.
 
-## 5. Next task — investigate source representations and structural adequacy
+## 5. Next task — reconstruct the third observer from flattened material
 
-The test landscape has been broadened. The current RSS Markdown document is one available source representation, not a substitute for other candidate sources and not a complete conversation export. Candidate work should distinguish **terrain** from **source representation/serialization**: multiple formats may represent the same terrain, while different terrains may expose different kinds of load-bearing structure.
+The current objective is to reconstruct a **third observer position from a flattened source document**. This is distinct from parsing an export format to recover the original conversation's encoded structure. The former is the current investigation; the latter is a separate, later investigation.
 
-See [TEST-LANDSCAPE.md](../cross-terrain-structural-chunking/TEST-LANDSCAPE.md) for the current candidate landscape and comparison boundaries.
+A flattened document may have lost message identities, speaker attribution, timestamps, branches, and interactional lineage while retaining content from which aspects of a third observer position can be reconstructed. Conversely, an export that preserves rich message structure does not automatically reveal that observer position.
 
-### 5.1 Candidate source representations and terrains
+See [TEST-LANDSCAPE.md](../cross-terrain-structural-chunking/TEST-LANDSCAPE.md) for the candidate landscape and the deliberate ordering of investigations.
 
-1. **Curated Markdown transcript (available):** use the RSS document for an exploratory content-structure exercise. It can support examination of non-contiguous conceptual development, repeated formulations, editorial organization, and dependencies. Its curation and Markdown form do not establish original speaker attribution, message identities, timestamps, or branch lineage.
-2. **Official ChatGPT session export (prospective):** inspect the actual exported structure before deciding what it preserves, including message identities, branching, parent/child relationships, metadata, and alternative continuations where present. Do not assume that the export preserves every aspect of the live session.
-3. **DeepSeek JSON export with embedded Markdown (prospective):** inspect the actual JSON schema, message records, metadata, content representation, and any explicit conversation relationships. Do not infer capabilities from the format description alone.
-4. **Scientific papers (prospective terrain):** investigate the relationships that matter for a stated question, potentially including claims, argument structure, methods, results, figures, tables, qualifications, limitations, and cited research. These are candidate observations, not a mandatory paper schema.
+### 5.1 Current source and objective
 
-ChatGPT and DeepSeek are different source representations of conversation sessions; they should not automatically be counted as separate terrains. Scientific papers offer a contrasting terrain. Curated Markdown is a representation whose relationship to an original source must be established rather than presumed.
+The supplied RSS Markdown document is the current flattened source specimen. The immediate task is to determine what can be reconstructed about the third observer's distinctions, relationships, interpretive development, and position from the content preserved in that document.
 
-### 5.2 Test sequence
+The earlier exercise proposed purpose-relative groupings around RSS methodology, preservation targets, and development-partner operationalization. That is preliminary structural observation; it should not be treated as having completed the present third-observer reconstruction objective. Revisit the source with the objective explicit.
 
-1. **Describe the source and its limits.** Record the actual file format, source scope, units, identities, ordering, relationships, metadata, omissions, flattening, editorial transformations, and ambiguities that can be observed. Separate explicit structure from reconstructed relationships and unknowns.
-2. **State an investigative purpose.** Identify what another observer should be able to reconstruct, interpret, or challenge. Do not assess sufficiency without this purpose.
-3. **Reconstruct a bounded development or argument.** Select a meaningful case supported by the source. For conversation sources, this may involve non-adjacent contributions, corrections, branches, or qualifications. For papers, it may involve a claim and its evidential, methodological, or qualifying dependencies.
-4. **Construct purpose-relative analytical representation(s).** Record selected source references, relationship evidence, boundary rationale, cross-chunk dependencies, exclusions, observer position, and uncertainty. Do not let source-format boundaries dictate chunk boundaries.
-5. **Assess reduction and sufficiency together.** Determine whether omissions could change the interpretation or impair reconstruction, and whether included material serves the stated purpose. Token count alone is not an adequacy criterion.
-6. **Compare representations only where comparison is grounded.** If the same or related material is available in more than one format, distinguish structure explicitly encoded in one representation from relationships reconstructed from content in another. Do not treat one format as the universal reference model.
-7. **Keep local and shared findings separate.** Format-specific extraction, parsing, and serialization belong with the relevant adapter or terrain application. The shared capability concerns structural observation, purpose-relative selection, provenance, dependencies, uncertainty, reduction, and adequacy—not a catalogue of parsers or local recipes.
-8. **Record limits and counterexamples.** A successful example in one source or terrain does not establish cross-terrain generality. Feed back to the shared skill only observations that genuinely challenge or support a reusable capability.
-9. **Consider implementation only after observation.** Parser, adapter, schema, and context-window strategy remain separate decisions justified by actual source structure and demonstrated representational needs.
+The investigation should establish:
 
-### 5.3 Current evidence and source availability
+1. What evidence in the document supports identifying a third observer position?
+2. Which distinctions, relationships, questions, corrections, or interpretive developments belong to that position?
+3. How does the position relate to the source material and any represented A–B interaction, without assuming unavailable turn-level attribution?
+4. What is source-supported reconstruction, what is observer interpretation or inference, and what remains indeterminate?
+5. What representation would preserve the observer position and its development for a stated downstream purpose?
 
-The supplied RSS Markdown document has supported a preliminary structural exercise and candidate non-contiguous analytical groupings. Treat that exercise as evidence about this curated textual representation only. It does not validate original conversation reconstruction, message-level A–B relationships, branch handling, or the full Session Thread Mining procedure. Any proposed chunk groupings remain purpose-relative and should be retained with their source references, rationale, dependencies, and limitations.
+Do not infer original speaker attribution, message order, or branch lineage from editorial arrangement alone. Preserve the distinction between content that survives flattening and interactional provenance that the document does not expose.
 
-No official ChatGPT export, DeepSeek JSON export, or scientific paper has yet been examined as part of this test sequence. Do not claim their structural properties before inspecting actual specimens. The next empirical step can use whichever candidate source becomes available; it need not wait for every format.
+### 5.2 Later candidate investigations
 
-If a partial transcript or curated document is used, declare its scope and missing structural information before assessing adequacy. Do not substitute remembered excerpts or summaries while describing them as raw exports.
+The order is deliberate:
+
+1. **Current flattened RSS source:** pursue the third-observer reconstruction described above.
+2. **Other flattened documents, potentially including a scientific paper:** consider these only where they offer a useful challenge or contrast. State a suitable investigative question for each; do not assume that the third-observer distinctions or the RSS source's structure transfer unchanged.
+3. **Official ChatGPT and DeepSeek exports:** if included, test these last. Their purpose would be to investigate what source structure is explicitly encoded in export formats and how that differs from reconstruction based on flattened content. They are not prerequisites for the current objective.
+
+ChatGPT and DeepSeek are candidate representations/serializations of conversation sessions, not automatically separate terrains. Scientific papers are a possible contrasting terrain. No specimen's properties should be asserted before inspection.
+
+### 5.3 Chunking and adequacy within the current objective
+
+Analytical chunking serves the third-observer reconstruction; it is not a substitute for it. First establish the observer position and the relationships that support its reconstruction. Then construct purpose-relative representations that retain source references, boundary rationale, dependencies, exclusions, uncertainty, and observer position.
+
+Assess reduction and sufficiency together against the declared downstream purpose. Do not use token count, Markdown headings, or apparent textual sections as default chunk boundaries. Do not make a representation appear more certain or historically complete than the flattened source permits.
+
+### 5.4 Current evidence and limits
+
+The RSS Markdown document has previously supported a preliminary structural exercise and candidate non-contiguous groupings. That exercise did not, by itself, complete or validate reconstruction of the third observer position. It also does not validate original message-level A–B relationships, branch handling, export parsing, or the full Session Thread Mining procedure.
+
+No official ChatGPT export, DeepSeek JSON export, or scientific paper has yet been examined in this investigation. Export-format parsing remains last in the current test order and should be undertaken only if it serves a distinct, explicit question after the flattened-source work.
 
 ## 6. Questions deliberately left open
 
