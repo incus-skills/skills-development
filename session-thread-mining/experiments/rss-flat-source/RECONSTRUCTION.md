@@ -196,7 +196,7 @@ A subsequent AI context should receive:
 4. the local A–B recovery and wider attribution limits in Section 5;
 5. the unresolved relations described in Section 6, including how attribution, chronology, candidate lineage, prompt-effect evidence, and the missing MFHIS condition constrain one another;
 6. the candidate supplementations in Section 7 with their evidential status;
-7. the downstream question: how can the development-partner prompt and active insufficiencies change further interpretation without being mistaken for recovered source history?
+7. the downstream question: how do the development-partner prompt and interacting unresolved matters condition further interpretation without being mistaken for recovered source history?
 
 The import should not require the entire 1,415-line document to be repeated if these references and source anchors remain available. The source itself must remain accessible for challenge and reinspection.
 
