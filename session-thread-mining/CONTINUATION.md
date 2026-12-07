@@ -54,7 +54,7 @@ Terrain-specific extraction, serialization, schemas, and operational strategies 
 - observer positions and traversal;
 - C interpretation and the selected representation made available for further interpretation.
 
-The existing operational [SKILL.md](SKILL.md) continues to define conversation source inspection, observer positions, traversal, A–B–C records, C import-and-inference, insufficiency, supplementation, and validation. Its chunking operation is to be read within the shared capability and the conversation-specific application boundary; the former turn/range-oriented examples are not a universal chunking prescription. A subsequent harmonisation pass should remove any wording that could still be read as privileging message boundaries over reconstructed relationships.
+The operational [SKILL.md](SKILL.md) has now been harmonised with the shared capability and the conversation-specific application boundary. Its chunking section distinguishes source units, reconstructed session structure, and analytical chunks; makes chunk construction purpose-relative; preserves non-contiguous and cross-chunk relationships; and replaces turn/range-first boundary guidance. The existing observer, A–B–C, C import-and-inference, insufficiency, supplementation, and validation concerns remain conversation-specific.
 
 ### 2.3 Chunking, import, and C interpretation remain distinct
 
@@ -132,7 +132,7 @@ The following changes have been made on `cross-terrain-structural-chunking`:
 - Added `session-thread-mining/CHUNKING-APPLICATION.md` — conversation-specific application.
 - Updated `session-thread-mining/README.md` — distinguishes shared capability from session application and explains non-contiguous analytical chunks.
 - Updated root `README.md` — indexes the new capability and application.
-- This continuation trace is being updated to replace the prior immediate-next-task assumption.
+- Harmonised `session-thread-mining/SKILL.md` with the shared capability; skill version advanced to `1.1.0`.
 
 These are conceptual and procedural specifications. They do not establish that the new capability is empirically adequate, that a chunking implementation exists, or that a parser/import mechanism has been validated.
 
@@ -170,7 +170,7 @@ These are investigation questions, not requirements to be filled by assumption.
 1. Read this trace.
 2. Read [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md).
 3. Read [CHUNKING-APPLICATION.md](CHUNKING-APPLICATION.md), then the conceptual [README.md](README.md).
-4. Read the current operational [SKILL.md](SKILL.md), noting that its chunking section still needs harmonisation with the shared capability and application boundary.
+4. Read the operational [SKILL.md](SKILL.md), now version `1.1.0`, and verify that its conversation-specific procedure remains consistent with the shared capability.
 5. Resume with Section 5: inspect an actual session export and test task-sufficient structural representation, especially across non-adjacent turns.
 6. Preserve the distinctions in Sections 1–3 and update this trace only when repository state or the investigation's position materially changes.
 
