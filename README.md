@@ -27,6 +27,7 @@ This repository is independent of any one skills tree. In particular, it does no
 | [diagram-policy/POLICY.md](diagram-policy/POLICY.md) | Normative Mermaid diagram requirements |
 | [diagram-policy/SKILL.md](diagram-policy/SKILL.md) | Portable operational skill implementing the diagram policy |
 | [cross-terrain-structural-chunking/SKILL.md](cross-terrain-structural-chunking/SKILL.md) | Shared capability for structural observation, purpose-relative chunk construction, provenance, and adequacy assessment across terrains |
+| [cross-terrain-structural-chunking/TEST-LANDSCAPE.md](cross-terrain-structural-chunking/TEST-LANDSCAPE.md) | Candidate source representations and contrasting terrains for investigating structural chunking; records test scope and limits without prescribing format-specific recipes |
 | [session-thread-mining/README.md](session-thread-mining/README.md) | Conceptual overview of the conversation-terrain investigation, observer model, C interpretive role, preservation concerns, and relationship to shared chunking |
 | [session-thread-mining/SKILL.md](session-thread-mining/SKILL.md) | Portable procedure for conversation source inspection, observation-point selection, traversal, independent observer analysis, A–B–C interpretation, reconciliation, and validation |
 | [session-thread-mining/CHUNKING-APPLICATION.md](session-thread-mining/CHUNKING-APPLICATION.md) | Conversation-specific application of the shared chunking capability; separates messages as source units from purpose-bounded analytical chunks |
