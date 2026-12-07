@@ -67,6 +67,41 @@ This is a reconstruction of the position expressed by the document, not a claim 
 
 The development-partner prompt adds an operational orientation: it attempts to make this observer position available to a later AI context. The prompt therefore functions simultaneously as a preservation artifact and as an intervention into subsequent interpretation.
 
+### 3.1 Reconstructive observer
+
+From the source-led position, the document supports a development from a methodology for working under incomplete visibility towards an explicit ecology of recursive observation and preservation. The supported movements are:
+
+1. The object is not a finished artifact but an emerging topology whose structure is not yet fully visible.
+2. Submissions and crystallized artifacts act as pressure injections that change the ecology and the observer.
+3. Distinction extraction increases observational resolution; refinement is framed as gradient correction rather than editing.
+4. Projection-terrain collapse is identified as a central risk.
+5. Preservation targets differentiate into topology, lineage, reconstructive sufficiency, and stabilization path.
+6. A development-partner role and prompt are constructed to preserve the observer discipline in a later AI context.
+7. AOR, TLR, and RSR are related to the emergence of distinct preservation targets, while their full emergence lineage remains incomplete.
+
+This is a conceptual development reconstructed from the surviving formulations. The source does not provide a complete event-by-event TLR.
+
+### 3.2 Intentional observer
+
+Taking the development-partner prompt as an expression of the intended outcome, the document is attempting to communicate a particular mode of AI participation:
+
+- do not optimize primarily for answer completion, coherence, or closure;
+- preserve visibility while the topology is still emerging;
+- treat submissions as potentially incomplete pressure injections;
+- identify distinctions, tensions, dependencies, stabilization events, and collapse pressures;
+- treat stabilization as something to explain, not as an origin;
+- preserve multiple preservation targets without assuming one subsumes another;
+- allow errors and incomplete crystallizations to expose structure;
+- produce outputs that let future observers resume movement without recreating the whole ecology.
+
+The prompt makes these requirements explicit, but the source does not establish whether a clean-session model actually behaved accordingly. The intended specification and its achieved effect remain separate.
+
+### 3.3 Relationship between the observer positions
+
+The reconstructive observer identifies how the methodological position and its artifacts are expressed and differentiated in the surviving document. The intentional observer reads the development-partner prompt as an attempt to specify how a later AI should participate in that ecology. They are complementary views of the same material, not successive processing stages.
+
+A productive tension remains: the prompt strongly emphasizes delaying interpretation and not destroying observationally productive distinctions, while the later investigation recognizes that model inference can itself be invited as a candidate completion. These need not conflict if candidate generation remains distinguishable from source reconstruction and does not close the tension that made it useful. The source does not yet specify that relationship in full; the current Session Thread Mining skill now carries it as an explicit operational concern.
+
 ## 4. Relative development and the document's non-linear editorial structure
 
 A critical source feature changes how the document must be traversed.
