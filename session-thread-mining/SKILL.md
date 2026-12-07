@@ -1,9 +1,9 @@
 ---
 name: session-thread-mining
 description: Extracts, chunks, and analyses AI conversation sessions while preserving source structure, observation position, traversal, independent observer analyses, provenance, and reconstructability.
-version: "1.1.0"
+version: "1.2.0"
 metadata:
-  version: "1.1.0"
+  version: "1.2.0"
   policy_revision: "2.3"
 ---
 
@@ -17,8 +17,9 @@ metadata:
 4. Apply [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md) to construct purpose-bounded analytical chunks from reconstructed structure; do not equate message boundaries with chunk boundaries.
 5. Analyse interactional relationships and accumulate observer interpretations without substituting them for source evidence.
 6. Complete independent observer analyses before reconciliation.
-7. Where further AI interpretation is in scope, make a scoped, provenance-bearing import available to C; keep insufficiencies and inferred supplementation separately attributable.
-8. Validate provenance, coverage, uncertainty, and reconstructability.
+7. Where further AI interpretation is in scope, make a scoped, provenance-bearing import available to C; carry unresolved insufficiencies as active interpretive structure where useful, not merely as passive missing-item notes.
+8. Observe how the imported representation affects further interpretation; revise the representation, active tensions, and candidate supplementations as new distinctions emerge.
+9. Validate provenance, coverage, uncertainty, and reconstructability.
 9. Publish the analysis artifacts with their limitations and unresolved matters.
 
 Do not treat a linear export as a complete conversation tree, a chunk as a summary, or a final outcome as proof of historical intention.
@@ -520,7 +521,8 @@ The import should make the following available, by reference where possible:
 - reconstructive and intentional observer findings, kept separately attributable;
 - A–B–C records, with each C interpretation linked to its observer position;
 - coverage information, ambiguity, provenance gaps, and known insufficiencies;
-- any prior candidate supplementations and their current evidential status, without presenting them as source facts.
+- any prior candidate supplementations and their current evidential status, without presenting them as source facts;
+- material insufficiencies, including their structural position, continuing consequence, and any deliberate interpretive role they should retain.
 
 The import is a selection for a stated interpretive purpose, not an assertion that the selected material is complete. Record what was included, excluded, or unavailable and why. Prefer references to stable source and analysis artifacts over detached copying. If content must be copied into the interpretive context, retain its source identity and location.
 
@@ -539,6 +541,8 @@ An insufficiency may concern a missing or ambiguous:
 - transition, decision, or rationale;
 - coverage area or corroborating evidence.
 
+An insufficiency is not necessarily inert. Once located in relation to the structure that remains, it may continue to matter even when it cannot be resolved. It may preserve a tension, invite candidate completion from the model's learned patterns, or redirect subsequent attention and reasoning. These effects are possible affordances, not guaranteed model behaviours and not evidence that a candidate completion is historically true.
+
 For each material insufficiency, record:
 
 | Field | Description |
@@ -549,8 +553,11 @@ For each material insufficiency, record:
 | Relevant source and chunk references | What was examined and where the limit appears. |
 | Coverage and observer position | Which material and interpretive position expose the insufficiency. |
 | Consequence | Why the gap matters to the requested reconstruction or interpretation. |
-| Resolution evidence needed | Further source material, independent evidence, or investigation that could resolve it. |
-| Status | Open, partially addressed, externally corroborated, contradicted, or otherwise explicitly qualified. |
+| Structural position | Which surviving distinctions, relationships, alternatives, or dependencies the insufficiency qualifies or interrupts. |
+| Interpretive role, if any | Whether retaining the insufficiency should maintain a tension, invite candidate completion, redirect attention, or constrain premature closure. Do not assign a role merely because a gap exists. |
+| Continuing prompt or constraint | What a later observer/model should continue to ask, consider, or avoid assuming while the insufficiency remains open. |
+| Resolution evidence needed | Further source material, independent evidence, or investigation that could resolve or challenge it. |
+| Status | Open, partially addressed, externally corroborated, contradicted, or otherwise explicitly qualified. Keep evidential status distinct from whether the insufficiency remains interpretively active. |
 
 An unavailable relationship in an export is not proof that the relationship never existed. Distinguish a limitation of the available record from a demonstrated absence in the historical interaction. A finding that an insufficiency cannot presently be resolved is a valid result.
 
@@ -572,6 +579,30 @@ For each candidate supplementation, record:
 | Evidential status | Unverified, provisionally supported, independently corroborated, contradicted, superseded, or unresolved, with rationale. |
 
 Keep the candidate linked to the insufficiency it addresses. Do not silently insert it into the reconstructed source, rewrite a source-supported finding, or describe it as historical intent. Multiple candidates may remain in parallel. A candidate can be useful while unverified, provided its status and validation needs remain visible.
+
+### 7.11 The reconstructed representation as an active interpretive structure
+
+The representation made available to C is not merely a container of recovered content and a list of losses. It is an interpretive construction: a new arrangement of source-supported material, reconstructed relationships, observer interpretations, candidate supplementations, and unresolved insufficiencies. It is not the original conversation structure recovered intact. Its arrangement can itself affect what becomes available and salient in subsequent interpretation.
+
+Where the source and investigative purpose support it, preserve an insufficiency in a form that allows it to continue doing work:
+
+- **Tension:** retain competing or incomplete relationships so that later interpretation does not silently resolve them.
+- **Completion prompt:** make a gap available for candidate explanations, distinctions, or relationships drawn from the model's learned patterns. Such candidates remain supplementation with separate provenance; they are not recovered source evidence.
+- **Trajectory influence:** state what the gap should keep in view, what it should cause the next observer to examine, or which premature assumptions it should constrain, even if no completion is proposed.
+
+These are coexisting possibilities, not mandatory stages or a universal gap taxonomy. A gap may be useful without prompting a completion. A prompt may produce no useful candidate. A changed reasoning trajectory must be observed rather than presumed.
+
+When preparing or using an import:
+
+1. Preserve the insufficiency and its relationship to the surviving structure, not just the fact that something is missing.
+2. Carry forward its consequence, interpretive role (if one is warranted), and continuing prompt or constraint.
+3. Allow the next interpretation to propose, reject, compare, or leave candidate completions unresolved.
+4. Record which new distinctions, questions, candidate relationships, or constraints actually emerged in response.
+5. Revisit the representation when those effects expose a new relationship or a different insufficiency.
+
+This creates a recursive relationship between reconstruction and interpretation. The imported representation can influence subsequent reasoning; subsequent reasoning can expose changes needed in the representation. Do not confuse this induced interpretive topology with historical source structure, and do not claim a trajectory effect merely because the prompt was included.
+
+A useful test is to compare two imports of the same source-supported material and investigative question: one that records an insufficiency only as missing information, and one that also carries its structural position and intended interpretive role. Observe whether the latter changes the distinctions, candidate completions, questions, alternatives, or premature closures in the resulting interpretation. Keep the comparison qualitative and inspect the actual outputs; do not assume a fixed score or that one treatment must always be superior.
 
 If later evidence supports or contradicts a candidate, add that evidence with its own provenance and update the candidate's status. Do not retrospectively reclassify the original inference as source content. Preserve the history of the inference and the evidence that changed its status.
 
@@ -785,6 +816,9 @@ Where the optional C interpretive extension is used, verify:
 - Are C interpretation records distinguishable from the wider AI interpretive context?
 - Is each material insufficiency linked to the source limitation and the consequence it creates?
 - Is each candidate supplementation linked to the insufficiency it addresses?
+- Are material insufficiencies represented with their structural position and consequences, rather than only as missing-item labels?
+- Where an insufficiency is intended to remain active, is its interpretive role and continuing prompt or constraint preserved?
+- Has any claimed effect on subsequent interpretation been observed in the resulting output, rather than inferred from the presence of a prompt?
 - Are reasoning, assumptions, alternatives, and validation needs recorded?
 - Can a reader distinguish unverified inference from independently corroborated evidence?
 - Has any candidate been silently promoted into source reconstruction or historical intent?
@@ -873,7 +907,8 @@ A session-mining operation is complete only when its requested scope has been ex
 | Analytical chunking | Task-sufficient representations have stable identifiers, source references, boundary rationale, and dependencies |
 | Interactional analysis | A/B source relationship and independent C interpretation retained where applicable |
 | Interpretive import | Where requested, imported scope, references, exclusions, and limitations recorded; otherwise explicitly not performed |
-| Insufficiency handling | Material gaps recorded with consequences and resolution evidence, or explicitly not applicable |
+| Insufficiency handling | Material gaps recorded with consequences and resolution evidence; where useful, their active interpretive role and continuing constraints are preserved, or explicitly not applicable |
+| Interpretive feedback | Where C interpretation is in scope, record what the imported representation actually changed or exposed and whether the reconstruction was revised in response |
 | Supplementation | Candidate inferences remain separately attributable and evidentially qualified; no candidate is required |
 | Corroboration | Independent supporting or challenging evidence is traceable and does not rewrite the origin of an inference |
 | Reconstructive analysis | Completed when requested |
