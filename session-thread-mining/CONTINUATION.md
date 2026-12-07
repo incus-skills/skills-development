@@ -228,7 +228,7 @@ Do not claim parser implementation, automated import, operational validation, or
 
 ## 9. Related investigation — ecological representation and substrate affordances
 
-A related repository-level investigation has been opened separately from the current Session Thread Mining / Cross-Terrain Structural Chunking work. Its entry point is [Investigations](../../investigations/README.md).
+A related repository-level investigation has been opened separately from the current Session Thread Mining / Cross-Terrain Structural Chunking work. Its entry point is [Investigations](../investigations/README.md).
 
 It maintains two distinct lines of inquiry:
 
