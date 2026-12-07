@@ -6,15 +6,15 @@
 
 **Conditions:**
 - [Passive import](IMPORT-PASSIVE.md): same source-supported reconstruction, chunks, dependencies, candidate supplementations, and interpretive task; insufficiencies are recorded as unresolved information with consequences and resolution evidence.
-- [Active import](IMPORT.md): same material; insufficiencies additionally retain their structural position, interpretive role where warranted, and continuing prompt or constraint.
+- [Relational import](IMPORT.md): same material; unresolved matters are represented through the ways they constrain, qualify, or depend on one another. No fixed interpretive role or continuing prompt is assigned unless the particular relation warrants it.
 
 The intended difference is whether the unresolved matters are presented as separate local limitations or as an interacting set of constraints. The task, source-supported content, observer position, chunk map, and candidate supplementation content are otherwise held constant. Compare the exact current files; if either changes, record its version or commit before running.
 
 ## 1. What this test can establish
 
-The comparison can provide evidence about the effects of these two representations in the tested model, task, and context conditions. It cannot establish a universal advantage for active representation, prove access to a model's training data, or recover historical facts absent from the source.
+The comparison can provide evidence about the effects of these two representations in the tested model, task, and context conditions. It cannot establish a universal advantage for relational representation, prove access to a model's training data, or recover historical facts absent from the source.
 
-The existing `INTERPRETIVE-PASS-02.md` is not one side of this controlled comparison. It was produced in a continuing context that had already encountered the source and earlier analysis. It remains an exploratory application and must not be treated as an independent active-condition trial.
+The existing `INTERPRETIVE-PASS-02.md` is not one side of this controlled comparison. It was produced in a continuing context that had already encountered the source and earlier analysis. It remains an exploratory application and must not be treated as an independent relational-condition trial.
 
 ## 2. Run conditions
 
