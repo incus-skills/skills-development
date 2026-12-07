@@ -74,4 +74,4 @@ Likewise, the shared skill should not become a catalogue of recipes for conversa
 
 ## 7. Current status
 
-This application boundary is a procedural clarification, not evidence that an export parser or chunking implementation has been validated. The next empirical work must test the distinctions against an actual session export, including cases where the relevant structure spans non-adjacent turns. It should record where the shared capability is sufficient, where conversation-specific handling is required, and where either remains inadequate or uncertain.
+The operational Session Thread Mining skill has been harmonised with this application boundary (version 1.1.0). This remains a procedural specification, not evidence that an export parser or chunking implementation has been validated. The next empirical work must test the distinctions against an actual session export, including cases where the relevant structure spans non-adjacent turns. It should record where the shared capability is sufficient, where conversation-specific handling is required, and where either remains inadequate or uncertain.
