@@ -126,7 +126,28 @@ The following are useful candidates, not established historical facts:
 
 Each candidate remains linked to G1–G5 as appropriate. None is silently promoted into recovered interactional history.
 
-## 8. Task-sufficient representation for further interpretation
+## 8. Analytical chunk construction
+
+The following non-contiguous analytical chunks are constructed from the reconstructed structure for the purpose of preserving the observer position and making it available for further interpretation. They are not source-message partitions and do not imply that the file's textual order is conversation chronology.
+
+| Chunk ID | Source anchors | Load-bearing content | Dependencies and boundary rationale |
+|---|---|---|---|
+| RSS-01 — Ecological methodology | Lines 9–40, 44–83, 117–157, 200–353 | Incomplete visibility; reconstructability; pressure injection; co-change of terrain and observer; distinction development; projection-terrain collapse; multiple preservation targets; error and termination | These non-contiguous passages jointly establish the methodological position. They belong together because later operationalization depends on this underlying ecology, not because they form one continuous transcript segment. |
+| RSS-02 — Development-partner operationalization | Lines 431–747 | Four development layers; clean-session orientation; the development-partner prompt and its operational constraints | Depends on RSS-01. Kept distinct because it turns the methodological position into a prompt intended to condition a later AI context. It is not evidence that the prompt achieved its intended effect. |
+| RSS-03 — Preservation-artifact emergence | Lines 748–762 | AOR, TLR, and RSR related to emergence, lineage, and reconstructive sufficiency as preservation targets; heuristic for anticipating artifact emergence | Depends on RSS-01 and is adjacent to the prompt section, but represents a distinct claim about artifact development and its incomplete lineage. |
+| RSS-04 — Older formulation | Lines 764–1415 | Earlier RSS discussion and a shorter recursive cycle, explicitly marked as older | Compared with RSS-01/02 to observe formulation differences. Its later file position must not be treated as later historical position. The editorial marker is a source-supported relative-time clue, not a full chronology. |
+
+**Cross-chunk relationships**
+
+- RSS-01 → RSS-02: the prompt operationalizes the observer discipline and preservation concerns expressed in the methodology.
+- RSS-01 → RSS-03: preservation targets become associated with distinct record types.
+- RSS-04 ↔ RSS-01: comparison exposes differences between an explicitly older formulation and a more developed formulation; the intervening lineage is not fully preserved.
+- RSS-02 ↔ G4: the prompt's intended trajectory-shaping function is explicit, while its actual effect remains untested.
+- RSS-02 ↔ G5: the prompt assumes pre-alignment to MFHIS, a dependency not fully represented in this specimen.
+
+**Boundary assessment:** The four chunks are adequate as a compact working import for reconstructing the expressed RSS observer position and identifying its major development concerns. They are not sufficient for a complete historical TLR, original speaker attribution, full branch reconstruction, or evaluation of the prompt's behavioural effect. Those limits are carried by G1–G5 rather than hidden by adding more transcript text.
+
+## 9. Task-sufficient representation for further interpretation
 
 A subsequent AI context should receive:
 
@@ -140,7 +161,7 @@ A subsequent AI context should receive:
 
 The import should not require the entire 1,415-line document to be repeated if these references and source anchors remain available. The source itself must remain accessible for challenge and reinspection.
 
-## 9. What this application demonstrates—and what it does not
+## 10. What this application demonstrates—and what it does not
 
 **Demonstrated in this working application:**
 
