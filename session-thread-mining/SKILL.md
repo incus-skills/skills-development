@@ -580,6 +580,55 @@ For each candidate supplementation, record:
 
 Keep the candidate linked to the insufficiency it addresses. Do not silently insert it into the reconstructed source, rewrite a source-supported finding, or describe it as historical intent. Multiple candidates may remain in parallel. A candidate can be useful while unverified, provided its status and validation needs remain visible.
 
+### 7.12 Collapse warnings and tensions as diagnostic control surfaces
+
+An unresolved tension can do more than preserve alternatives or invite completion. Where an investigative terrain has identifiable collapse patterns, a tension can be retained as a **diagnostic control surface**: its relationship to a warning indicates what kind of interpretive degeneration may be occurring and where the observer can re-enter the discipline.
+
+Do not assume that every tension is a warning, that every warning has a single cause, or that every terrain shares the same collapse profile. The skill must support terrain-specific diagnostic profiles rather than impose a universal list.
+
+A diagnostic profile should make the following relationship explicit:
+
+| Element | Function |
+|---|---|
+| Collapse warning | A recognizable pattern indicating that the interpretive movement may be degenerating |
+| Observable signal | What in the current reasoning, representation, or interaction indicates that the warning may be active |
+| Tension/control surface | The distinction, unresolved relation, or pressure whose preservation makes the degeneration detectable |
+| Discipline re-entry point | The observer move to return to when the warning is detected |
+| Re-entry action | What the observer should inspect, distinguish, reconstruct, or reorient |
+| Feedback evidence | What changed after re-entry, including whether the warning was misdiagnosed or remains active |
+
+The following diagnostic cascade is a terrain-specific profile supplied for the RSS/MFHIS observer discipline. Preserve its wording and mapping when applying that profile; do not generalize its six stages to every other terrain without observation.
+
+| Collapse warning | Degeneration to detect | Observer-discipline re-entry |
+|---|---|---|
+| Premature Compression | Treating emerging structure as already understood | Observation |
+| Semantic Gravitation | Treating terms by conventional definition rather than observed functional role | Relation |
+| Representation Substitution | Treating a projection as the thing projected | Topology |
+| Summary Collapse | Replacing reconstructable structure with compressed description | Reconstruction |
+| Provenance Loss | Retaining conclusions while discarding emergence pathways | Reorientation |
+| Position Drift | Losing the observational position while retaining the vocabulary | Recursive Loop |
+
+The warnings are described as a cascade because one degeneration may enable or intensify another. Do not force them into a mandatory linear sequence or assume that all six must occur. Detect the warning that is actually visible and re-enter at its corresponding discipline point.
+
+Operationally:
+
+1. Preserve the relevant tension and its relation to the structure under interpretation.
+2. Notice a possible warning through observable features of the current reasoning or representation; do not diagnose solely from a label.
+3. Identify the corresponding re-entry point in the applicable diagnostic profile.
+4. Re-enter the discipline there rather than reflexively restarting the entire analysis or resolving the tension.
+5. Record what was inspected or changed and whether the warning diminished, persisted, or was reclassified.
+6. Revisit the representation if the diagnostic exposes a missing distinction, lost dependency, or altered observer position.
+
+The collapse itself is not automatically the failure. The failure is allowing a collapse pattern to remain undetected and therefore to govern the continuing interpretation without examination. Detection does not guarantee correction; the observer must test whether re-entry actually restores the relevant conditions.
+
+This adds a control function to active insufficiency representation. A preserved tension may:
+- maintain competing possibilities;
+- invite candidate completion;
+- shape subsequent attention;
+- signal a specific collapse pattern and indicate where to re-enter the observer discipline.
+
+These functions can coexist, but must not be presumed. Record which function is relevant and what was observed.
+
 ### 7.11 The reconstructed representation as an active interpretive structure
 
 The representation made available to C is not merely a container of recovered content and a list of losses. It is an interpretive construction: a new arrangement of source-supported material, reconstructed relationships, observer interpretations, candidate supplementations, and unresolved insufficiencies. It is not the original conversation structure recovered intact. Its arrangement can itself affect what becomes available and salient in subsequent interpretation.
@@ -714,7 +763,8 @@ Artifact names may be adapted to the project, but the logical separation should 
 | Intentional analysis | Records inferred intention and communication requirements. |
 | Interactional observation register | Records A, B, and independent C interpretations with provenance. |
 | Imported interpretive context | Records the scoped source and analysis references made available for further AI interpretation, including exclusions and limitations. |
-| Insufficiency register | Records unsupported or indeterminate elements, why they matter, and what evidence could resolve them. |
+| Insufficiency register | Records unsupported or indeterminate elements, why they matter, what evidence could resolve them, and any continuing interpretive role. |
+| Collapse diagnostic profile | Where the terrain supplies one, records warning patterns, observable signals, associated tensions, discipline re-entry points, and feedback evidence. |
 | Supplementation register | Records candidate AI-inferred responses linked to the insufficiencies they address, with reasoning and evidential status. |
 | Corroboration record | Records independent evidence that supports, challenges, or changes the status of a candidate without rewriting its origin. |
 | Cross-observer comparison | Records agreements, tensions, and contradictions. |
@@ -800,6 +850,9 @@ Check for:
 - summary collapse;
 - provenance loss;
 - position drift;
+- whether an applicable collapse-warning profile was checked against observable signals;
+- whether a detected warning was linked to a preserved tension and an appropriate discipline re-entry point;
+- whether the effect of re-entry was observed rather than assumed;
 - retrospective certainty;
 - branch omission;
 - confusion between correction and historical intent;
