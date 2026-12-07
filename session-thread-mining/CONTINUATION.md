@@ -240,7 +240,7 @@ The first is the current conceptual and methodological inquiry. The second is a 
 Preserve these distinctions:
 
 - The maintained ecology is not identical to any one representation of it.
-- Situated interpretive activity is not reducible to an external relational representation and is not prescribed by it.
+- Producing a projection is a situated interpretive activity; externalising the ecology and its relationships does not require externalising or prescribing that activity.
 - A projection is situated by observer position, purpose, and time; multiple projections may differ.
 - The accumulated projections are intended to provide reconstructive sufficiency in aggregate. Each projection need not be independently sufficient.
 - Existing substrates are sources of possible affordances, not authorities whose metaphors, data models, or architectures must be adopted.
