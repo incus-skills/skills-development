@@ -16,11 +16,11 @@ The relevant cost is not simply the token count of a stored record or the maximu
 
 \[
 T_{total} =
-T_{initial\ context} +
-T_{retrieval} +
-T_{reconstruction} +
-T_{correction} +
-T_{continuation}
+T_{\text{initial context}} +
+T_{\text{retrieval}} +
+T_{\text{reconstruction}} +
+T_{\text{correction}} +
+T_{\text{continuation}}
 \]
 
 These terms are provisional analytical distinctions, not a prescribed measurement schema:
