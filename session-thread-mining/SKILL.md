@@ -787,22 +787,11 @@ Verify:
 
 ### 11.3 Interpretive validation
 
-Check for:
+Examine whether the interpretation is being prematurely stabilized. This may appear as distinctions being compressed before their consequences are understood, familiar meanings overriding observed use, a representation being treated as the terrain itself, a summary displacing reconstructable relationships, provenance being lost, or the observer position drifting. These are possible manifestations, not a required checklist or a separate diagnostic procedure.
 
-- premature compression;
-- semantic gravitation;
-- representation substitution;
-- summary collapse;
-- provenance loss;
-- position drift;
-- whether the interpretation has prematurely narrowed, substituted a representation for its subject, lost relevant provenance, or drifted from its stated observer position;
-- where such a pressure materially affected the analysis, what evidence exposed it and what changed in response;
-- whether the change actually improved or merely redirected the interpretation;
-- retrospective certainty;
-- branch omission;
-- confusion between correction and historical intent;
-- confusion between source evidence and C interpretation;
-- confusion between chunk boundaries and observation boundaries.
+Where such a pressure materially affects the analysis, preserve what exposed it, what changed in response, and whether the change improved or merely redirected the interpretation. Do not infer successful correction from a change in wording.
+
+Also examine retrospective certainty, branch omission, confusion between correction and historical intent, confusion between source evidence and C interpretation, and confusion between chunk boundaries and observation boundaries.
 
 ### 11.4 Import and inference validation
 
