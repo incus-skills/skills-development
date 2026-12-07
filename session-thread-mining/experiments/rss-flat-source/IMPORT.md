@@ -54,44 +54,21 @@ Do not build a chronological narrative by reading from line 1 to line 1,415. Tre
 
 Dependencies: RSS-02 depends on RSS-01; RSS-03 relates the preservation targets in RSS-01 to named record types; RSS-04 is compared with RSS-01/02 but must not be treated as later because of its file position. RSS-02 also depends on MFHIS pre-alignment, which is not fully included here.
 
-## 6. Active insufficiencies — keep these operational
+## 6. Unresolved relations and constraints
 
-These are not passive missing-item notes. Carry their structural position, interpretive role, and constraints into subsequent reasoning. They may invite candidate completion, but no candidate becomes source evidence by being plausible.
+The unresolved matters below are not five equivalent missing items. Preserve how they constrain one another; do not assign each a fixed interpretive role.
 
-### G1 — Wider speaker and turn attribution
+**G1 — Wider speaker and turn attribution.** Beyond the opening request/response relationship, the source does not reliably identify who authored the formulations and prompt. The observer position can still be reconstructed from the document, but historical authorship and interactional lineage cannot be assigned. Keep authorship hypotheses provisional. An original session export or contemporaneous message-level record could resolve or challenge them.
 
-- **What is unresolved:** who authored the formulations and prompt beyond the opening request/response relationship.
-- **Why it matters:** the document's conceptual development can be reconstructed, but its interactional lineage cannot be assigned reliably.
-- **Keep active:** allow competing authorship hypotheses if useful; do not promote them to source facts.
-- **What could resolve it:** original session export or contemporaneous message-level record.
+**G2 — Chronology and branch lineage.** The marker “Older discusion below this point” establishes that the material following it is older than the organized formulation above it. This surviving relation changes traversal and supports comparison between textual strata; it does not recover the full sequence, intervening transitions, or branches. Do not narrate a continuous history from file order. Original session history or reliable editorial provenance could extend the partial ordering.
 
-### G2 — Full chronology and branch lineage
+**G3 — Emergence conditions for AOR, TLR, and RSR.** The source relates these records to preservation targets but does not retain all the pressures, alternatives, and reorientations through which they emerged. Candidate antecedents may be explored, including from the source's own artifact-emergence heuristic. G1 and G2 constrain how such candidates can be attributed and ordered: they may support provisional lineage hypotheses, not historical claims. Earlier records, source sessions, or independent lineage evidence could change this.
 
-- **What is unresolved:** the complete historical sequence and any branches between formulations.
-- **Why it matters:** the explicit older-discussion marker disproves simple file-order chronology, but does not provide the full timeline.
-- **Keep active:** compare textual strata; ask what transitions or alternatives may connect them; do not narrate an unverified continuous sequence.
-- **What could resolve it:** original session history or reliable editorial provenance.
+**G4 — Actual effect of the development-partner prompt.** The source establishes intended function, not achieved effect. This requires observation of subsequent model behaviour, not a candidate historical completion. Useful evidence would be what a later model actually notices, preserves, questions, infers, neglects, or prematurely closes under a specified context.
 
-### G3 — Emergence conditions for AOR, TLR, and RSR
+**G5 — MFHIS pre-alignment dependency.** The opening request assumes pre-alignment to MFHIS, but this import does not contain the complete context or establish how it was supplied. This qualifies interpretation of the prompt and the scope of any G4 comparison. A test without the assumed MFHIS context may still be informative, but it tests a different configuration. The relevant material and evidence of its application would be needed to reconstruct the intended condition.
 
-- **What is unresolved:** the specific perturbations, alternatives, tensions, and reorientations that made each preservation artifact necessary.
-- **Why it matters:** the source relates each artifact to a preservation target but does not preserve a complete TLR.
-- **Keep active:** propose candidate antecedents and relationships as hypotheses; direct attention to missing emergence events; do not assert historical causes without evidence.
-- **What could resolve it:** earlier records, source sessions, or independent lineage evidence.
-
-### G4 — Actual effect of the development-partner prompt
-
-- **What is unresolved:** whether a clean-session model actually changes its interpretive behaviour when primed with this prompt.
-- **Why it matters:** the prompt's intended function is explicit, but intention is not demonstrated effect.
-- **Keep active:** formulate behavioural probes; attend to what the model notices, preserves, questions, infers, and prematurely closes.
-- **What could resolve it:** a matched comparison of subsequent interpretations under controlled context conditions.
-
-### G5 — MFHIS pre-alignment dependency
-
-- **What is unresolved:** the full MFHIS context assumed by the opening request's recommendation to pre-align the clean session.
-- **Why it matters:** this RSS prompt may not reproduce the intended operating conditions by itself.
-- **Keep active:** identify where the missing context could materially change interpretation; do not assume the RSS prompt is self-sufficient.
-- **What could resolve it:** the relevant MFHIS alignment material and evidence of how it was applied.
+The relationships matter more than the identifiers alone. G1 and G2 bound historical claims; G3 must remain provisional within those bounds. A bounded continuation may have sufficient reconstructed structure for a provisional RSR while a complete historical TLR remains unavailable. G4 asks for behavioural evidence, while G5 qualifies what conditions that evidence represents. Do not collapse these into one generic uncertainty or assume that all five need to be resolved before useful interpretation can continue.
 
 ## 7. Candidate supplementations — not source facts
 
@@ -101,7 +78,7 @@ The following candidates may be explored, challenged, or replaced:
 - The development-partner prompt may function as a compact set of interpretive constraints that conditions a new model context to preserve distinctions and resist premature closure.
 - AOR, TLR, and RSR may be understood as artifacts crystallizing around repeatedly exposed preservation requirements.
 
-Each candidate remains linked to G1–G5 as appropriate. Preserve alternatives and the evidence needed to challenge them.
+Keep each candidate's source basis and uncertainty visible. Where it bears on G1–G3, it remains constrained by missing attribution and lineage; do not use it to manufacture historical sequence. A candidate about prompt behaviour does not resolve G4 without observed behaviour. Preserve alternatives and the evidence needed to challenge them.
 
 ## 8. C interpretation task
 
@@ -109,11 +86,11 @@ Continue from this representation; do not merely summarize or restate it.
 
 Investigate:
 
-1. What additional relationships, distinctions, or pressures become visible when the observer position, chunk dependencies, and active insufficiencies are considered together?
+1. What additional relationships, distinctions, or pressures become visible when the observer position, chunk dependencies, and the interacting constraints in Section 6 are considered together?
 2. Which candidate completions are useful to explore, and which gaps should remain deliberately unresolved?
-3. How does G2 alter traversal and interpretation of the source?
+3. How do G1 and G2 jointly constrain historical reconstruction, and how does G2's partial ordering alter traversal?
 4. What further conditions might be necessary for the development-partner prompt to influence a clean-session model as intended?
-5. What would constitute observable evidence that this representation changes subsequent reasoning, rather than merely being included in context?
+5. What would constitute observable evidence that this representation changes subsequent reasoning, and what context conditions (including G5) would that evidence actually test?
 6. Does this reconstruction provide sufficient material for a provisional TLR and RSR, and where do their requirements diverge?
 
 Maintain the following separations:
