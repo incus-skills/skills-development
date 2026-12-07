@@ -19,7 +19,7 @@ metadata:
 6. Complete independent observer analyses before reconciliation.
 7. Where further AI interpretation is in scope, make a scoped, provenance-bearing import available to C; carry unresolved insufficiencies as active interpretive structure where useful, not merely as passive missing-item notes.
 8. Observe how the imported representation affects further interpretation; revise the representation, active tensions, and candidate supplementations as new distinctions emerge.
-9. Validate provenance, coverage, uncertainty, and reconstructability.
+9. Check applicable collapse diagnostics, re-enter the observer discipline where a warning is detected, and record whether the warning changed; validate provenance, coverage, uncertainty, and reconstructability.
 10. Publish the analysis artifacts with their limitations and unresolved matters.
 
 Do not treat a linear export as a complete conversation tree, a chunk as a summary, or a final outcome as proof of historical intention.
@@ -580,6 +580,32 @@ For each candidate supplementation, record:
 
 Keep the candidate linked to the insufficiency it addresses. Do not silently insert it into the reconstructed source, rewrite a source-supported finding, or describe it as historical intent. Multiple candidates may remain in parallel. A candidate can be useful while unverified, provided its status and validation needs remain visible.
 
+### 7.11 The reconstructed representation as an active interpretive structure
+
+The representation made available to C is not merely a container of recovered content and a list of losses. It is an interpretive construction: a new arrangement of source-supported material, reconstructed relationships, observer interpretations, candidate supplementations, and unresolved insufficiencies. It is not the original conversation structure recovered intact. Its arrangement can itself affect what becomes available and salient in subsequent interpretation.
+
+Where the source and investigative purpose support it, preserve an insufficiency in a form that allows it to continue doing work:
+
+- **Tension:** retain competing or incomplete relationships so that later interpretation does not silently resolve them.
+- **Completion prompt:** make a gap available for candidate explanations, distinctions, or relationships drawn from the model's learned patterns. Such candidates remain supplementation with separate provenance; they are not recovered source evidence.
+- **Trajectory influence:** state what the gap should keep in view, what it should cause the next observer to examine, or which premature assumptions it should constrain, even if no completion is proposed.
+
+These are coexisting possibilities, not mandatory stages or a universal gap taxonomy. A gap may be useful without prompting a completion. A prompt may produce no useful candidate. A changed reasoning trajectory must be observed rather than presumed.
+
+When preparing or using an import:
+
+1. Preserve the insufficiency and its relationship to the surviving structure, not just the fact that something is missing.
+2. Carry forward its consequence, interpretive role (if one is warranted), and continuing prompt or constraint.
+3. Allow the next interpretation to propose, reject, compare, or leave candidate completions unresolved.
+4. Record which new distinctions, questions, candidate relationships, or constraints actually emerged in response.
+5. Revisit the representation when those effects expose a new relationship or a different insufficiency.
+
+This creates a recursive relationship between reconstruction and interpretation. The imported representation can influence subsequent reasoning; subsequent reasoning can expose changes needed in the representation. Do not confuse this induced interpretive topology with historical source structure, and do not claim a trajectory effect merely because the prompt was included.
+
+A useful test is to compare two imports of the same source-supported material and investigative question: one that records an insufficiency only as missing information, and one that also carries its structural position and intended interpretive role. Observe whether the latter changes the distinctions, candidate completions, questions, alternatives, or premature closures in the resulting interpretation. Keep the comparison qualitative and inspect the actual outputs; do not assume a fixed score or that one treatment must always be superior.
+
+If later evidence supports or contradicts a candidate, add that evidence with its own provenance and update the candidate's status. Do not retrospectively reclassify the original inference as source content. Preserve the history of the inference and the evidence that changed its status.
+
 ### 7.12 Collapse warnings and tensions as diagnostic control surfaces
 
 An unresolved tension can do more than preserve alternatives or invite completion. Where an investigative terrain has identifiable collapse patterns, a tension can be retained as a **diagnostic control surface**: its relationship to a warning indicates what kind of interpretive degeneration may be occurring and where the observer can re-enter the discipline.
@@ -628,32 +654,6 @@ This adds a control function to active insufficiency representation. A preserved
 - signal a specific collapse pattern and indicate where to re-enter the observer discipline.
 
 These functions can coexist, but must not be presumed. Record which function is relevant and what was observed.
-
-### 7.11 The reconstructed representation as an active interpretive structure
-
-The representation made available to C is not merely a container of recovered content and a list of losses. It is an interpretive construction: a new arrangement of source-supported material, reconstructed relationships, observer interpretations, candidate supplementations, and unresolved insufficiencies. It is not the original conversation structure recovered intact. Its arrangement can itself affect what becomes available and salient in subsequent interpretation.
-
-Where the source and investigative purpose support it, preserve an insufficiency in a form that allows it to continue doing work:
-
-- **Tension:** retain competing or incomplete relationships so that later interpretation does not silently resolve them.
-- **Completion prompt:** make a gap available for candidate explanations, distinctions, or relationships drawn from the model's learned patterns. Such candidates remain supplementation with separate provenance; they are not recovered source evidence.
-- **Trajectory influence:** state what the gap should keep in view, what it should cause the next observer to examine, or which premature assumptions it should constrain, even if no completion is proposed.
-
-These are coexisting possibilities, not mandatory stages or a universal gap taxonomy. A gap may be useful without prompting a completion. A prompt may produce no useful candidate. A changed reasoning trajectory must be observed rather than presumed.
-
-When preparing or using an import:
-
-1. Preserve the insufficiency and its relationship to the surviving structure, not just the fact that something is missing.
-2. Carry forward its consequence, interpretive role (if one is warranted), and continuing prompt or constraint.
-3. Allow the next interpretation to propose, reject, compare, or leave candidate completions unresolved.
-4. Record which new distinctions, questions, candidate relationships, or constraints actually emerged in response.
-5. Revisit the representation when those effects expose a new relationship or a different insufficiency.
-
-This creates a recursive relationship between reconstruction and interpretation. The imported representation can influence subsequent reasoning; subsequent reasoning can expose changes needed in the representation. Do not confuse this induced interpretive topology with historical source structure, and do not claim a trajectory effect merely because the prompt was included.
-
-A useful test is to compare two imports of the same source-supported material and investigative question: one that records an insufficiency only as missing information, and one that also carries its structural position and intended interpretive role. Observe whether the latter changes the distinctions, candidate completions, questions, alternatives, or premature closures in the resulting interpretation. Keep the comparison qualitative and inspect the actual outputs; do not assume a fixed score or that one treatment must always be superior.
-
-If later evidence supports or contradicts a candidate, add that evidence with its own provenance and update the candidate's status. Do not retrospectively reclassify the original inference as source content. Preserve the history of the inference and the evidence that changed its status.
 
 ## 8. Independent analysis and reconciliation
 
@@ -961,6 +961,7 @@ A session-mining operation is complete only when its requested scope has been ex
 | Interactional analysis | A/B source relationship and independent C interpretation retained where applicable |
 | Interpretive import | Where requested, imported scope, references, exclusions, and limitations recorded; otherwise explicitly not performed |
 | Insufficiency handling | Material gaps recorded with consequences and resolution evidence; where useful, their active interpretive role and continuing constraints are preserved, or explicitly not applicable |
+| Collapse diagnostics | Where the terrain supplies a diagnostic profile, record observable warning signals, the tension/control surface, the selected discipline re-entry and action, and feedback on whether the warning diminished, persisted, or was reclassified; otherwise explicitly not applicable |
 | Interpretive feedback | Where C interpretation is in scope, record what the imported representation actually changed or exposed and whether the reconstruction was revised in response |
 | Supplementation | Candidate inferences remain separately attributable and evidentially qualified; no candidate is required |
 | Corroboration | Independent supporting or challenging evidence is traceable and does not rewrite the origin of an inference |
