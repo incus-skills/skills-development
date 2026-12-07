@@ -1,9 +1,9 @@
 ---
 name: session-thread-mining
 description: Extracts, chunks, and analyses AI conversation sessions while preserving source structure, observation position, traversal, independent observer analyses, provenance, and reconstructability.
-version: "1.3.1"
+version: "1.3.2"
 metadata:
-  version: "1.3.1"
+  version: "1.3.2"
   policy_revision: "2.3"
 ---
 
@@ -543,21 +543,16 @@ An insufficiency may concern a missing or ambiguous:
 
 An insufficiency is not necessarily inert. Once located in relation to the structure that remains, it may continue to matter even when it cannot be resolved. It may preserve a tension, invite candidate completion from the model's learned patterns, or redirect subsequent attention and reasoning. These effects are possible affordances, not guaranteed model behaviours and not evidence that a candidate completion is historically true.
 
-For each material insufficiency, record:
+Represent a material insufficiency in relation to the structure that makes it consequential. Make clear, as the particular investigation requires:
 
-| Field | Description |
-|---|---|
-| Insufficiency ID | Stable identifier for the specific gap or limitation. |
-| Related question or claim | What the analysis is trying to establish. |
-| Missing or ambiguous element | What the available representation does not establish. |
-| Relevant source and chunk references | What was examined and where the limit appears. |
-| Coverage and observer position | Which material and interpretive position expose the insufficiency. |
-| Consequence | Why the gap matters to the requested reconstruction or interpretation. |
-| Structural position | Which surviving distinctions, relationships, alternatives, or dependencies the insufficiency qualifies or interrupts. |
-| Interpretive role, if any | Whether retaining the insufficiency should maintain a tension, invite candidate completion, redirect attention, or constrain premature closure. Do not assign a role merely because a gap exists. |
-| Continuing prompt or constraint | What a later observer/model should continue to ask, consider, or avoid assuming while the insufficiency remains open. |
-| Resolution evidence needed | Further source material, independent evidence, or investigation that could resolve or challenge it. |
-| Status | Open, partially addressed, externally corroborated, contradicted, or otherwise explicitly qualified. Keep evidential status distinct from whether the insufficiency remains interpretively active. |
+- what cannot be established from the available material, and which question, claim, or relationship this limits;
+- where the limitation becomes visible, including the surviving evidence, distinctions, dependencies, or alternatives that it qualifies;
+- what follows from leaving it unresolved, and whether it should remain in view as a tension, a question for further investigation, or a constraint on what may responsibly be concluded;
+- what further source material, independent evidence, or investigation could resolve or challenge it.
+
+These are relationships to preserve, not mandatory fields or a fixed insufficiency taxonomy. Give an insufficiency a stable identifier or a more formal record only when the work needs to refer to it independently, track it across artifacts, or compare its changing status. Do not assign an interpretive role merely because information is missing. The role may be absent, may change, or may only become visible through subsequent interpretation.
+
+Keep two matters distinct: whether the evidence gap has been resolved, and whether the unresolved matter continues to affect interpretation. New evidence may address the former without erasing the history of how the latter shaped the investigation.
 
 An unavailable relationship in an export is not proof that the relationship never existed. Distinguish a limitation of the available record from a demonstrated absence in the historical interaction. A finding that an insufficiency cannot presently be resolved is a valid result.
 
@@ -715,7 +710,6 @@ Artifact names may be adapted to the project, but the logical separation should 
 | Interactional observation register | Records A, B, and independent C interpretations with provenance. |
 | Imported interpretive context | Records the scoped source and analysis references made available for further AI interpretation, including exclusions and limitations. |
 | Insufficiency register | Records unsupported or indeterminate elements, why they matter, what evidence could resolve them, and any continuing interpretive role. |
-| Collapse diagnostic profile | Where the terrain supplies one, records warning patterns, observable signals, associated tensions, discipline re-entry points, and feedback evidence. |
 | Supplementation register | Records candidate AI-inferred responses linked to the insufficiencies they address, with reasoning and evidential status. |
 | Corroboration record | Records independent evidence that supports, challenges, or changes the status of a candidate without rewriting its origin. |
 | Cross-observer comparison | Records agreements, tensions, and contradictions. |
