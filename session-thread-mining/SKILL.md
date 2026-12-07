@@ -522,7 +522,7 @@ The import should make the following available, by reference where possible:
 - A–B–C records, with each C interpretation linked to its observer position;
 - coverage information, ambiguity, provenance gaps, and known insufficiencies;
 - any prior candidate supplementations and their current evidential status, without presenting them as source facts;
-- material insufficiencies, including their structural position, continuing consequence, and any deliberate interpretive role they should retain.
+- material insufficiencies in relation to the surviving structure, including their consequences and any continuing relevance supported by the investigation.
 
 The import is a selection for a stated interpretive purpose, not an assertion that the selected material is complete. Record what was included, excluded, or unavailable and why. Prefer references to stable source and analysis artifacts over detached copying. If content must be copied into the interpretive context, retain its source identity and location.
 
@@ -894,7 +894,7 @@ A session-mining operation is complete only when its requested scope has been ex
 | Analytical chunking | Task-sufficient representations have stable identifiers, source references, boundary rationale, and dependencies |
 | Interactional analysis | A/B source relationship and independent C interpretation retained where applicable |
 | Interpretive import | Where requested, imported scope, references, exclusions, and limitations recorded; otherwise explicitly not performed |
-| Insufficiency handling | Material gaps recorded with consequences and resolution evidence; where useful, their active interpretive role and continuing constraints are preserved, or explicitly not applicable |
+| Insufficiency handling | Material unresolved matters are represented in relation to the claims, evidence, and dependencies they affect; resolution evidence and remaining limits are clear |
 | Interpretive responsiveness | Where material interpretive pressure or distortion affected the work, can the analysis show what exposed it and how the interpretation changed? Do not require a separate diagnostic profile or record when the evidence is adequately preserved in the analysis itself. |
 | Interpretive feedback | Where C interpretation is in scope, record what the imported representation actually changed or exposed and whether the reconstruction was revised in response |
 | Supplementation | Candidate inferences remain separately attributable and evidentially qualified; no candidate is required |
