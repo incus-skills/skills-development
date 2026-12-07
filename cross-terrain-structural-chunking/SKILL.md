@@ -215,6 +215,34 @@ When an application exposes a mismatch:
 
 Do not use a representation's apparent coherence as proof that its categories are adequate. An external observer position and evidence independent of the framework's own output must remain available to challenge it.
 
+
+### 12.1 Constraints on recursive re-entry
+
+The recursive challenge described here applies to the **moves of the observational discipline**, wherever it is applied. It does not prescribe requirements that the terrain or flattened source representation must satisfy. A terrain is what is observed; a supplied representation may be partial, flattened, or disconnected from any known prior state space. The investigation need not assume that an original ecological state space is available to recover.
+
+Reconstruction may identify distinctions, relationships, dependencies, constraints, and unresolved aspects needed to make the available representation an **operationalized ecological state space for continued investigation**. This is a reconstruction that enables further investigation, not a claim to have reconstructed the original ecological state space.
+
+When a recursive move revises, extends, or reorganizes that operational reconstruction, the move must remain:
+
+- **externally challengeable:** an observer position beyond the reconstruction being generated must be able to question its distinctions, relationships, assumptions, and consequences;
+- **externally anchored:** the move must remain answerable to an anchor not constituted solely by the structure it has itself generated. The anchor may be situated, provisional, and specific to the investigation; its position and relation to the observer must be made available for scrutiny;
+- **internally adequate:** the reconstruction must be examined for coherence, coverage, relevant dependencies, and whether its distinctions support the investigative work being undertaken;
+- **sufficient for its stated continuation:** it must preserve enough of the relevant source support, uncertainty, dependencies, and unresolved matters for the next investigative move to proceed without treating omissions as settled.
+
+These are constraints on recursive re-entry, not a universal evidence schema or a demand that every terrain expose the same kinds of anchors or support the same assessment procedure. An observer may be external to an AI-generated reconstruction while still situated within the wider investigative ecology; that position is a source of challenge, not a claim to omniscience or context-free independence.
+
+In particular, do not allow a recursive move to validate itself by treating the coherence or novelty of its own generated structure as independent evidence. Distinctions, relationships, explanations, or newly visible consequences produced by a reconstruction may be useful findings about the interpretive operation. They do not, by that fact alone, establish that those features were present in the source or terrain, nor do they independently validate the reconstruction that produced them. The effects of an interpretive operation are evidence about that operation; claims about the source require their own support.
+
+On re-entry, keep distinguishable, with provenance appropriate to the investigation:
+
+- what is supported by the source or other external evidence;
+- what the current reconstruction contributes or infers;
+- what has become visible as an effect of the current interpretive operation;
+- what external observation or challenge bears on the reconstruction;
+- what remains unresolved about its internal adequacy or sufficiency.
+
+This distinction need not become a mandatory record format. Preserve it in whatever form makes the recursive move inspectable and challengeable in the terrain at hand. The constraints govern the discipline's recursive moves; they do not turn the terrain, its flattened representation, or every application into instances of a shared schema.
+
 ## 13. Operational output
 
 For a given application, produce only the artifacts warranted by the source and purpose. These may include:
