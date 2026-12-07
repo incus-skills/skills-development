@@ -224,3 +224,27 @@ Do not claim parser implementation, automated import, operational validation, or
 ## 8. Continuity statement
 
 > Session Thread Mining remains the conversation-terrain application. Cross-Terrain Structural Chunking is the shared capability for observing load-bearing structure and constructing task-sufficient representations. Source messages are not default analytical chunks; analytical chunks may link non-adjacent source units where their relationships carry the matter under investigation. The flattened RSS specimen has been used to reconstruct non-contiguous structure and conduct an exploratory active-insufficiency import. A passive counterpart and paired import-effect protocol are prepared but await independent fresh-session outputs; a structurally faithful session-export test also remains outstanding. Keep terrain-specific strategies local, and preserve source reconstruction, observer interpretation, AI-inferred supplementation, and unresolved insufficiency as separately attributable.
+
+
+## 9. Related investigation — ecological representation and substrate affordances
+
+A related repository-level investigation has been opened separately from the current Session Thread Mining / Cross-Terrain Structural Chunking work. Its entry point is [Investigations](../../investigations/README.md).
+
+It maintains two distinct lines of inquiry:
+
+1. **Investigative ecology and situated projections:** examine how an evolving investigative ecology is maintained, how projections are produced from particular observer positions and purposes, and how accumulated projections can provide RSR in aggregate.
+2. **Substrate affordances:** examine existing systems for capabilities or structures that might be adopted, extended, or used to inform a future decomposition.
+
+The first is the current conceptual and methodological inquiry. The second is a separate exploratory investigation; it must not become an assumed implementation phase or determine the first inquiry's architecture by default.
+
+Preserve these distinctions:
+
+- The maintained ecology is not identical to any one representation of it.
+- Situated interpretive activity is not reducible to an external relational representation and is not prescribed by it.
+- A projection is situated by observer position, purpose, and time; multiple projections may differ.
+- The accumulated projections are intended to provide reconstructive sufficiency in aggregate. Each projection need not be independently sufficient.
+- Existing substrates are sources of possible affordances, not authorities whose metaphors, data models, or architectures must be adopted.
+
+Obsidian, LLMWiki, and Hermes are candidate examples only. No stack, platform, vault structure, graph schema, memory model, or agent workflow has been selected. The term "refactoring" remains provisional; the broader concern is whether future extension, reinterpretation, migration, or structural reorientation can occur without losing provenance, relationships, or reconstructive value.
+
+This related investigation does not replace the flattened RSS reconstruction, the prepared but unexecuted paired-import probe, or the later source-format and contrasting-terrain investigations described above. Keep their evidence and status separate.
