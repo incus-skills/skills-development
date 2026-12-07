@@ -44,7 +44,7 @@ The two conversation-export candidates are distinct representations/serializatio
 
 The supplied RSS Markdown document is the current flattened source specimen. The immediate task is not simply to chunk its conceptual content: it is to investigate whether and how a third observer position can be reconstructed from the flattened material.
 
-The earlier exercise proposed purpose-relative groupings around RSS methodology, preservation targets, and development-partner operationalization. That work is preliminary structural observation; it should not be treated as having completed the present third-observer reconstruction objective. Revisit the source with that objective explicit.
+A substantive working reconstruction is now recorded in [Session Thread Mining — RSS Flat-Source Reconstruction](../session-thread-mining/experiments/rss-flat-source/RECONSTRUCTION.md). It identifies the expressed observer position, a locally recoverable opening A–B relationship, the document's non-linear editorial structure, and active insufficiencies that should condition further interpretation. The record remains qualified: it does not recover full speaker attribution, chronology, branches, or a complete historical TLR.
 
 The investigation should establish:
 
@@ -54,7 +54,7 @@ The investigation should establish:
 - what can be reconstructed, what is interpretation or inference, and what remains indeterminate;
 - what analytical representation would preserve that observer position and its development for a stated downstream purpose.
 
-Do not infer original speaker attribution, message order, or branch lineage from editorial arrangement alone. The flattened document may preserve conceptual or interpretive traces while omitting interactional provenance.
+Do not infer original speaker attribution, message order, or branch lineage from editorial arrangement alone. The specimen itself demonstrates this risk: an explicit “Older discusion below this point” marker at line 764 places older discussion after a more developed formulation. The flattened document may preserve conceptual or interpretive traces while omitting interactional provenance.
 
 Any analytical chunks should be constructed in service of this reconstruction objective, with source references, boundary rationale, dependencies, exclusions, uncertainty, and observer position retained. Chunking is a means of preserving the reconstructed third-observer position, not a replacement objective.
 
