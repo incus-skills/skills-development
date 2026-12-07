@@ -9,12 +9,12 @@ The first is not an implementation specification. The second is not a platform-s
 
 ## Current distinction
 
-The current investigation distinguishes:
+The current investigation distinguishes two concerns:
 
-- an **evolving investigative ecology** that is maintained over time;
-- **situated interpretive activity** through which an observer investigates, challenges, and reorients;
-- **projections** produced from a particular observer position, purpose, and moment;
-- the **aggregate reconstructive sufficiency** intended to emerge from the accumulation of relevant projections.
+- **Maintaining an evolving investigative ecology:** preserving and revising the relational state space, including the distinctions, relationships, tensions, evidence, uncertainties, and methodological conditions that have become available.
+- **Producing situated projections:** drawing from that maintained ecology from a particular observer position, purpose, and moment. The projection is a situated result; the activity that produces it need not itself be externalised or prescribed.
+
+The accumulated projections are intended to provide **aggregate reconstructive sufficiency**.
 
 Externalising a relational representation does not require externalising or prescribing the interpretive activity that produces and works with it. Nor should a projection be mistaken for the ecology from which it is drawn.
 
