@@ -148,7 +148,7 @@ See [TEST-LANDSCAPE.md](../cross-terrain-structural-chunking/TEST-LANDSCAPE.md) 
 
 The supplied RSS Markdown document is the current flattened source specimen. The immediate task is to determine what can be reconstructed about the third observer's distinctions, relationships, interpretive development, and position from the content preserved in that document.
 
-The earlier exercise proposed purpose-relative groupings around RSS methodology, preservation targets, and development-partner operationalization. That is preliminary structural observation; it should not be treated as having completed the present third-observer reconstruction objective. Revisit the source with the objective explicit.
+A substantive first reconstruction is now recorded in [experiments/rss-flat-source/RECONSTRUCTION.md](experiments/rss-flat-source/RECONSTRUCTION.md). It reconstructs the observer position expressed by the document, identifies the local opening A–B relationship that the text supports, distinguishes this record's present C interpretation from any historical C message, and records five active insufficiencies. It is a working reconstruction, not a completed historical TLR or a validation of the whole skill.
 
 The investigation should establish:
 
@@ -178,7 +178,11 @@ Assess reduction and sufficiency together against the declared downstream purpos
 
 ### 5.4 Current evidence and limits
 
-The RSS Markdown document has previously supported a preliminary structural exercise and candidate non-contiguous groupings. That exercise did not, by itself, complete or validate reconstruction of the third observer position. It also does not validate original message-level A–B relationships, branch handling, export parsing, or the full Session Thread Mining procedure.
+The RSS Markdown document now supports a substantive working reconstruction, recorded in [RECONSTRUCTION.md](experiments/rss-flat-source/RECONSTRUCTION.md). The source explicitly marks an “Older discusion below this point” at line 764, demonstrating that flattened file order is not global chronology. This changes the traversal strategy and exposes an editorially reordered older stratum. The opening request and following response-like formulation support one local A–B relationship; wider speaker attribution and interactional lineage remain unavailable.
+
+The reconstruction also identifies five active insufficiencies: wider speaker attribution; full chronology and branch lineage; emergence conditions for AOR/TLR/RSR; actual behavioural effect of the development-partner prompt; and the MFHIS context assumed by that prompt. These are carried with structural position, interpretive role, and resolution evidence rather than as passive missing-item notes.
+
+The Session Thread Mining procedure has been revised to version 1.2.0 to make the reconstructed representation an active interpretive structure in C import. This is a procedural improvement supported by the specimen, not proof that the complete skill is validated. No controlled paired test of passive versus active gap representation, native export parsing, full A–B–C recovery, or cross-terrain generality has yet been performed.
 
 No official ChatGPT export, DeepSeek JSON export, or scientific paper has yet been examined in this investigation. Export-format parsing remains last in the current test order and should be undertaken only if it serves a distinct, explicit question after the flattened-source work.
 
@@ -208,7 +212,7 @@ Use the three-way distinction in Section 3.3 throughout: source-supported recons
 1. Read this trace.
 2. Read [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md) and its [test landscape](../cross-terrain-structural-chunking/TEST-LANDSCAPE.md).
 3. Read [CHUNKING-APPLICATION.md](CHUNKING-APPLICATION.md), then the conceptual [README.md](README.md).
-4. Read the operational [SKILL.md](SKILL.md), now version `1.1.0`, and verify that its conversation-specific procedure remains consistent with the shared capability.
+4. Read the operational [SKILL.md](SKILL.md), now version `1.2.0`, and verify that its conversation-specific procedure remains consistent with the shared capability.
 5. Select an available specimen from the test landscape and resume with Section 5: inspect its actual structure and test task-sufficient representation. An official ChatGPT export, DeepSeek JSON export, and scientific paper remain prospective; the next test need not wait for all of them.
 6. Preserve the distinctions in Sections 1–3 and update this trace only when repository state or the investigation's position materially changes.
 
