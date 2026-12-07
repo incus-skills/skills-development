@@ -13,19 +13,19 @@ The present investigation is grounded in conversation sessions. It does not assu
 The work has two connected but distinct concerns:
 
 1. **Reconstruct the source as far as its evidence permits.** Preserve source identity, structure, provenance, interactional relationships, and the distinctions needed to recover how a represented argument, decision, specification, or outcome developed.
-2. **Make the reconstructed representation usable for further AI interpretation.** Import the results of chunking and structural analysis into AI interpretive space so that insufficiencies in the source can be identified and candidate ways of addressing them can be inferred.
+2. **Make the reconstructed representation usable for further AI interpretation.** Import the results of structural analysis into AI interpretive space so that insufficiencies in the source can be identified and candidate ways of addressing them can be inferred.
 
 The second concern means the work is not solely analytical or descriptive. Reconstruction can provide the basis for reasoning beyond what the source explicitly contains. The interpretive opportunity is valuable precisely because the source may be incomplete, flattened, ambiguous, or insufficient for the question being asked.
 
 That generative use must not erase the boundary between recovery and inference. An inferred solution is not thereby evidence that the solution was present in the original source, formed part of its historical development, or was intended by its author.
 
-## Source, reconstruction, and interpretation
+## Source, reconstructed structure, and interpretation
 
 Keep three things distinguishable:
 
 - **The source:** the material and relationships actually preserved by the supplied session representation.
-- **The reconstructed representation:** the source material organised into traceable chunks and relationships, with observation points, traversal, provenance, and limitations made explicit.
-- **The AI interpretation:** reasoning performed over that imported representation, including interpretations and candidate responses to gaps that the source itself does not resolve.
+- **The reconstructed structure:** an evidence-bearing account of distinctions, relationships, dependencies, changes, provenance, and uncertainties made visible through observation of the source.
+- **The AI interpretation:** reasoning performed over a selected representation of that reconstructed structure, including interpretations and candidate responses to gaps that the source itself does not resolve.
 
 A linear export must not be treated as a complete conversation tree. Conversely, a source that lacks a relationship does not prove that the relationship never existed. A gap in the available record is evidence of a limit on reconstruction, not proof of a gap in the historical interaction.
 
@@ -50,9 +50,9 @@ C is not a paraphrase of B, nor an attempt to reproduce the external AI's hidden
 
 ### C as an import into AI interpretive space
 
-C has a further role beyond recording an analytical finding. It provides an opportunity to import the results of the chunking and reconstruction work into AI interpretive space.
+C has a further role beyond recording an analytical finding. It provides an opportunity to make a selected representation of reconstructed source structure available in AI interpretive space.
 
-When the source has been segmented into stable, provenance-bearing chunks and its relevant relationships have been retained, the AI can reason over more than an undifferentiated transcript. It can use the reconstructed representation to:
+The imported representation may enable AI interpretation to:
 
 - identify where the source does and does not support a requested reconstruction;
 - expose missing distinctions, relationships, dependencies, or conditions;
@@ -62,21 +62,20 @@ When the source has been segmented into stable, provenance-bearing chunks and it
 
 This makes C potentially generative. It can move from identifying an insufficiency to exploring how that insufficiency might be addressed. But it must preserve the provenance boundary: a candidate solution remains an inference unless and until independently supported.
 
-## Chunking is a structural and interpretive enabler
+Import is not chunking. It consumes a selected representation and makes it available in another context; it must not silently rediscover, replace, or obscure the structural work that produced that representation.
 
-A chunk is a bounded, traceable unit of source material, not a summary and not an interpretation. Chunking should preserve the material and relationships needed for later observers to examine the same source units from different observation points, traversal paths, and observer positions.
+## Structural chunking: shared capability and terrain application
 
-The strategy therefore needs to support:
+The repository now separates the reusable capability from the conversation-specific application:
 
-- stable chunk identity independent of the observer;
-- references to original source locations and message identities;
-- retained parent, reply, and branch relationships where available;
-- explicit context dependencies across chunk boundaries;
-- distinction between source boundaries and observation boundaries;
-- coverage and uncertainty records;
-- reuse of the same chunks across independent analyses and subsequent reinterpretation.
+- [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md) investigates how to identify load-bearing structure and construct task-sufficient representations across terrains without prescribing a universal chunk schema or accumulating specialist recipes.
+- [Session Thread Mining structural chunking application](CHUNKING-APPLICATION.md) applies that capability to conversation sources, including message identities, reply and branch relationships, corrections, A–B interactions, observer positions, and C import.
 
-The appropriate segmentation is not assumed in advance. It must be responsive to the source terrain and to the relationships needed for the intended reconstruction and interpretation. A chunking strategy that preserves text but destroys the relationships needed to interpret it is insufficient. So is a strategy that produces convenient context windows but cannot recover their provenance.
+The distinction is substantive. A **source unit** (such as a message) is not automatically an **analytical chunk**. A chunk need not be a contiguous range of turns. An evolving distinction may be supported by an initial formulation, a later correction, a non-adjacent example, and a subsequent qualification. If those relationships carry the matter under investigation, the representation must preserve them together or retain explicit links among them.
+
+The shared capability separates source units, reconstructed structure, and analytical chunks. It assesses chunk adequacy against a stated investigative purpose. It does not equate smaller chunks with better reduction, or larger chunks with safer preservation. The target is task-sufficient structure: enough to reconstruct and challenge the matter, without importing unrelated material merely because it is adjacent.
+
+Terrain-specific extraction rules, export adapters, schemas, and local strategies remain in the relevant terrain skill or investigation. The shared skill should not become an expanding catalogue of specialist chunking strategies. Cross-terrain reuse means re-observing what is load-bearing in each terrain, not transferring conversation-derived distinctions unchanged.
 
 ## Preservation concerns: AOR, TLR, RSR, and RSS
 
@@ -85,7 +84,7 @@ The investigation also considers what the source and its surrounding preservatio
 | Record | Preservation target | Central concern |
 |---|---|---|
 | **AOR — After-Observation Record** | Emergence pathways | What became visible, and how? |
-| **TLR — Trace Lineage Record** | Lineage conditions | Which antecedents, pressures, tensions, mutations, and reorientations contributed to the emergence or stabilisation? |
+| **TLR — Trace Lineage Record** | Lineage conditions | Which antecedents, pressures, tensions, mutations, and reorientations contributed to emergence or stabilisation? |
 | **RSR — Reconstructive Sufficiency Record** | Reconstructability | Which distinctions, relationships, gradients, positions, dependencies, and conditions must remain available for a future observer to reconstruct the topology? |
 | **RSS — Recursive Specification Stabilization** | Reconstruction ecology | What conditions allow observation, specification, preservation, and reconstruction to remain possible through continuing refinement? |
 
@@ -116,17 +115,15 @@ This prevents a generative interpretation from silently becoming a historical ac
 
 ## Terrain transfer remains an open investigation
 
-The underlying concern may prove relevant to other flattened or fragmented sources, including scientific papers and research records. However, transfer is not achieved by applying conversation-derived distinctions or chunk boundaries unchanged.
-
-A distinction that is necessary in one terrain may be unnecessary, inadequate, or differently expressed in another. Cross-terrain work should apply the investigative and preservation concerns, then observe what distinctions, dependencies, and limits become visible in that terrain. It should not assume that the session-thread model is already a universal source-analysis method.
+A distinction that is necessary in one terrain may be unnecessary, inadequate, or differently expressed in another. Cross-terrain work applies the shared investigative capability, then observes what distinctions, dependencies, and limits become visible in that terrain. It does not assume that the session-thread model is already a universal source-analysis method.
 
 The current skill therefore remains named **Session Thread Mining**. That name identifies the terrain from which the investigation is proceeding; it does not claim that the broader concerns are exclusive to conversations or that a universal method has already been established.
 
 ## Implementation boundary
 
-The operational procedure is in [SKILL.md](SKILL.md). It specifies source inspection, observation-point selection, traversal, chunk formation, independent observer analysis, A–B–C recording, reconciliation, validation, and artifact expectations.
+The operational procedure is in [SKILL.md](SKILL.md). Its chunking operation is now bounded by the shared capability and the conversation-specific application described above. The detailed application boundary is in [CHUNKING-APPLICATION.md](CHUNKING-APPLICATION.md).
 
-The current repository position and next work are recorded in [CONTINUATION.md](CONTINUATION.md). Resume from that trace rather than assuming that the expanded conceptual position has already been incorporated into the operational procedure.
+The current repository position and next work are recorded in [CONTINUATION.md](CONTINUATION.md). Resume from that trace rather than assuming that a parser, import mechanism, or chunking implementation has been validated.
 
 The parser or adapter for a particular export format remains open until an actual export is inspected. A parser can expose source structure; it cannot by itself establish the meaning of that structure, guarantee reconstructive sufficiency, or validate AI interpretation.
 

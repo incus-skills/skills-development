@@ -1,79 +1,102 @@
 # Session Thread Mining — Continuation Trace
 
-**Checkpoint:** 2026-12-06  
-**Merged pull request:** [#6 — Add session thread mining skill](https://github.com/incus-skills/skills-development/pull/6)  
-**Merge commit:** `ab6411dd10e77e8da404feba74378ea96ad01431`  
-**Purpose of this trace:** allow a later session or contributor to resume from the current conceptual and repository position without treating this checkpoint as a completed methodology.
+**Checkpoint:** 2026-12-07  
+**Baseline:** PRs [#5](https://github.com/incus-skills/skills-development/pull/5) and [#6](https://github.com/incus-skills/skills-development/pull/6) merged into `master` on 2026-12-06.  
+**Current work:** branch `cross-terrain-structural-chunking`  
+**Purpose:** preserve the current conceptual and repository position so subsequent work continues from evidence and explicit distinctions rather than treating this checkpoint as a completed methodology.
 
 ## 1. Current position
 
-The work began as a portable procedure for inspecting and chunking AI conversation sessions while retaining source structure, observation position, traversal, independent observer analyses, and provenance.
+Session Thread Mining remains a conversation-terrain investigation. It examines how a session can be reconstructed from its available source representation and how a selected reconstructed representation can support further AI interpretation without collapsing source recovery into inference.
 
-The scope has since become more explicit. Session Thread Mining is concerned with preserving and importing the **load-bearing structure and relationships of a session into AI interpretive space**, so that the reconstructed representation can support both:
+The investigation now separates three representational layers:
 
-1. reconstruction of what the source and its available provenance actually support; and
-2. further AI interpretation, including inference of candidate responses to insufficiencies in the source itself.
+1. **Source units:** the units and structural relationships actually present in the supplied source (for this terrain, messages, branches, attachments, metadata, and links where available).
+2. **Reconstructed structure:** distinctions, relationships, dependencies, corrections, changes, provenance, and uncertainties made visible by observing the source.
+3. **Analytical chunks:** purpose-bounded selections or representations of reconstructed structure, not necessarily contiguous source ranges or one-to-one copies of source units.
 
-This is not merely a summarisation or source-analysis task. The reconstructed representation can become material for generative reasoning. That additional use must not collapse the distinction between what is recovered from the source and what is inferred beyond it.
+A turn/message is a source unit, not a default chunk boundary. A distinction may be carried by an initial formulation, a later correction, a non-adjacent example, and a subsequent qualification. Splitting these into independent turn-level chunks can destroy the relationships that make the matter reconstructable.
 
-The skill remains named **Session Thread Mining**. Conversation sessions are the current investigative terrain. Applying the concerns to scientific papers, research records, or other sources remains an open cross-terrain investigation; no universal chunking method or source model has been established.
+The target is not minimum token count. It is a representation reduced for a stated purpose while sufficient to preserve the relationships needed to reconstruct, interpret, and challenge the matter under investigation.
 
-## 2. Conceptual distinctions to preserve
+## 2. New architectural separation
 
-### 2.1 Source, reconstructed representation, and AI interpretation
+The user's two concerns are now treated as separate but connected design constraints:
+
+- **Context inflation:** chunking turn-by-turn can multiply fragments and imported context without extracting the load-bearing structure. Source-unit partitioning is not a substitute for structural reconstruction.
+- **Strategy accumulation:** placing each terrain's specialist chunking recipe inside Session Thread Mining or one shared skill would create a growing catalogue of local strategies and falsely imply that their distinctions transfer unchanged.
+
+The repository therefore introduces a shared sub-skill, **Cross-Terrain Structural Chunking**, with Session Thread Mining retaining its conversation-specific application.
+
+### 2.1 Shared capability
+
+[Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md) owns reusable concerns:
+
+- source-structure observation;
+- purpose-relative identification of load-bearing structure;
+- construction of analytical chunks from reconstructed structure;
+- preservation of provenance, cross-boundary dependencies, and uncertainty;
+- reduction and task-sufficiency assessment;
+- recursive challenge of its own categories and criteria.
+
+"Cross-terrain" describes the scope of the capability, not sameness of terrain. It prescribes no universal schema, chunk size, boundary rule, or extraction algorithm. A distinction that matters in one terrain may be unnecessary, inadequate, or differently expressed in another.
+
+Terrain-specific extraction, serialization, schemas, and operational strategies remain in the relevant terrain skill, adapter, or investigation record. The shared skill should not accumulate a recipe for every terrain.
+
+### 2.2 Session Thread Mining application
+
+[CHUNKING-APPLICATION.md](CHUNKING-APPLICATION.md) specifies the conversation-terrain application:
+
+- source message identities and actual export structure;
+- parent/reply and branch relationships where available;
+- corrections, qualifications, alternatives, and non-adjacent developments;
+- interactional A–B relationships;
+- observer positions and traversal;
+- C interpretation and the selected representation made available for further interpretation.
+
+The operational [SKILL.md](SKILL.md), now version `1.3.2`, has been harmonised with the shared capability and the conversation-specific application boundary. Its chunking section distinguishes source units, reconstructed session structure, and analytical chunks; makes chunk construction purpose-relative; preserves non-contiguous and cross-chunk relationships; and replaces turn/range-first boundary guidance. The existing observer, A–B–C, C import-and-inference, insufficiency, supplementation, and validation concerns remain conversation-specific.
+
+### 2.3 Chunking, import, and C interpretation remain distinct
+
+- **Structural chunking** determines what structure is preserved and how it is represented for a stated purpose.
+- **Import** makes a selected representation available in another interpretive context while retaining its identity, provenance, dependencies, and limitations.
+- **C interpretation** reasons over that representation, identifies insufficiencies, and may infer candidate responses.
+
+Import consumes the representation; it must not rediscover or silently redefine the chunking. C interpretation does not turn its inferences into source evidence.
+
+## 3. Other conceptual distinctions to preserve
+
+### 3.1 Observer positions
+
+The reconstructive and intentional observers remain independent positions with different starting assumptions and questions. They are not traversal modes and should not be collapsed. Their findings remain separately attributable before reconciliation.
+
+### 3.2 A–B–C
+
+- **A:** source contribution or perturbation.
+- **B:** associated external AI response.
+- **C:** independent observer interpretation of the relationship between A and B.
+
+C is not a paraphrase of B and does not reproduce hidden AI reasoning. The same A and B can support different C interpretations from different observer positions.
+
+C has two related but distinct aspects:
+- the attributable C interpretation record;
+- the wider AI interpretive space in which selected reconstructed material and observer findings can be considered.
+
+The interpretation record is not the whole interpretive space. The interpretive space is not a new source or historical participant.
+
+### 3.3 Recovery, supplementation, and unresolved insufficiency
 
 Keep distinct:
-
-- **Source:** what the supplied session representation actually preserves, including its limitations.
-- **Reconstructed representation:** stable, provenance-bearing chunks and relationships, with source structure, observation points, traversal, context dependencies, and gaps made explicit.
-- **AI interpretation:** reasoning over that imported representation, including candidate explanations or solutions not established by the source.
-
-A missing relationship in an export is not proof that the relationship never existed. A source insufficiency is a limit on what can be reconstructed from the available record, not necessarily a historical absence.
-
-### 2.2 Observer positions and A–B–C
-
-The reconstructive and intentional observers remain independent positions with different starting assumptions and questions. They are not traversal modes and should not be collapsed into one another. Their findings remain separately attributable before reconciliation.
-
-For an interaction:
-
-- **A** is the source contribution or perturbation.
-- **B** is the associated external AI response.
-- **C** is the independent observer's interpretation of the relationship between A and B.
-
-The same A and B can support different C interpretations from the reconstructive and intentional observer positions.
-
-**Current conceptual development:** C is not solely analytical. It is also an opportunity to import the results of chunking and reconstruction into AI interpretive space. From there, AI interpretation can identify source insufficiencies, reason about missing distinctions, relationships, dependencies, or conditions, and infer candidate solutions.
-
-C must not be reduced to a fixed “solution stage” or assumed to be a single operation. Its generative role is an interpretive opportunity enabled by the imported representation.
-
-### 2.3 Recovery, supplementation, and unresolved insufficiency
-
-Every material result should preserve the distinction between:
 
 1. **Source-supported reconstruction** — explicit or recoverable from the source and its available provenance.
 2. **AI-inferred supplementation** — a candidate explanation, relationship, or solution inferred from the imported representation but not established by the source.
 3. **Unresolved insufficiency** — what remains indeterminate or requires further evidence, source material, or investigation.
 
-An inferred solution must not be retrospectively attributed to the source, its historical lineage, or an author's intention. If subsequently corroborated, record the corroborating evidence and its provenance rather than silently reclassifying the original inference.
+An inferred solution must not be retrospectively attributed to the source, its historical lineage, or an author's intention. Later corroboration must be recorded with its own provenance rather than silently rewriting the origin of the inference.
 
-A useful result need not be a complete reconstruction. Identifying an insufficiency, why it matters, and what evidence would resolve it may be as important as reconstructing a lineage.
+### 3.4 AOR, TLR, RSR, RSS
 
-### 2.4 Chunking
-
-A chunk is a stable, traceable unit of source material, not a summary or interpretation. Chunking should preserve:
-
-- original source locations and identities;
-- parent, reply, and branch relationships where available;
-- context dependencies across boundaries;
-- source boundaries separately from observation boundaries;
-- stable identity across observer positions and traversal paths;
-- coverage, uncertainty, and provenance.
-
-Chunking is therefore both a structural preservation activity and an enabler for later AI interpretation. It should not be judged only by whether it creates convenient context windows.
-
-### 2.5 AOR, TLR, RSR, RSS
-
-These remain distinct preservation records/targets, not sequential processing stages or interchangeable analytical operators:
+These remain distinct preservation records/targets, not sequential processing stages or interchangeable operators:
 
 | Record | Preservation target |
 |---|---|
@@ -82,87 +105,162 @@ These remain distinct preservation records/targets, not sequential processing st
 | RSR — Reconstructive Sufficiency Record | Reconstructability: distinctions, relationships, gradients, positions, dependencies, and conditions needed for future recovery |
 | RSS — Recursive Specification Stabilization | Reconstruction ecology: conditions allowing observation, specification, preservation, and reconstruction to continue |
 
-Lineage preservation and reconstructive sufficiency are not substitutes for one another. Provenance is not automatically sufficient for reconstruction; a reconstructable result does not automatically preserve its lineage. Consider both the target source and its wider preservation ecology.
+Lineage preservation and reconstructive sufficiency are not substitutes for one another. Provenance is not automatically sufficient for reconstruction; a reconstructable result does not automatically preserve its lineage.
 
-Reference: [MFHIS glossary](https://github.com/incus-skills/MFHIS/blob/master/3-layer-handoff/GLOSSARY.md).
+## 4. Repository state and provenance
 
-## 3. Repository state at this checkpoint
+### 4.1 Merged baseline
 
-The following changes were merged into `master` through PR #6:
+- PR #5, "Clarify semantic compression in diagram labels": squash-merged 2026-12-06; merge commit `2b6a325cb50251a031157b88323be69d8f0e59cc`. Canonical diagram policy revision 2.3.
+- PR #6, "Add session thread mining skill": squash-merged 2026-12-06; merge commit `ab6411dd10e77e8da404feba74378ea96ad01431`.
+- Post-merge continuation trace update: `c051aea9d87a0c229b521feb9c48d8322f72cbe0`.
+- Root README update: `1924a083cbf225985c98958ac01adcda74c3ae33`.
+- No GitHub Actions workflow runs or commit status checks were returned for either PR head commit during the merge work. This records absence of reported checks, not successful tests.
 
-- `session-thread-mining/SKILL.md` — the existing operational procedure, including source representations, observation-point selection, traversal, stable chunks, reconstructive and intentional observer positions, A–B–C records, reconciliation, validation, and the parser implementation boundary.
-- `session-thread-mining/README.md` — conceptual overview of the expanded scope, C's interpretive role, preservation concerns, and the terrain boundary.
-- Root `README.md` — index updated to describe the expanded session-thread-mining scope and link to the conceptual overview.
+### 4.2 C import-and-inference procedural revision
 
-The conceptual README and operational procedure have now been brought into closer alignment. The procedure explicitly distinguishes the attributable C interpretation record from the wider AI interpretive context, defines a scoped import boundary, and provides separate records for insufficiencies, inferred supplementations, and later corroborating evidence. This is a procedural specification change, not evidence that a parser, import mechanism, or live interpretive workflow has been implemented or validated.
+- Commit on `master`: `ff6ce0311e18ac8b777cf144e56385cd9b507abf`.
+- File: `session-thread-mining/SKILL.md`.
+- Added C interpretation record versus interpretive space, scoped import boundary, insufficiency and supplementation records, corroboration provenance, and validation concerns.
+- This was a procedural/documentation revision. No parser, automated import, or actual-session validation was established.
 
-No export parser or adapter has been implemented or operationally validated. No actual session export has yet been used here to validate the proposed chunking/import representation. Do not claim otherwise.
+### 4.3 Current branch work
 
-## 4. Pull-request state and policy dependency — resolved
+The following changes have been made on `cross-terrain-structural-chunking`:
 
-The two pull requests that established the current baseline are both merged:
+- Added `cross-terrain-structural-chunking/SKILL.md` — shared capability and boundaries.
+- Added `session-thread-mining/CHUNKING-APPLICATION.md` — conversation-specific application.
+- Updated `session-thread-mining/README.md` — distinguishes shared capability from session application and explains non-contiguous analytical chunks.
+- Updated root `README.md` — indexes the new capability and application.
+- Harmonised `session-thread-mining/SKILL.md` with the shared capability; skill version advanced to `1.1.0`.
 
-| PR | Title | Result |
-|---|---|---|
-| [#5](https://github.com/incus-skills/skills-development/pull/5) | Clarify semantic compression in diagram labels | Squash-merged into `master` on 2026-12-06; merge commit `2b6a325cb50251a031157b88323be69d8f0e59cc`. |
-| [#6](https://github.com/incus-skills/skills-development/pull/6) | Add session thread mining skill | Squash-merged into `master` on 2026-12-06; merge commit `ab6411dd10e77e8da404feba74378ea96ad01431`. |
+These are conceptual and procedural specifications. They do not establish that the new capability is empirically adequate, that a chunking implementation exists, or that a parser/import mechanism has been validated.
 
-PR #5 established canonical diagram policy revision `2.3`. The Session Thread Mining skill declares compatibility with revision `2.3`; the dependency is resolved. Post-merge continuation and repository-index updates were recorded in commits `c051aea9d87a0c229b521feb9c48d8322f72cbe0` and `1924a083cbf225985c98958ac01adcda74c3ae33`.
+## 5. Next task — reconstruct the third observer from flattened material
 
-No GitHub Actions workflow runs or commit status checks were returned for either PR head commit during the merge work. This records the absence of reported checks, not a successful test result.
+The current objective is to reconstruct a **third observer position from a flattened source document**. This is distinct from parsing an export format to recover the original conversation's encoded structure. The former is the current investigation; the latter is a separate, later investigation.
 
-### Subsequent procedural revision
+A flattened document may have lost message identities, speaker attribution, timestamps, branches, and interactional lineage while retaining content from which aspects of a third observer position can be reconstructed. Conversely, an export that preserves rich message structure does not automatically reveal that observer position.
 
-The operational procedure was then extended on `master` to make the C import-and-inference role explicit:
+See [TEST-LANDSCAPE.md](../cross-terrain-structural-chunking/TEST-LANDSCAPE.md) for the candidate landscape and the deliberate ordering of investigations.
 
-- Commit: `ff6ce0311e18ac8b777cf144e56385cd9b507abf`
-- File: `session-thread-mining/SKILL.md`
-- Change: distinguish C interpretation records from the wider AI interpretive context; specify a scoped import boundary; define insufficiency and supplementation records; preserve validation and corroboration provenance.
+### 5.1 Current source and objective
 
-This is a documentation/procedure revision. No parser, source adapter, automated import, or actual-session validation is claimed.
+The supplied RSS Markdown document is the current flattened source specimen. The immediate task is to determine what can be reconstructed about the third observer's distinctions, relationships, interpretive development, and position from the content preserved in that document.
 
-## 5. Next task — test the revised procedure against an actual session source
+A substantive first reconstruction is now recorded in [experiments/rss-flat-source/RECONSTRUCTION.md](experiments/rss-flat-source/RECONSTRUCTION.md). It reconstructs the observer position expressed by the document, applies reconstructive and intentional observer positions independently, identifies the local opening A–B relationship that the text supports, distinguishes this record's present C interpretation from any historical C message, constructs four non-contiguous analytical chunks with cross-chunk dependencies, and records five unresolved matters whose relationships are now developed further in Section 6. It is a working reconstruction, not a completed historical TLR or a validation of the whole skill.
 
-**The procedural investigation of C's import-and-inference role has been addressed in `SKILL.md`. The next substantive task is now to examine an actual session export and determine whether the revised records and import boundary preserve the relationships needed for the intended reconstruction and further interpretation.**
+The investigation should establish:
 
-The procedural revision deliberately does not prescribe a universal schema or parser. The next investigation should therefore proceed from an actual source representation rather than inventing an abstract export model.
+1. What evidence in the document supports identifying a third observer position?
+2. Which distinctions, relationships, questions, corrections, or interpretive developments belong to that position?
+3. How does the position relate to the source material and any represented A–B interaction, without assuming unavailable turn-level attribution?
+4. What is source-supported reconstruction, what is observer interpretation or inference, and what remains indeterminate?
+5. What representation would preserve the observer position and its development for a stated downstream purpose?
 
-1. **Select and inspect an actual session export.** Record its format, message identity model, ordering, parent/reply relationships, branch representation, metadata, omissions, and ambiguities. Do not assume that the export is tree-preserving merely because it is structured.
-2. **Construct a source assessment and structural index.** Separate what the export explicitly preserves from what must be treated as unavailable or ambiguous. Do not infer missing links from proximity alone.
-3. **Form a small, traceable set of chunks.** Retain stable source references, context dependencies, and the relationships needed by the chosen investigative question. Test whether chunk identity remains independent of observer position and traversal.
-4. **Apply the observer positions independently.** Produce reconstructive and intentional analyses only where requested; retain their separate C interpretations before any reconciliation.
-5. **Create a scoped C import.** Record exactly which chunks, relationships, observer findings, and limitations are made available for further AI interpretation, and what is excluded. The import should be sufficient for the question being investigated, not assumed to be complete.
-6. **Exercise insufficiency and supplementation records.** Identify at least one genuine source limitation if one is present. Determine whether the record can express why it matters, what evidence would resolve it, and whether a candidate supplementation can be linked to it without becoming source evidence. Do not manufacture a gap or candidate merely to satisfy a test.
-7. **Assess corroboration and status change.** If independent evidence is available, record how it supports or challenges a candidate while preserving the inference's origin. If no independent evidence is available, leave the candidate unverified.
-8. **Evaluate the preservation records without forcing them.** Observe what the source and its wider ecology support for AOR, TLR, RSR, and RSS. Keep lineage and reconstructive sufficiency distinct; do not turn the records into sequential stages or assume all are satisfiable from one export.
-9. **Record operational findings and limitations.** Identify which parts of the procedure worked, which distinctions were missing or unnecessary, and what source-specific changes are justified. Only then consider parser or adapter implementation.
+Do not infer original speaker attribution, message order, or branch lineage from editorial arrangement alone. Preserve the distinction between content that survives flattening and interactional provenance that the document does not expose.
 
-The immediate deliverable is an evidence-based assessment of the revised procedure against one actual session source. Parser implementation, reusable schema design, and cross-terrain generality remain separate decisions contingent on what that investigation reveals.
+### 5.2 Later candidate investigations
+
+The order is deliberate:
+
+1. **Current flattened RSS source:** pursue the third-observer reconstruction described above.
+2. **Other flattened documents, potentially including a scientific paper:** consider these only where they offer a useful challenge or contrast. State a suitable investigative question for each; do not assume that the third-observer distinctions or the RSS source's structure transfer unchanged.
+3. **Official ChatGPT and DeepSeek exports:** if included, test these last. Their purpose would be to investigate what source structure is explicitly encoded in export formats and how that differs from reconstruction based on flattened content. They are not prerequisites for the current objective.
+
+ChatGPT and DeepSeek are candidate representations/serializations of conversation sessions, not automatically separate terrains. Scientific papers are a possible contrasting terrain. No specimen's properties should be asserted before inspection.
+
+### 5.3 Chunking and adequacy within the current objective
+
+Analytical chunking serves the third-observer reconstruction; it is not a substitute for it. First establish the observer position and the relationships that support its reconstruction. Then construct purpose-relative representations that retain source references, boundary rationale, dependencies, exclusions, uncertainty, and observer position.
+
+Assess reduction and sufficiency together against the declared downstream purpose. Do not use token count, Markdown headings, or apparent textual sections as default chunk boundaries. Do not make a representation appear more certain or historically complete than the flattened source permits.
+
+### 5.4 Current evidence and limits
+
+The RSS Markdown document now supports a substantive working reconstruction, recorded in [RECONSTRUCTION.md](experiments/rss-flat-source/RECONSTRUCTION.md). The source explicitly marks an “Older discusion below this point” at line 764, demonstrating that flattened file order is not global chronology. This changes the traversal strategy and exposes an editorially reordered older stratum. The opening request and following response-like formulation support one local A–B relationship; wider speaker attribution and interactional lineage remain unavailable.
+
+The reconstruction initially identified five insufficiencies. A subsequent application of the revised skill now represents them as interacting constraints: attribution and chronology jointly bound historical claims; those limits qualify candidate reconstruction of AOR/TLR/RSR emergence; the prompt's actual effect requires behavioural evidence; and the missing MFHIS pre-alignment qualifies what any such test would establish. The revised account distinguishes a bounded RSR claim from the still-incomplete historical TLR.
+
+A second C interpretive pass using the constructed [IMPORT.md](experiments/rss-flat-source/IMPORT.md) is recorded in [INTERPRETIVE-PASS-02.md](experiments/rss-flat-source/INTERPRETIVE-PASS-02.md). It exposes a distinction between source-development trajectory (TLR) and interpretive-development trajectory (the effect of an imported representation on subsequent reasoning), refines G2 from wholly unknown chronology to a partially constrained editorial relation, and uses the source's own artifact-emergence heuristic to generate candidate antecedents for G3. It provisionally assesses the import as sufficient for this bounded C continuation, but not for full historical TLR or original conversation reconstruction.
+
+The Session Thread Mining procedure was revised to version 1.3.1 to make the reconstructed representation an active interpretive structure in C import. A further revision to 1.3.2 makes insufficiency representation relational and purpose-responsive rather than requiring a fixed field schema, and removes the collapse diagnostic profile from the artifact catalogue. The aim is to let the skill's operation exhibit sensitivity to unresolved tensions without prescribing a separate diagnostic artifact. The RSS reconstruction and C import have now been revised under this approach. This re-application changes the relational account and the scope of the claims, but introduces no new source evidence. The passive import and relational import share the same task and are prepared for a fresh-session comparison; no independent outputs have yet been collected. Native export parsing, full A–B–C recovery, and cross-terrain generality remain untested.
+
+No official ChatGPT export, DeepSeek JSON export, or scientific paper has yet been examined in this investigation. Export-format parsing remains last in the current test order and should be undertaken only if it serves a distinct, explicit question after the flattened-source work.
 
 ## 6. Questions deliberately left open
 
-- What is the minimal but sufficient representation that can be imported into AI interpretive space while retaining source identity, relationships, and observer provenance?
-- Is C best represented as an observer interpretation record, an interpretive workspace over imported reconstruction artifacts, or a combination? Do not settle this by naming alone; examine the required relationships and operations.
-- How should candidate solutions relate to the insufficiencies they address, and how should their evidential status change when new source material or external evidence appears?
-- Which findings belong to the independent observer records, which belong to the subsequent AI interpretive space, and what must remain separately recoverable?
-- What source-specific chunking distinctions emerge when this method is applied to an actual session export?
-- What, if anything, transfers to scientific papers or other terrains, and what must be re-observed there?
-- What is required for the preservation ecology to support future re-interpretation rather than only one successful analysis?
+- What forms of structure are load-bearing for different investigative purposes, and how can they be observed without imposing a universal schema?
+- How can a representation be reduced without losing relationships necessary for reconstructability?
+- When should a relationship be represented within one analytical chunk versus retained as an explicit cross-chunk dependency?
+- How should uncertainty about a relationship's necessity affect inclusion, exclusion, or alternative chunk constructions?
+- How can adequacy be assessed without turning a provisional set of questions into a universal scoring mechanism?
+- Which observations genuinely belong in the shared capability, and which should remain terrain-specific?
+- What is the smallest useful representation that can be imported into AI interpretive space without losing source identity, dependencies, observer provenance, and uncertainty?
+- How should the shared skill be challenged by counterexamples from a terrain whose structure differs materially from conversation sessions?
 
-These are investigation questions, not missing requirements to be filled by assumption.
+These are investigation questions, not requirements to be filled by assumption.
 
 ## 7. Resumption instructions
 
-PR #6 is merged. A subsequent session should:
+### 7.1 Re-entry invariant — recover the methodological move, not just the task label
 
-1. Read this trace and the linked `session-thread-mining/README.md` first.
-2. Inspect the current `session-thread-mining/SKILL.md`, rather than assuming it has already incorporated the expanded C role.
-3. Verify the merged repository state, the procedural revision, and the governing diagram-policy revision `2.3`; PRs #5 and #6 and the subsequent procedural change are recorded in Section 4.
-4. Resume with Section 5, **Next task — test the revised procedure against an actual session source**.
-5. Preserve the distinctions in Section 2 and update this trace only when repository state or the investigation's position materially changes.
+The task framing in Section 5 is provisional and must not be allowed to narrow the investigation to “third-observer reconstruction” as an end in itself. With a flattened source, reconstructing a third-observer position is a means imposed by the loss of explicit interactional structure: it provides a way to recover a structured representation in AI interpretive space from the material that remains. The investigation is still concerned with whether that representation supports construction of TLR and RSR, where their reconstructive or lineage requirements remain insufficient, and whether AI-inferred supplementation can responsibly bridge any identified gap.
 
-Do not rename the skill at this point. Do not claim parser implementation, cross-terrain generality, or operational validation. Do not convert the next consideration into a fixed pipeline before the observer and preservation relationships have been examined.
+On resumption, recover the established meanings and relationships of AOR, TLR, RSR, and RSS from Sections 2–3 and their referenced project context; do not treat the acronyms as fresh labels or convert them into a generic sequence of operations. Keep the preservation targets distinct: emergence pathway, lineage conditions, reconstructive sufficiency, and the ecology that allows specification and reconstruction to continue. Observe what the source makes possible in this terrain rather than importing distinctions as universal requirements.
+
+Use the three-way distinction in Section 3.3 throughout: source-supported reconstruction, AI-inferred supplementation, and unresolved insufficiency. Inference may be explored as a candidate bridge only after the insufficiency it addresses is made explicit; it must retain its own provenance, assumptions, and validation status and must not be attributed retrospectively to the source. Do not assume that a third-observer reconstruction, a plausible inferred bridge, or a well-formed chunk is by itself a sufficient TLR or RSR.
+
+### 7.2 Operational reconstruction and constraints on recursive re-entry
+
+Keep the object of observation distinct from the operational space constructed through investigation:
+
+`ecological state space → flattened projection/representation → observational discipline → reconstruction`
+
+The reconstruction identifies distinctions, relationships, dependencies, constraints, and unresolved aspects needed to make the available representation an **operationalized ecological state space for continued investigation**. This is not a reconstruction of the original ecological state space. The method does not require a known prior state space associated with the flattened representation; it can be applied to flattened projections from terrains where no such prior state space is available or established.
+
+The external observer position, external anchor, internal adequacy constraint, and sufficiency constraint govern the **recursive moves of the observational discipline**, wherever those moves are applied. They are not requirements imposed on the terrain or on the flattened representation. A recursive move that revises, extends, or reorganizes an operational reconstruction must remain externally challengeable and anchored beyond the structure generated by that move, while being assessed for internal adequacy and sufficiency. The form of an appropriate anchor may vary with the investigation; its provenance and relation to the current observer position must remain explicit. A challenge external to an assistant-generated reconstruction is not automatically independent of the wider investigative ecology.
+
+Guard specifically against **unconstrained downward recursive analysis**: the reconstruction generates further distinctions, relationships, explanations, or apparent coherence; the analysis then treats the resulting coherence, novelty, or newly visible consequences as independent evidence for the reconstruction or for claims about the source. This is recursive self-confirmation. A relationship generated by a reconstruction cannot be its sole evidence of validity. Effects of an interpretive operation are evidence about what that operation does; they do not automatically establish what was present in the source or terrain.
+
+Do not prohibit recursive investigation. Constrain re-entry. When a recursive move materially changes the reconstruction, keep distinguishable (without turning them into a mandatory form or artifact): what the source supports; what the reconstruction contributes; what the current interpretive operation makes newly visible or changes; what external observation or challenge bears on the result; and what adequacy or sufficiency remains unestablished. Preserve the provenance of each. Do not let the reconstruction's own products silently become external anchors.
+
+This constraint is methodological and applies across terrains. It does not require every terrain to exhibit the same distinctions, supply the same evidence, or use the same operational representation. Nor does it justify adding another terminology layer or a universal diagnostic schema.
+
+1. Read this trace.
+2. Read [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md) and its [test landscape](../cross-terrain-structural-chunking/TEST-LANDSCAPE.md).
+3. Read [CHUNKING-APPLICATION.md](CHUNKING-APPLICATION.md), then the conceptual [README.md](README.md).
+4. Read the operational [SKILL.md](SKILL.md), now version `1.3.2`, and verify that its conversation-specific procedure remains consistent with the shared capability.
+5. Continue from the RSS flat-source reconstruction and interpretive records. A passive import and a relational import, with an identical interpretive task, are prepared in `experiments/rss-flat-source/IMPORT-PASSIVE.md` and `experiments/rss-flat-source/IMPORT.md`; the comparison protocol is in `experiments/rss-flat-source/PAIRED-IMPORT-TEST.md`. The RSS reconstruction and relational import have already been revised under version 1.3.2, but their effects on a fresh interpretation remain untested. The paired comparison is one possible probe, not a prerequisite or the sole validation of the skill. `INTERPRETIVE-PASS-02.md` is exploratory prior work, not an independent trial. The paired test is prepared but not executed.
+6. After that, select a structurally faithful ChatGPT or DeepSeek export if available to test message identity, branching, attribution, and original A–B–C relationships. A scientific paper remains a separate contrasting-terrain candidate.
+7. Preserve the distinctions in Sections 1–3 and apply Section 7.2 whenever recursive re-entry revises or extends the operational reconstruction. Update this trace when repository state or the investigation's position materially changes.
+
+Do not claim parser implementation, automated import, operational validation, or cross-terrain generality. Do not convert the shared capability into a universal chunking recipe or a catalogue of terrain-specific strategies.
 
 ## 8. Continuity statement
 
-> The C import-and-inference role has been incorporated into the operational procedure. Continue by testing that procedure against an actual session export: inspect the source structure, construct traceable chunks, retain independent observer findings, make a scoped import available to C, and exercise insufficiency and supplementation records where the source warrants them. Keep source-supported reconstruction, AI-inferred supplementation, and unresolved insufficiency distinct. The diagram-policy dependency is resolved at revision 2.3. Do not claim parser implementation, operational validation, or cross-terrain generality until supported by evidence.
+> Session Thread Mining remains the conversation-terrain application. Cross-Terrain Structural Chunking is the shared capability for observing load-bearing structure and constructing task-sufficient representations. A flattened projection is the available object of observation; reconstruction constructs an operationalized ecological state space for continued investigation, not a recovery of an assumed original state space. This method does not require a known prior state space for the terrain. Source messages are not default analytical chunks; analytical chunks may link non-adjacent source units where their relationships carry the matter under investigation. Recursive re-entry is constrained by an external observer position and anchor, and by internal adequacy and sufficiency constraints; these govern the discipline's recursive moves, not the terrain. Do not treat coherence or newly visible consequences generated by recursive analysis as independent evidence for the reconstruction. The flattened RSS specimen has been used to reconstruct non-contiguous structure and conduct an exploratory active-insufficiency import. A passive counterpart and paired import-effect protocol are prepared but await independent fresh-session outputs; a structurally faithful session-export test also remains outstanding. Keep terrain-specific strategies local, and preserve source reconstruction, observer interpretation, AI-inferred supplementation, and unresolved insufficiency as separately attributable.
+
+
+## 9. Related investigation — ecological representation and substrate affordances
+
+A related repository-level investigation has been opened separately from the current Session Thread Mining / Cross-Terrain Structural Chunking work. Its entry point is [Investigations](../investigations/README.md).
+
+It maintains two distinct lines of inquiry:
+
+1. **Investigative ecology and situated projections:** examine how an evolving investigative ecology is maintained, how projections are produced from particular observer positions and purposes, and how accumulated projections can provide RSR in aggregate.
+2. **Substrate affordances:** examine existing systems for capabilities or structures that might be adopted, extended, or used to inform a future decomposition.
+
+The first is the current conceptual and methodological inquiry. The second is a separate exploratory investigation; it must not become an assumed implementation phase or determine the first inquiry's architecture by default.
+
+Preserve these distinctions:
+
+- The maintained ecology is not identical to any one representation of it.
+- Producing a projection is a situated interpretive activity; externalising the ecology and its relationships does not require externalising or prescribing that activity.
+- A projection is situated by observer position, purpose, and time; multiple projections may differ.
+- The accumulated projections are intended to provide reconstructive sufficiency in aggregate. Each projection need not be independently sufficient.
+- Existing substrates are sources of possible affordances, not authorities whose metaphors, data models, or architectures must be adopted.
+
+Obsidian, LLMWiki, and Hermes are candidate examples only. No stack, platform, vault structure, graph schema, memory model, or agent workflow has been selected. The term "refactoring" remains provisional; the broader concern is whether future extension, reinterpretation, migration, or structural reorientation can occur without losing provenance, relationships, or reconstructive value.
+
+This related investigation does not replace the flattened RSS reconstruction, the prepared but unexecuted paired-import probe, or the later source-format and contrasting-terrain investigations described above. Keep their evidence and status separate.

@@ -1,9 +1,9 @@
 ---
 name: session-thread-mining
 description: Extracts, chunks, and analyses AI conversation sessions while preserving source structure, observation position, traversal, independent observer analyses, provenance, and reconstructability.
-version: "1.0.0"
+version: "1.3.2"
 metadata:
-  version: "1.0.0"
+  version: "1.3.2"
   policy_revision: "2.3"
 ---
 
@@ -14,12 +14,13 @@ metadata:
 1. Identify the source representation and record the structure it actually preserves.
 2. Select and record an observation point, the available context, and a traversal plan.
 3. Establish the observer position or positions required for the analysis.
-4. Form stable, provenance-preserving chunks without confusing source boundaries with observation boundaries.
+4. Apply [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md) to construct purpose-bounded analytical chunks from reconstructed structure; do not equate message boundaries with chunk boundaries.
 5. Analyse interactional relationships and accumulate observer interpretations without substituting them for source evidence.
 6. Complete independent observer analyses before reconciliation.
-7. Where further AI interpretation is in scope, make a scoped, provenance-bearing import available to C; keep insufficiencies and inferred supplementation separately attributable.
-8. Validate provenance, coverage, uncertainty, and reconstructability.
-9. Publish the analysis artifacts with their limitations and unresolved matters.
+7. Where further AI interpretation is in scope, make a scoped, provenance-bearing import available to C; carry unresolved insufficiencies as active interpretive structure where useful, not merely as passive missing-item notes.
+8. Observe how the imported representation affects further interpretation; revise the representation, active tensions, and candidate supplementations as new distinctions emerge.
+9. Validate provenance, coverage, uncertainty, and reconstructability.
+10. Publish the analysis artifacts with their limitations and unresolved matters.
 
 Do not treat a linear export as a complete conversation tree, a chunk as a summary, or a final outcome as proof of historical intention.
 
@@ -66,6 +67,14 @@ This is not a generic conversation summariser. Its preservation target is the ev
 | Import preserves provenance | Make selected source references, relationships, observer findings, and limitations available together; do not turn an import package into new source evidence. |
 | Inference remains challengeable | Link each candidate supplementation to the insufficiency it addresses, its reasoning, assumptions, and validation needs. |
 
+### 1.3 Relationship to Cross-Terrain Structural Chunking
+
+This skill applies the shared [Cross-Terrain Structural Chunking capability](../cross-terrain-structural-chunking/SKILL.md). The shared skill owns the reusable method for observing load-bearing structure, constructing purpose-relative analytical representations, preserving provenance and uncertainty, and assessing task-sufficiency.
+
+Session Thread Mining owns the conversation-specific application: message and branch structures, observation-point selection, traversal, reconstructive and intentional observer positions, A–B–C relationships, and C import-and-inference concerns.
+
+The shared skill is not a universal conversation parser, and this skill does not define a general chunking recipe for other terrains. Conversation-export parsing and other specialist extraction strategies remain local to this skill or its adapters. Cross-terrain reuse requires observing what is load-bearing in each terrain rather than transferring conversation-derived categories unchanged.
+
 ## 2. Source representations and terminology
 
 ### 2.1 Source representations
@@ -101,7 +110,9 @@ A linear source is not invalid because it lacks tree information. Its limitation
 | Branch | An alternative continuation from a shared conversational point. |
 | Observation point | A selected message or structural position from which analysis begins. |
 | Traversal | The direction and scope in which source relationships are examined. |
-| Chunk | A bounded, provenance-preserving unit of source material. |
+| Source unit | An identifiable unit supplied by the conversation source, such as a message, attachment, or metadata record. |
+| Reconstructed structure | An evidence-bearing account of distinctions, relationships, dependencies, changes, provenance, and uncertainties observed in the source. |
+| Analytical chunk | A purpose-bounded selection or representation of reconstructed structure, traceable to its supporting source units; it need not be contiguous or one-to-one with messages. |
 | Observer position | The interpretive assumptions and questions applied to evidence. |
 | Correction | A message that changes, constrains, rejects, clarifies, or redirects an interpretation or output. |
 | Stabilised outcome | A formulation or artifact that represents a current resulting position. |
@@ -135,9 +146,9 @@ Do not infer missing parent relationships from textual proximity alone.
 | Ordering | Preserve source order | Preserve available ordering metadata |
 | Parent relationships | Record as unavailable unless explicit | Extract where available |
 | Branch relationships | Record as unavailable unless explicit | Extract where available |
-| Chunk boundaries | Primarily message or range based | Message, range, branch, or subtree based |
+| Analytical chunk construction | Derived from task-relevant reconstructed structure; may link non-contiguous units | Derived from task-relevant reconstructed structure; may link non-contiguous units and branches |
 | Traversal | Primarily forward and backward through sequence | Forward, backward, and branch traversal |
-| Context recovery | Use neighbouring source ranges | Use graph relationships and relevant neighbouring context |
+| Context recovery | Use explicit source references and observed dependencies; adjacency alone does not establish relevance | Use graph relationships and observed dependencies; adjacency alone does not establish relevance |
 
 ### 3.3 Structural integrity
 
@@ -354,68 +365,112 @@ This prevents retrospective interpretation from manufacturing historical certain
 
 Neither observer may silently modify the other's findings. If only one observer is requested, do not invent the other observer's findings; record that the second analysis was not performed.
 
-## 7. Chunk formation and interactional observation
+## 7. Structural chunking and interactional observation
 
-A chunk is a bounded unit of source evidence, not a summary or interpretation.
+Session Thread Mining applies the shared [Cross-Terrain Structural Chunking skill](../cross-terrain-structural-chunking/SKILL.md). That skill defines the reusable capability for observing load-bearing structure, constructing task-sufficient representations, preserving provenance and uncertainty, and assessing adequacy relative to a stated purpose.
 
-### 7.1 Chunking objectives
+This section defines the conversation-specific application. It does not establish a second, competing chunking method.
 
-Chunks must be:
+Keep three layers distinct:
 
-- traceable to original source locations;
-- large enough to preserve local meaning;
-- small enough to support focused analysis;
-- explicit about missing context;
-- reusable across observer positions and traversal modes;
-- stable enough to be referenced by subsequent analysis artifacts.
+1. **Conversation source units:** messages, branches, attachments, metadata, and structural links actually present in the supplied export.
+2. **Reconstructed session structure:** distinctions, corrections, dependencies, interactional relationships, development, and uncertainties supported by observing those source units.
+3. **Analytical chunks:** purpose-bounded selections or representations of reconstructed structure, with stable references to supporting source units and relationships.
 
-### 7.2 Boundary selection
+A message is a source unit, not a default analytical chunk. An analytical chunk need not be one message, a contiguous message range, a branch, or a subtree. A distinction may be supported by an initial formulation, a later correction, a non-adjacent example, and a subsequent qualification. If those elements jointly carry the matter relevant to the investigative question, preserve their relationship in the representation rather than fragmenting them into unrelated turn-level chunks.
 
-Prefer boundaries based on:
+### 7.1 State the investigative purpose
 
-- message boundaries;
-- changes in subject or concern;
-- introduction of a new distinction;
-- a correction or response relationship;
-- a branch point;
-- a transition in the development of an artifact;
-- a coherent local interaction.
+Before constructing analytical chunks, state the question or intended use for which the representation is being prepared. Sufficiency is purpose-relative.
 
-Do not split a correction from the message or interpretation it addresses when doing so would destroy the relationship needed to understand it.
+Record, as applicable:
 
-If a chunk requires context from outside its boundaries, record the required context references. Do not silently enlarge the chunk or copy context without recording its provenance.
+- the investigative question and intended downstream use;
+- the selected observation point and observer position;
+- the traversal paths and source scope examined;
+- the source properties and relationships actually available;
+- known omissions, ambiguities, and limitations.
 
-### 7.3 Chunk record
+Do not claim that a chunk is complete or self-sufficient without identifying the purpose against which that judgement is made.
 
-Each chunk should have a stable identifier and include:
+### 7.2 Reconstruct before selecting
+
+Observe the relevant session structure before constructing chunks.
+
+Conversation-specific observations may include:
+
+- message identity, role, ordering, and timestamps;
+- parent, reply, branch, and alternative-continuation relationships where exposed;
+- A–B interactional relationships, including one-to-many or many-to-one relationships;
+- corrections, qualifications, reversals, refinements, and unresolved disagreements;
+- references to earlier or later messages;
+- changes in the status or meaning of a distinction, proposal, or requirement;
+- relationships between a stabilised formulation and the material that supports or qualifies it.
+
+This is an observation aid, not a mandatory schema. Do not assume every export preserves these properties. Do not infer a parent, reply, dependency, or branch from textual adjacency alone.
+
+Distinguish what the source explicitly exposes, what can be reconstructed from its relationships, what is an observer interpretation, and what remains unknown.
+
+### 7.3 Construct analytical chunks from load-bearing structure
+
+Identify which distinctions, relationships, and source elements are necessary for the stated purpose. A feature is potentially load-bearing when its omission could change the interpretation, conceal a dependency, erase a live alternative, or prevent another observer from reconstructing or challenging the finding.
+
+An analytical chunk may comprise:
+
+- one source unit;
+- multiple related source units;
+- selected portions of source units;
+- non-contiguous units linked by a load-bearing relationship;
+- a representation of a development or relationship that references, rather than duplicates, its supporting source units;
+- a combination of these where the investigative purpose requires it.
+
+A chunk boundary is justified by the structure and purpose it preserves, not by a default number of turns, messages, tokens, or a convenient source range. Chronological adjacency alone is not a sufficient boundary rationale. Equally, do not include every intervening message merely to maintain chronology if it contributes no necessary relationship to the stated purpose.
+
+Reduction and sufficiency are concurrent constraints. Do not import every turn merely because it exists; do not fragment or compress a development so aggressively that its corrections, dependencies, qualifications, or provenance are lost. Minimum token count is not the objective.
+
+### 7.4 Analytical chunk record and dependencies
+
+Each analytical chunk should have a stable identifier and, where applicable, record:
 
 | Field | Description |
 |---|---|
-| Chunk ID | Stable identifier. |
+| Chunk ID | Stable identifier for this analytical representation. |
+| Purpose | Investigative question or use for which the chunk was constructed. |
 | Source ID | Source artifact identifier. |
-| Source range | Original line range, message IDs, or equivalent. |
-| Message IDs | Included message identities, when available. |
-| Parent references | Relevant parent messages. |
-| Branch references | Relevant branch relationships. |
-| Boundary rationale | Why the chunk begins and ends where it does. |
-| Context dependencies | References to necessary material outside the chunk. |
-| Coverage status | Complete, partial, unavailable, or ambiguous. |
-| Analysis status | Not started, in progress, or complete. |
+| Source-unit references | Message IDs, attachment IDs, line ranges, or equivalent source locations supporting the representation. |
+| Reconstructed elements | Distinctions, developments, claims, or relationships represented. |
+| Relationship references | Relevant parent/reply, branch, correction, dependency, or cross-chunk links supported by the source. |
+| Boundary rationale | Why these elements belong together for the stated purpose. |
+| Context dependencies | Necessary material outside the chunk, linked by stable references rather than silently copied. |
+| Provenance status | Explicit source content, reconstructed relationship, observer interpretation, or unresolved. |
+| Coverage and uncertainty | What was examined, excluded, unavailable, ambiguous, or disputed. |
+| Adequacy assessment | Adequate, inadequate, or indeterminate for the stated purpose, with rationale. |
 
-### 7.4 Chunk identity and observation context
+When a load-bearing relationship crosses chunk boundaries:
 
-Chunk identity belongs to the source, not to an observer. The same chunk may be examined under different observation points, traversal directions, observer positions, and analytical questions.
+- retain an explicit reference to the related chunk or source unit;
+- describe the relationship only to the extent supported by evidence;
+- preserve direction, qualification, and conditionality where relevant;
+- avoid duplicating large context ranges merely to make each chunk appear self-contained;
+- do not present a chunk as independent when its interpretation depends on external context.
 
-Do not create a new source chunk merely because its interpretation changes. Maintain separate analysis records linked to the same chunk identifier.
+A chunk may be locally readable yet globally insufficient. Its dependencies must remain discoverable.
+
+### 7.5 Chunk identity and observer context
+
+Analytical chunk identity is distinct from observer interpretation. The same representation may be examined from different observation points, traversal paths, observer positions, and investigative questions. Those changes do not automatically require new source chunks.
+
+Do not create separate chunks merely because reconstructive and intentional observers interpret the same evidence differently. Keep their analytical findings separately attributable and link them to the same source units and reconstructed relationships where appropriate.
 
 Keep distinct:
 
-- **Chunk boundaries:** how source material is divided.
-- **Observation boundaries:** which source relationships are relevant from a particular position.
+- **Source-unit boundaries:** how the supplied conversation representation identifies messages and other source objects.
+- **Analytical chunk boundaries:** how reconstructed structure is selected and represented for a stated purpose.
+- **Observation boundaries:** which source relationships are relevant from a particular observation point and traversal.
 
-These are related but not interchangeable.
+These boundaries may interact, but they are not interchangeable.
 
-### 7.5 Interactional A–B–C record
+### 7.6 Interactional A–B–C record
 
 Where the material contains an identifiable contribution and response, preserve the relationship as an interactional unit:
 
@@ -438,7 +493,7 @@ C has two related but distinct aspects that must not be collapsed:
 
 The C interpretation record is not itself the entire interpretive space. Nor is the interpretive space a new source or an additional historical participant. The reconstructive and intentional observers may each produce distinct C records. Those records can be made available within an interpretive space without first reconciling them or erasing their separate provenance.
 
-### 7.6 Accumulation and reinterpretation
+### 7.7 Accumulation and reinterpretation
 
 C observations accumulate across the selected chunks and traversal paths. Later observations may expose relationships, tensions, or implications that require earlier C interpretations to be reconsidered.
 
@@ -453,7 +508,7 @@ Where an end-definition anchor is used, revisit it from the accumulated observer
 
 Do not project the accumulated interpretation back into the source as if it had been explicit there.
 
-### 7.7 Importing reconstructed material into C interpretive space
+### 7.8 Importing reconstructed material into C interpretive space
 
 Where the requested work extends beyond source reconstruction, make a scoped import of the relevant reconstructed material available for further AI interpretation. This is an optional extension of the analysis, not a mandatory stage in every mining operation and not a replacement for the independent observer analyses.
 
@@ -466,13 +521,14 @@ The import should make the following available, by reference where possible:
 - reconstructive and intentional observer findings, kept separately attributable;
 - A–B–C records, with each C interpretation linked to its observer position;
 - coverage information, ambiguity, provenance gaps, and known insufficiencies;
-- any prior candidate supplementations and their current evidential status, without presenting them as source facts.
+- any prior candidate supplementations and their current evidential status, without presenting them as source facts;
+- material insufficiencies in relation to the surviving structure, including their consequences and any continuing relevance supported by the investigation.
 
 The import is a selection for a stated interpretive purpose, not an assertion that the selected material is complete. Record what was included, excluded, or unavailable and why. Prefer references to stable source and analysis artifacts over detached copying. If content must be copied into the interpretive context, retain its source identity and location.
 
 Do not assume a particular serialization, schema, context-window strategy, or tool interface at this stage. Determine what representation is adequate from the actual source and the interpretive task. A technically successful import does not establish that the relationships needed for interpretation have been preserved.
 
-### 7.8 Identifying and recording insufficiency
+### 7.9 Identifying and recording insufficiency
 
 C may expose a limitation that prevents the requested reconstruction or interpretation from being adequately supported. Record the insufficiency explicitly rather than silently filling it.
 
@@ -485,22 +541,22 @@ An insufficiency may concern a missing or ambiguous:
 - transition, decision, or rationale;
 - coverage area or corroborating evidence.
 
-For each material insufficiency, record:
+An insufficiency is not necessarily inert. Once located in relation to the structure that remains, it may continue to matter even when it cannot be resolved. It may preserve a tension, invite candidate completion from the model's learned patterns, or redirect subsequent attention and reasoning. These effects are possible affordances, not guaranteed model behaviours and not evidence that a candidate completion is historically true.
 
-| Field | Description |
-|---|---|
-| Insufficiency ID | Stable identifier for the specific gap or limitation. |
-| Related question or claim | What the analysis is trying to establish. |
-| Missing or ambiguous element | What the available representation does not establish. |
-| Relevant source and chunk references | What was examined and where the limit appears. |
-| Coverage and observer position | Which material and interpretive position expose the insufficiency. |
-| Consequence | Why the gap matters to the requested reconstruction or interpretation. |
-| Resolution evidence needed | Further source material, independent evidence, or investigation that could resolve it. |
-| Status | Open, partially addressed, externally corroborated, contradicted, or otherwise explicitly qualified. |
+Represent a material insufficiency in relation to the structure that makes it consequential. Make clear, as the particular investigation requires:
+
+- what cannot be established from the available material, and which question, claim, or relationship this limits;
+- where the limitation becomes visible, including the surviving evidence, distinctions, dependencies, or alternatives that it qualifies;
+- what follows from leaving it unresolved, and whether it should remain in view as a tension, a question for further investigation, or a constraint on what may responsibly be concluded;
+- what further source material, independent evidence, or investigation could resolve or challenge it.
+
+These are relationships to preserve, not mandatory fields or a fixed insufficiency taxonomy. Give an insufficiency a stable identifier or a more formal record only when the work needs to refer to it independently, track it across artifacts, or compare its changing status. Do not assign an interpretive role merely because information is missing. The role may be absent, may change, or may only become visible through subsequent interpretation.
+
+Keep two matters distinct: whether the evidence gap has been resolved, and whether the unresolved matter continues to affect interpretation. New evidence may address the former without erasing the history of how the latter shaped the investigation.
 
 An unavailable relationship in an export is not proof that the relationship never existed. Distinguish a limitation of the available record from a demonstrated absence in the historical interaction. A finding that an insufficiency cannot presently be resolved is a valid result.
 
-### 7.9 AI-inferred supplementation
+### 7.10 AI-inferred supplementation
 
 When useful and within the requested scope, C interpretive activity may propose candidate explanations, relationships, conditions, or solutions that address an identified insufficiency. This is generative interpretation beyond what the source establishes. It is not required for every insufficiency, and no candidate need be produced where the evidence or reasoning does not support one.
 
@@ -518,6 +574,30 @@ For each candidate supplementation, record:
 | Evidential status | Unverified, provisionally supported, independently corroborated, contradicted, superseded, or unresolved, with rationale. |
 
 Keep the candidate linked to the insufficiency it addresses. Do not silently insert it into the reconstructed source, rewrite a source-supported finding, or describe it as historical intent. Multiple candidates may remain in parallel. A candidate can be useful while unverified, provided its status and validation needs remain visible.
+
+### 7.11 The reconstructed representation as an active interpretive structure
+
+The representation made available to C is not merely a container of recovered content and a list of losses. It is an interpretive construction: a new arrangement of source-supported material, reconstructed relationships, observer interpretations, candidate supplementations, and unresolved insufficiencies. It is not the original conversation structure recovered intact. Its arrangement can itself affect what becomes available and salient in subsequent interpretation.
+
+Where the source and investigative purpose support it, preserve an insufficiency in a form that allows it to continue doing work:
+
+- **Tension:** retain competing or incomplete relationships so that later interpretation does not silently resolve them.
+- **Completion prompt:** make a gap available for candidate explanations, distinctions, or relationships drawn from the model's learned patterns. Such candidates remain supplementation with separate provenance; they are not recovered source evidence.
+- **Trajectory influence:** state what the gap should keep in view, what it should cause the next observer to examine, or which premature assumptions it should constrain, even if no completion is proposed.
+
+These are coexisting possibilities, not mandatory stages or a universal gap taxonomy. A gap may be useful without prompting a completion. A prompt may produce no useful candidate. A changed reasoning trajectory must be observed rather than presumed.
+
+When preparing or using an import:
+
+1. Preserve the insufficiency and its relationship to the surviving structure, not just the fact that something is missing.
+2. Preserve whatever consequence or continuing relevance is supported. It may be useful to retain a tension, question, or constraint, but do not assign one in advance or require a prompt for every gap.
+3. Allow the next interpretation to propose, reject, compare, or leave candidate completions unresolved.
+4. Record which new distinctions, questions, candidate relationships, or constraints actually emerged in response.
+5. Revisit the representation when those effects expose a new relationship or a different insufficiency.
+
+This creates a recursive relationship between reconstruction and interpretation. The imported representation can influence subsequent reasoning; subsequent reasoning can expose changes needed in the representation. Do not confuse this induced interpretive topology with historical source structure, and do not claim a trajectory effect merely because the prompt was included.
+
+Where the effect of a representation is in question, compare versions that preserve the same source-supported material but arrange or carry unresolved relations differently. Observe what actually changes in the resulting interpretation: distinctions, questions, candidate completions, alternatives, attention, or closure. The comparison is one possible probe, not a required stage or universal test. Keep it qualitative, inspect the outputs, and do not assume that a more explicit treatment is always superior.
 
 If later evidence supports or contradicts a candidate, add that evidence with its own provenance and update the candidate's status. Do not retrospectively reclassify the original inference as source content. Preserve the history of the inference and the evidence that changed its status.
 
@@ -622,14 +702,14 @@ Artifact names may be adapted to the project, but the logical separation should 
 |---|---|
 | Source assessment | Records source representation, completeness, and limitations. |
 | Structural index | Records messages, ranges, parent relationships, and branches. |
-| Chunk index | Defines stable chunk boundaries and references. |
+| Analytical chunk index | Defines purpose-bounded representations, their source references, boundary rationale, and dependencies. |
 | Observation register | Records selected observation points, anchors, and rationale. |
 | Traversal register | Records paths, directions, and branches examined. |
 | Reconstructive analysis | Records the source-led reconstruction. |
 | Intentional analysis | Records inferred intention and communication requirements. |
 | Interactional observation register | Records A, B, and independent C interpretations with provenance. |
 | Imported interpretive context | Records the scoped source and analysis references made available for further AI interpretation, including exclusions and limitations. |
-| Insufficiency register | Records unsupported or indeterminate elements, why they matter, and what evidence could resolve them. |
+| Insufficiency record or register | Where useful, preserves unresolved matters, their relationships and consequences, and evidence that could resolve or challenge them. A separate register is not required when the working analysis already preserves these adequately. |
 | Supplementation register | Records candidate AI-inferred responses linked to the insufficiencies they address, with reasoning and evidential status. |
 | Corroboration record | Records independent evidence that supports, challenges, or changes the status of a candidate without rewriting its origin. |
 | Cross-observer comparison | Records agreements, tensions, and contradictions. |
@@ -649,7 +729,7 @@ State:
 
 ### 10.2 Structural and chunk index
 
-Make it possible to locate every chunk in the original source. For tree-preserving sources, retain message identifiers and relationships. For linear sources, retain line ranges and message boundaries where available.
+Make it possible to trace every analytical chunk to its supporting source units and reconstructed relationships. For tree-preserving sources, retain message identifiers and available structural relationships. For linear sources, retain line ranges and message boundaries where available. The source-unit index and analytical chunk index serve different purposes and must not be conflated.
 
 ### 10.3 Observer analysis artifacts
 
@@ -695,30 +775,23 @@ For every material analytical claim, verify:
 
 Verify:
 
-- All supplied source ranges have been accounted for.
+- The examined scope, selected source units, exclusions, and unexamined ranges are recorded; exhaustive inclusion of every source unit is not required unless the investigative purpose calls for it.
 - Excluded ranges have an explicit reason.
 - Branches have not been silently discarded.
 - The selected observation point and any end-definition anchor are recorded.
 - Traversal paths are identifiable.
-- Chunk boundaries do not destroy essential relationships.
+- Analytical chunk boundaries preserve the relationships necessary for the stated purpose, including non-contiguous and cross-chunk dependencies.
+- The representation is assessed for task-relative sufficiency; source-unit coverage is reported without assuming every message must be imported.
 - Both observer positions were applied independently when requested.
 - Any single-observer scope is reported as such.
 
 ### 11.3 Interpretive validation
 
-Check for:
+Examine whether the interpretation is being prematurely stabilized. This may appear as distinctions being compressed before their consequences are understood, familiar meanings overriding observed use, a representation being treated as the terrain itself, a summary displacing reconstructable relationships, provenance being lost, or the observer position drifting. These are possible manifestations, not a required checklist or a separate diagnostic procedure.
 
-- premature compression;
-- semantic gravitation;
-- representation substitution;
-- summary collapse;
-- provenance loss;
-- position drift;
-- retrospective certainty;
-- branch omission;
-- confusion between correction and historical intent;
-- confusion between source evidence and C interpretation;
-- confusion between chunk boundaries and observation boundaries.
+Where such a pressure materially affects the analysis, preserve what exposed it, what changed in response, and whether the change improved or merely redirected the interpretation. Do not infer successful correction from a change in wording.
+
+Also examine retrospective certainty, branch omission, confusion between correction and historical intent, confusion between source evidence and C interpretation, and confusion between chunk boundaries and observation boundaries.
 
 ### 11.4 Import and inference validation
 
@@ -730,6 +803,9 @@ Where the optional C interpretive extension is used, verify:
 - Are C interpretation records distinguishable from the wider AI interpretive context?
 - Is each material insufficiency linked to the source limitation and the consequence it creates?
 - Is each candidate supplementation linked to the insufficiency it addresses?
+- Are material insufficiencies represented with their structural position and consequences, rather than only as missing-item labels?
+- Where an unresolved matter continues to affect interpretation, is the relevant relationship and consequence preserved without imposing an unneeded role or prompt?
+- Has any claimed effect on subsequent interpretation been observed in the resulting output, rather than inferred from the presence of a prompt?
 - Are reasoning, assumptions, alternatives, and validation needs recorded?
 - Can a reader distinguish unverified inference from independently corroborated evidence?
 - Has any candidate been silently promoted into source reconstruction or historical intent?
@@ -795,7 +871,7 @@ Successful Mermaid parsing or rendering is not semantic validation. Compare the 
 | Observer contamination | One interpretation shapes the other | Independent analysis |
 | Branch collapse | Alternative interpretations disappear | Explicit branch traversal |
 | Provenance loss | Findings cannot be checked | Stable source references |
-| Chunk fragmentation | Context needed for interpretation is lost | Record context dependencies |
+| Turn-by-turn fragmentation | Non-adjacent corrections, examples, and qualifications become disconnected while import overhead grows | Reconstruct load-bearing relationships first; form purpose-bounded analytical chunks and retain source references |
 | False reconciliation | Contradictions become invisible | Preserve reconciliation categories |
 | A/B/C collapse | Observer interpretation is mistaken for source content | Keep C separate and attributable |
 | C/workspace collapse | An observer's C record is confused with the wider AI interpretive context | Distinguish attributable C interpretations from the context into which they are imported |
@@ -815,10 +891,12 @@ A session-mining operation is complete only when its requested scope has been ex
 | Observation selection | Observation point and rationale recorded |
 | Anchor handling | End-definition anchor recorded and reconsidered when applicable |
 | Traversal | Selected directions and paths documented |
-| Chunking | Chunks have stable identifiers and source references |
+| Analytical chunking | Task-sufficient representations have stable identifiers, source references, boundary rationale, and dependencies |
 | Interactional analysis | A/B source relationship and independent C interpretation retained where applicable |
 | Interpretive import | Where requested, imported scope, references, exclusions, and limitations recorded; otherwise explicitly not performed |
-| Insufficiency handling | Material gaps recorded with consequences and resolution evidence, or explicitly not applicable |
+| Insufficiency handling | Material unresolved matters are represented in relation to the claims, evidence, and dependencies they affect; resolution evidence and remaining limits are clear |
+| Interpretive responsiveness | Where material interpretive pressure or distortion affected the work, can the analysis show what exposed it and how the interpretation changed? Do not require a separate diagnostic profile or record when the evidence is adequately preserved in the analysis itself. |
+| Interpretive feedback | Where C interpretation is in scope, record what the imported representation actually changed or exposed and whether the reconstruction was revised in response |
 | Supplementation | Candidate inferences remain separately attributable and evidentially qualified; no candidate is required |
 | Corroboration | Independent supporting or challenging evidence is traceable and does not rewrite the origin of an inference |
 | Reconstructive analysis | Completed when requested |
