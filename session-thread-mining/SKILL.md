@@ -19,7 +19,7 @@ metadata:
 6. Complete independent observer analyses before reconciliation.
 7. Where further AI interpretation is in scope, make a scoped, provenance-bearing import available to C; carry unresolved insufficiencies as active interpretive structure where useful, not merely as passive missing-item notes.
 8. Observe how the imported representation affects further interpretation; revise the representation, active tensions, and candidate supplementations as new distinctions emerge.
-9. Validate provenance, coverage, uncertainty, and reconstructability; examine any interpretive distortion that becomes visible without assuming a fixed diagnostic profile.
+9. Validate provenance, coverage, uncertainty, and reconstructability.
 10. Publish the analysis artifacts with their limitations and unresolved matters.
 
 Do not treat a linear export as a complete conversation tree, a chunk as a summary, or a final outcome as proof of historical intention.
