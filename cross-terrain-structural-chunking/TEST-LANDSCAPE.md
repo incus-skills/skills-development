@@ -44,9 +44,9 @@ The two conversation-export candidates are distinct representations/serializatio
 
 The supplied RSS Markdown document is the current flattened source specimen. The immediate task is not simply to chunk its conceptual content: it is to investigate whether and how a third observer position can be reconstructed from the flattened material.
 
-A substantive working reconstruction is now recorded in [Session Thread Mining — RSS Flat-Source Reconstruction](../session-thread-mining/experiments/rss-flat-source/RECONSTRUCTION.md). It identifies the expressed observer position, a locally recoverable opening A–B relationship, the document's non-linear editorial structure, and active insufficiencies that should condition further interpretation. The record remains qualified: it does not recover full speaker attribution, chronology, branches, or a complete historical TLR.
+A substantive working reconstruction is now recorded in [Session Thread Mining — RSS Flat-Source Reconstruction](../session-thread-mining/experiments/rss-flat-source/RECONSTRUCTION.md). It identifies the expressed observer position, a locally recoverable opening A–B relationship, the document's non-linear editorial structure, and unresolved matters whose relationships constrain attribution, chronology, candidate lineage, and behavioural testing. The record remains qualified: it does not recover full speaker attribution, chronology, branches, or a complete historical TLR.
 
-A task-sufficient C-facing representation is available in [IMPORT.md](../session-thread-mining/experiments/rss-flat-source/IMPORT.md), with its subsequent application recorded in [INTERPRETIVE-PASS-02.md](../session-thread-mining/experiments/rss-flat-source/INTERPRETIVE-PASS-02.md). These records demonstrate a bounded interpretive continuation, not a controlled test of active-gap effects.
+A task-sufficient C-facing representation is available in [IMPORT.md](../session-thread-mining/experiments/rss-flat-source/IMPORT.md), with its subsequent application recorded in [INTERPRETIVE-PASS-02.md](../session-thread-mining/experiments/rss-flat-source/INTERPRETIVE-PASS-02.md). These records demonstrate a bounded interpretive continuation, not a controlled test of how relational representation affects subsequent interpretation.
 
 The investigation should establish:
 
@@ -62,11 +62,11 @@ Any analytical chunks should be constructed in service of this reconstruction ob
 
 ### 5.1 Paired import-effect probe
 
-The active C-facing import is retained in [IMPORT.md](../session-thread-mining/experiments/rss-flat-source/IMPORT.md). A passive counterpart, [IMPORT-PASSIVE.md](../session-thread-mining/experiments/rss-flat-source/IMPORT-PASSIVE.md), preserves the same source-supported reconstruction, chunks, dependencies, candidate supplementations, and interpretive task while recording insufficiencies as unresolved information with consequences and resolution evidence.
+The relational C-facing import is retained in [IMPORT.md](../session-thread-mining/experiments/rss-flat-source/IMPORT.md). A passive counterpart, [IMPORT-PASSIVE.md](../session-thread-mining/experiments/rss-flat-source/IMPORT-PASSIVE.md), preserves the same source-supported reconstruction, chunks, dependencies, candidate supplementations, and interpretive task while presenting unresolved matters separately with their local consequences and possible resolution evidence.
 
 The comparison procedure is specified in [PAIRED-IMPORT-TEST.md](../session-thread-mining/experiments/rss-flat-source/PAIRED-IMPORT-TEST.md). It requires separate fresh sessions and matched model/task/source conditions, then compares actual outputs without assuming either treatment is superior.
 
-The earlier [INTERPRETIVE-PASS-02.md](../session-thread-mining/experiments/rss-flat-source/INTERPRETIVE-PASS-02.md) remains an exploratory active-import application in a continuing context. It is not an independent trial and must not be used as the active arm of the paired comparison.
+The earlier [INTERPRETIVE-PASS-02.md](../session-thread-mining/experiments/rss-flat-source/INTERPRETIVE-PASS-02.md) remains an exploratory application in a continuing context, produced before the current relational revision. It is not an independent trial and must not be used as either arm of the paired comparison.
 
 **Status: prepared, not executed.** No controlled comparative effect has yet been observed.
 
