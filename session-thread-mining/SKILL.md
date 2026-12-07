@@ -1,9 +1,9 @@
 ---
 name: session-thread-mining
 description: Extracts, chunks, and analyses AI conversation sessions while preserving source structure, observation position, traversal, independent observer analyses, provenance, and reconstructability.
-version: "1.2.0"
+version: "1.3.0"
 metadata:
-  version: "1.2.0"
+  version: "1.3.0"
   policy_revision: "2.3"
 ---
 
