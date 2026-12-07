@@ -197,6 +197,14 @@ These are investigation questions, not requirements to be filled by assumption.
 
 ## 7. Resumption instructions
 
+### 7.1 Re-entry invariant — recover the methodological move, not just the task label
+
+The task framing in Section 5 is provisional and must not be allowed to narrow the investigation to “third-observer reconstruction” as an end in itself. With a flattened source, reconstructing a third-observer position is a means imposed by the loss of explicit interactional structure: it provides a way to recover a structured representation in AI interpretive space from the material that remains. The investigation is still concerned with whether that representation supports construction of TLR and RSR, where their reconstructive or lineage requirements remain insufficient, and whether AI-inferred supplementation can responsibly bridge any identified gap.
+
+On resumption, recover the established meanings and relationships of AOR, TLR, RSR, and RSS from Sections 2–3 and their referenced project context; do not treat the acronyms as fresh labels or convert them into a generic sequence of operations. Keep the preservation targets distinct: emergence pathway, lineage conditions, reconstructive sufficiency, and the ecology that allows specification and reconstruction to continue. Observe what the source makes possible in this terrain rather than importing distinctions as universal requirements.
+
+Use the three-way distinction in Section 3.3 throughout: source-supported reconstruction, AI-inferred supplementation, and unresolved insufficiency. Inference may be explored as a candidate bridge only after the insufficiency it addresses is made explicit; it must retain its own provenance, assumptions, and validation status and must not be attributed retrospectively to the source. Do not assume that a third-observer reconstruction, a plausible inferred bridge, or a well-formed chunk is by itself a sufficient TLR or RSR.
+
 1. Read this trace.
 2. Read [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md) and its [test landscape](../cross-terrain-structural-chunking/TEST-LANDSCAPE.md).
 3. Read [CHUNKING-APPLICATION.md](CHUNKING-APPLICATION.md), then the conceptual [README.md](README.md).
