@@ -46,6 +46,8 @@ The supplied RSS Markdown document is the current flattened source specimen. The
 
 A substantive working reconstruction is now recorded in [Session Thread Mining — RSS Flat-Source Reconstruction](../session-thread-mining/experiments/rss-flat-source/RECONSTRUCTION.md). It identifies the expressed observer position, a locally recoverable opening A–B relationship, the document's non-linear editorial structure, and active insufficiencies that should condition further interpretation. The record remains qualified: it does not recover full speaker attribution, chronology, branches, or a complete historical TLR.
 
+A task-sufficient C-facing representation is available in [IMPORT.md](../session-thread-mining/experiments/rss-flat-source/IMPORT.md), with its subsequent application recorded in [INTERPRETIVE-PASS-02.md](../session-thread-mining/experiments/rss-flat-source/INTERPRETIVE-PASS-02.md). These records demonstrate a bounded interpretive continuation, not a controlled test of active-gap effects.
+
 The investigation should establish:
 
 - what evidence in the document supports identifying a third observer position;
