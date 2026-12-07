@@ -16,19 +16,15 @@ The **investigative ecology** is the evolving field being maintained: distinctio
 
 It is not equivalent to a particular database, graph, collection of notes, diagram, agent memory, or snapshot. Any such representation may preserve or expose aspects of the ecology, but must remain open to challenge and revision.
 
-### Situated interpretive activity
-
-Interpretive activity occurs from an observer position, with a particular purpose, available context, and moment in the investigation. It can discover, test, challenge, and revise relationships in the ecology.
-
-The activity is not reducible to the representation of the ecology. Externalising relational structure does not require externalising, fixing, or prescribing the interpretive process that engages with it.
-
-### Projection
+### Producing situated projections
 
 A **projection** is a situated representation produced from some part of the ecology, from a particular observer position, for a particular purpose and at a particular time.
 
-A projection may select, emphasise, connect, qualify, or omit features. Those choices matter. Different projections need not have identical scope or form, and no projection should be treated as the ecology itself.
+The production of a projection is an interpretive activity: it selects, emphasises, connects, qualifies, or omits features in relation to its observer position and purpose. Different projections need not have identical scope or form, and no projection should be treated as the ecology itself.
 
-Possible forms are open: explanatory records, relational diagrams, linked notes, structured data, or other representations may be useful in different circumstances. No form is currently mandatory.
+The activity that produces a projection need not itself be externalised, fixed, or prescribed merely because the ecology and its relationships are externally represented. The projection is an inspectable result; the process of producing it remains open to the observer and the circumstances of investigation.
+
+Possible projection forms are open: explanatory records, relational diagrams, linked notes, structured data, or other representations may be useful in different circumstances. No form is currently mandatory.
 
 ### Aggregate reconstructive sufficiency
 
@@ -49,6 +45,8 @@ Maintenance of the ecology and production of projections are distinguishable con
 - comparing projections may reveal differences in observer position, purpose, or available evidence;
 - a future observer may challenge a projection and revise the ecology or produce a further projection;
 - accumulated projections may become more or less sufficient as the investigation changes.
+
+This distinction does not require the projection-producing activity to become a separately maintained or prescribed system component.
 
 These are possible relationships, not a fixed workflow. The investigation should observe how they operate rather than prescribe an order.
 
