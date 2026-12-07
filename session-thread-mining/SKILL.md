@@ -590,14 +590,14 @@ These are coexisting possibilities, not mandatory stages or a universal gap taxo
 When preparing or using an import:
 
 1. Preserve the insufficiency and its relationship to the surviving structure, not just the fact that something is missing.
-2. Carry forward its consequence, interpretive role (if one is warranted), and continuing prompt or constraint.
+2. Preserve whatever consequence or continuing relevance is supported. It may be useful to retain a tension, question, or constraint, but do not assign one in advance or require a prompt for every gap.
 3. Allow the next interpretation to propose, reject, compare, or leave candidate completions unresolved.
 4. Record which new distinctions, questions, candidate relationships, or constraints actually emerged in response.
 5. Revisit the representation when those effects expose a new relationship or a different insufficiency.
 
 This creates a recursive relationship between reconstruction and interpretation. The imported representation can influence subsequent reasoning; subsequent reasoning can expose changes needed in the representation. Do not confuse this induced interpretive topology with historical source structure, and do not claim a trajectory effect merely because the prompt was included.
 
-A useful test is to compare two imports of the same source-supported material and investigative question: one that records an insufficiency only as missing information, and one that also carries its structural position and intended interpretive role. Observe whether the latter changes the distinctions, candidate completions, questions, alternatives, or premature closures in the resulting interpretation. Keep the comparison qualitative and inspect the actual outputs; do not assume a fixed score or that one treatment must always be superior.
+Where the effect of a representation is in question, compare versions that preserve the same source-supported material but arrange or carry unresolved relations differently. Observe what actually changes in the resulting interpretation: distinctions, questions, candidate completions, alternatives, attention, or closure. The comparison is one possible probe, not a required stage or universal test. Keep it qualitative, inspect the outputs, and do not assume that a more explicit treatment is always superior.
 
 If later evidence supports or contradicts a candidate, add that evidence with its own provenance and update the candidate's status. Do not retrospectively reclassify the original inference as source content. Preserve the history of the inference and the evidence that changed its status.
 
@@ -709,7 +709,7 @@ Artifact names may be adapted to the project, but the logical separation should 
 | Intentional analysis | Records inferred intention and communication requirements. |
 | Interactional observation register | Records A, B, and independent C interpretations with provenance. |
 | Imported interpretive context | Records the scoped source and analysis references made available for further AI interpretation, including exclusions and limitations. |
-| Insufficiency register | Records unsupported or indeterminate elements, why they matter, what evidence could resolve them, and any continuing interpretive role. |
+| Insufficiency record or register | Where useful, preserves unresolved matters, their relationships and consequences, and evidence that could resolve or challenge them. A separate register is not required when the working analysis already preserves these adequately. |
 | Supplementation register | Records candidate AI-inferred responses linked to the insufficiencies they address, with reasoning and evidential status. |
 | Corroboration record | Records independent evidence that supports, challenges, or changes the status of a candidate without rewriting its origin. |
 | Cross-observer comparison | Records agreements, tensions, and contradictions. |
@@ -795,9 +795,9 @@ Check for:
 - summary collapse;
 - provenance loss;
 - position drift;
-- whether an applicable collapse-warning profile was checked against observable signals;
-- whether a detected warning was linked to a preserved tension and an appropriate discipline re-entry point;
-- whether the effect of re-entry was observed rather than assumed;
+- whether the interpretation has prematurely narrowed, substituted a representation for its subject, lost relevant provenance, or drifted from its stated observer position;
+- where such a pressure materially affected the analysis, what evidence exposed it and what changed in response;
+- whether the change actually improved or merely redirected the interpretation;
 - retrospective certainty;
 - branch omission;
 - confusion between correction and historical intent;
@@ -815,7 +815,7 @@ Where the optional C interpretive extension is used, verify:
 - Is each material insufficiency linked to the source limitation and the consequence it creates?
 - Is each candidate supplementation linked to the insufficiency it addresses?
 - Are material insufficiencies represented with their structural position and consequences, rather than only as missing-item labels?
-- Where an insufficiency is intended to remain active, is its interpretive role and continuing prompt or constraint preserved?
+- Where an unresolved matter continues to affect interpretation, is the relevant relationship and consequence preserved without imposing an unneeded role or prompt?
 - Has any claimed effect on subsequent interpretation been observed in the resulting output, rather than inferred from the presence of a prompt?
 - Are reasoning, assumptions, alternatives, and validation needs recorded?
 - Can a reader distinguish unverified inference from independently corroborated evidence?
@@ -906,7 +906,7 @@ A session-mining operation is complete only when its requested scope has been ex
 | Interactional analysis | A/B source relationship and independent C interpretation retained where applicable |
 | Interpretive import | Where requested, imported scope, references, exclusions, and limitations recorded; otherwise explicitly not performed |
 | Insufficiency handling | Material gaps recorded with consequences and resolution evidence; where useful, their active interpretive role and continuing constraints are preserved, or explicitly not applicable |
-| Collapse diagnostics | Where the terrain supplies a diagnostic profile, record observable warning signals, the tension/control surface, the selected discipline re-entry and action, and feedback on whether the warning diminished, persisted, or was reclassified; otherwise explicitly not applicable |
+| Interpretive responsiveness | Where material interpretive pressure or distortion affected the work, can the analysis show what exposed it and how the interpretation changed? Do not require a separate diagnostic profile or record when the evidence is adequately preserved in the analysis itself. |
 | Interpretive feedback | Where C interpretation is in scope, record what the imported representation actually changed or exposed and whether the reconstruction was revised in response |
 | Supplementation | Candidate inferences remain separately attributable and evidentially qualified; no candidate is required |
 | Corroboration | Independent supporting or challenging evidence is traceable and does not rewrite the origin of an inference |
