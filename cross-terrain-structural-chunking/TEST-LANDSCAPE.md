@@ -1,12 +1,23 @@
 # Cross-Terrain Structural Chunking — Test Landscape
 
-## 1. Purpose
+## 1. Current investigative objective
 
-This document records candidate sources and terrains for investigating whether the shared structural-chunking capability is reusable without imposing a universal chunk schema or accumulating terrain-specific recipes.
+The current objective is to reconstruct a **third observer position from a flattened source document**. The immediate investigation concerns what can be recovered about that observer's distinctions, relationships, interpretive development, and position from the content that remains available after flattening.
 
-It is a test landscape, not a source-format specification, parser plan, or assertion that the listed structures are present. Each candidate must be inspected in its actual form before its properties are described as evidence.
+This is distinct from parsing an export format to recover the original conversation's encoded structure. The two tasks may eventually inform one another, but neither should be treated as a prerequisite for the other:
 
-## 2. Distinguish terrain from representation
+- **Third-observer reconstruction from flattened material:** recover an observer position and its development from the supplied document, while distinguishing source-supported evidence, reconstruction, interpretation, inference, and unresolved insufficiency.
+- **Export-structure parsing:** inspect a serialization for explicitly represented message identities, branches, parent/child relationships, metadata, and other source-level structure.
+
+A flattened source may have lost original interactional lineage while retaining material sufficient to reconstruct aspects of a third observer position. Conversely, an export with rich structural metadata does not automatically reveal that observer position.
+
+The current task is the first. Export-structure parsing is a later, separate investigation and must not displace or redefine the present objective.
+
+## 2. Purpose and scope of this landscape
+
+This document records candidate sources and terrains for investigating structural reconstruction and task-sufficient representation. It is not a source-format specification, parser plan, or assertion that listed structures are present. Each candidate must be inspected in its actual form before its properties are described as evidence.
+
+## 3. Distinguish terrain from representation
 
 Do not conflate:
 
@@ -18,7 +29,7 @@ Do not conflate:
 
 Different serializations may represent the same terrain. Conversely, the same file format may carry material from different terrains. Format boundaries and source-unit boundaries are evidence and navigation aids; they do not automatically determine analytical chunk boundaries.
 
-## 3. Candidate landscape
+## 4. Candidate landscape
 
 | Candidate | Status | Investigative focus | Known limitation at present |
 |---|---|---|---|
@@ -29,21 +40,31 @@ Different serializations may represent the same terrain. Conversely, the same fi
 
 The two conversation-export candidates are distinct representations/serializations of conversation sessions, not automatically distinct terrains. Scientific papers provide a contrasting terrain. The curated Markdown document is a particular representation whose relationship to its source history must be established.
 
-## 4. Exploratory RSS Markdown exercise
+## 5. Current flattened-source investigation
 
-The RSS Markdown document has been used for a preliminary structural exercise. It supports investigation of conceptual development across non-contiguous textual regions, repeated and revised formulations, preservation distinctions, and the relationship between a methodology and its operationalization.
+The supplied RSS Markdown document is the current flattened source specimen. The immediate task is not simply to chunk its conceptual content: it is to investigate whether and how a third observer position can be reconstructed from the flattened material.
 
-The exercise should be characterized narrowly:
+The earlier exercise proposed purpose-relative groupings around RSS methodology, preservation targets, and development-partner operationalization. That work is preliminary structural observation; it should not be treated as having completed the present third-observer reconstruction objective. Revisit the source with that objective explicit.
 
-- it concerns the supplied curated Markdown representation;
-- it can examine content structure and purpose-relative selection;
-- it does not establish the original message sequence, speaker attribution, timestamps, or branch structure;
-- it does not validate message-level A–B reconstruction, C import, or the complete Session Thread Mining procedure;
-- proposed analytical groupings are purpose-relative candidates, not a canonical RSS chunk schema.
+The investigation should establish:
 
-Any retained test record should preserve exact source references, boundary rationale, dependencies, exclusions, uncertainty, and the investigative purpose. A concise representation must not erase the earlier formulations or qualifications needed to understand how a later formulation developed.
+- what evidence in the document supports identifying a third observer position;
+- which distinctions, relationships, questions, corrections, or interpretive developments belong to that position;
+- how the position relates to the source material and any represented A–B interaction, without assuming unavailable turn-level attribution;
+- what can be reconstructed, what is interpretation or inference, and what remains indeterminate;
+- what analytical representation would preserve that observer position and its development for a stated downstream purpose.
 
-## 5. Comparative investigation
+Do not infer original speaker attribution, message order, or branch lineage from editorial arrangement alone. The flattened document may preserve conceptual or interpretive traces while omitting interactional provenance.
+
+Any analytical chunks should be constructed in service of this reconstruction objective, with source references, boundary rationale, dependencies, exclusions, uncertainty, and observer position retained. Chunking is a means of preserving the reconstructed third-observer position, not a replacement objective.
+
+## 6. Later comparative investigations
+
+The order of investigation is deliberate:
+
+1. First, pursue third-observer reconstruction from the current flattened RSS source.
+2. If useful to challenge or extend that work, examine another flattened document or a scientific paper as a contrasting source/terrain. Such work should have its own stated reconstruction question; do not assume the third-observer distinctions transfer unchanged.
+3. Only after the flattened-source investigation(s), consider parsing official ChatGPT or DeepSeek exports to inspect encoded conversation structure. These are optional later tests, not prerequisites for the current objective.
 
 For each actual specimen:
 
@@ -56,9 +77,9 @@ For each actual specimen:
 7. Assess reduction and sufficiency together against the stated purpose.
 8. Record what the specimen reveals about the local terrain/representation and what, if anything, genuinely challenges or supports the shared capability.
 
-Where related content is available in multiple representations, compare what each explicitly encodes, what each leaves implicit, and what an observer must reconstruct. Do not designate one representation as the universal ground truth merely because it is more structured.
+Where related content is available in multiple representations, compare what each explicitly encodes, what each leaves implicit, and what an observer must reconstruct. Do not designate one representation as the universal ground truth merely because it is more structured. Export-format parsing remains last in the current test order.
 
-## 6. Shared capability versus local responsibility
+## 7. Shared capability versus local responsibility
 
 The shared capability should remain concerned with:
 
@@ -72,7 +93,7 @@ The shared capability should remain concerned with:
 
 Local applications or adapters may own format-specific parsing, schemas, extraction procedures, document-specific conventions, and implementation details. A local observation should feed back into the shared capability only when it supports a genuinely reusable concern or exposes a counterexample or limitation. Cross-terrain scope does not authorize direct transfer of terrain-specific distinctions.
 
-## 7. Open questions
+## 8. Open questions
 
 - What does each actual representation preserve explicitly, and what is only recoverable through interpretation?
 - How should editorial transformations and lossy serialization be recorded?
