@@ -86,11 +86,11 @@ Continue from this representation; do not merely summarize or restate it.
 
 Investigate:
 
-1. What additional relationships, distinctions, or pressures become visible when the observer position, chunk dependencies, and the interacting constraints in Section 6 are considered together?
-2. Which candidate completions are useful to explore, and which gaps should remain deliberately unresolved?
-3. How do G1 and G2 jointly constrain historical reconstruction, and how does G2's partial ordering alter traversal?
+1. What additional relationships, distinctions, or pressures become visible when the observer position, chunk dependencies, and unresolved matters are considered together?
+2. Which candidate completions are useful to explore, and which matters should remain unresolved?
+3. How does the explicit older-discussion marker constrain traversal and interpretation?
 4. What further conditions might be necessary for the development-partner prompt to influence a clean-session model as intended?
-5. What would constitute observable evidence that this representation changes subsequent reasoning, and what context conditions (including G5) would that evidence actually test?
+5. What would constitute observable evidence that this representation changes subsequent reasoning, and what context conditions would that evidence actually test?
 6. Does this reconstruction provide sufficient material for a provisional TLR and RSR, and where do their requirements diverge?
 
 Maintain the following separations:
@@ -99,7 +99,7 @@ Maintain the following separations:
 - C interpretation versus historical A/B contributions;
 - candidate supplementation versus source recovery;
 - intended prompt behaviour versus observed model behaviour;
-- unresolved evidential status versus an insufficiency's continuing interpretive activity.
+- unresolved evidential status versus any continuing effect on interpretation.
 
 Use learned patterns and domain knowledge to propose candidate bridges where useful, but do not claim access to particular training examples or treat model plausibility as historical corroboration.
 
