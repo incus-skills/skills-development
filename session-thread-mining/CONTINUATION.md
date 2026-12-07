@@ -152,6 +152,12 @@ The next task is to test the new separation against an actual conversation expor
 
 A contrasting terrain may later be used as a perturbation to challenge claims of cross-terrain reuse. Do not delay the conversation-terrain test until a second terrain is selected, and do not treat a successful session example as proof of generality.
 
+### 5.1 Source availability constraint
+
+A Library search was performed for a suitable conversation-session export or equivalent source artifact. No relevant export was found. The empirical test has therefore not been performed.
+
+The next test requires an actual export selected or supplied for this purpose. Do not substitute partial remembered excerpts, a flattened summary, or unrelated project files and describe them as an export. If a partial transcript is deliberately selected as the source, declare that scope and its missing structural information before assessing chunk adequacy.
+
 ## 6. Questions deliberately left open
 
 - What forms of structure are load-bearing for different investigative purposes, and how can they be observed without imposing a universal schema?
@@ -171,7 +177,7 @@ These are investigation questions, not requirements to be filled by assumption.
 2. Read [Cross-Terrain Structural Chunking](../cross-terrain-structural-chunking/SKILL.md).
 3. Read [CHUNKING-APPLICATION.md](CHUNKING-APPLICATION.md), then the conceptual [README.md](README.md).
 4. Read the operational [SKILL.md](SKILL.md), now version `1.1.0`, and verify that its conversation-specific procedure remains consistent with the shared capability.
-5. Resume with Section 5: inspect an actual session export and test task-sufficient structural representation, especially across non-adjacent turns.
+5. Obtain or select an actual conversation export, then resume with Section 5: inspect its structure and test task-sufficient representation, especially across non-adjacent turns. The export is not currently present in the Library.
 6. Preserve the distinctions in Sections 1–3 and update this trace only when repository state or the investigation's position materially changes.
 
 Do not claim parser implementation, automated import, operational validation, or cross-terrain generality. Do not convert the shared capability into a universal chunking recipe or a catalogue of terrain-specific strategies.
