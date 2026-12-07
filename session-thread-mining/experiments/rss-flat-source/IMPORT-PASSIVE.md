@@ -80,7 +80,7 @@ The following limitations are retained as unresolved information. Their conseque
 
 - **What is unresolved:** whether a clean-session model actually changes its interpretive behaviour when primed with this prompt.
 - **Why it matters:** the prompt's intended function is explicit, but intention is not demonstrated effect.
-- **Resolution evidence:** paired applications with the same source and task, varying only whether the prompt/active-gap representation is supplied.
+- **Resolution evidence:** a matched comparison of subsequent interpretations under controlled context conditions.
 
 ### G5 — MFHIS pre-alignment dependency
 
