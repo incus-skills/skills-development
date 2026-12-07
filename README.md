@@ -13,6 +13,7 @@ This repository is independent of any one skills tree. In particular, it does no
 - **Portable diagram-policy skill** — an operational procedure that applies the diagram policy.
 - **Cross-terrain structural chunking skill** — a reusable capability for observing load-bearing structure and constructing task-sufficient representations without assuming a universal chunking schema or accumulating terrain-specific recipes.
 - **Portable session-thread-mining skill** — a conversation-terrain investigation and procedure for preserving source structure, observer relationships, provenance, and reconstructability, applying the shared structural-chunking capability.
+- **Investigative ecology and substrate-affordance investigations** — separate but related inquiries into maintaining an evolving investigative ecology and examining existing substrates for adoptable, extensible, or informative affordances.
 - **Domain-scoped policies** — reusable normative requirements with an explicit subject, applicability boundary, provenance, adoption conditions, and validation expectations.
 - **Portable content-emission skill** — an operational procedure for applying the heredoc and content-emission policy.
 - **Contribution and validation practice** — how changes are assessed and how uncertainty is recorded.
@@ -32,6 +33,9 @@ This repository is independent of any one skills tree. In particular, it does no
 | [session-thread-mining/SKILL.md](session-thread-mining/SKILL.md) | Portable procedure for conversation source inspection, observation-point selection, traversal, independent observer analysis, A–B–C interpretation, reconciliation, and validation |
 | [session-thread-mining/CHUNKING-APPLICATION.md](session-thread-mining/CHUNKING-APPLICATION.md) | Conversation-specific application of the shared chunking capability; separates messages as source units from purpose-bounded analytical chunks |
 | [session-thread-mining/CONTINUATION.md](session-thread-mining/CONTINUATION.md) | Dated continuation trace recording the conceptual position, repository history, next investigation, and unresolved questions |
+| [investigations/README.md](investigations/README.md) | Separates the current investigative-ecology inquiry from the independent examination of possible substrates |
+| [investigations/investigative-ecology/README.md](investigations/investigative-ecology/README.md) | Working distinctions between the maintained ecology, situated interpretive activity, projections, and aggregate reconstructive sufficiency |
+| [investigations/substrate-affordances/README.md](investigations/substrate-affordances/README.md) | Exploratory examination of substrate affordances without committing to a product metaphor, stack, or architecture |
 | [heredoc/POLICY.md](heredoc/POLICY.md) | Proposed general-purpose heredoc and content-emission requirements for adopting scripts and projects |
 | [heredoc/SKILL.md](heredoc/SKILL.md) | Portable skill for filesystem emission, terminal reporting, and standalone `emit_*` scripts |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Contributor workflow and review expectations |
