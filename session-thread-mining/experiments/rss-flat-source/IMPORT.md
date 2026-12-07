@@ -84,7 +84,7 @@ These are not passive missing-item notes. Carry their structural position, inter
 - **What is unresolved:** whether a clean-session model actually changes its interpretive behaviour when primed with this prompt.
 - **Why it matters:** the prompt's intended function is explicit, but intention is not demonstrated effect.
 - **Keep active:** formulate behavioural probes; attend to what the model notices, preserves, questions, infers, and prematurely closes.
-- **What could resolve it:** paired applications with the same source and task, varying only whether the prompt/active-gap representation is supplied.
+- **What could resolve it:** a matched comparison of subsequent interpretations under controlled context conditions.
 
 ### G5 — MFHIS pre-alignment dependency
 
