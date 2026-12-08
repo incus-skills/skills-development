@@ -2,6 +2,8 @@
 
 **Status:** Initial, single-observer audit record. The application and findings are provisional; no skill changes are made by this record.
 
+A separate planned paper-source experiment is specified in [PAPER-APPLICATION-EXPERIMENT.md](PAPER-APPLICATION-EXPERIMENT.md). It applies CTSC to a flattened presentation paper and uses OE-skills to observe the method and its resulting structure. It is not a continuation of the RSS-source application recorded below, and it has not yet been run.
+
 ## Investigative purpose
 
 Examine whether Cross-Terrain Structural Chunking (CTSC) and Session Thread Mining (STM) do what their specifications say they do, and identify improvement opportunities, by applying both to a flattened source document while observing the skills themselves from an OE-informed meta position.
