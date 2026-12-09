@@ -123,3 +123,19 @@ Accordingly:
 - do not claim that the new observer's state is the original Observer C state.
 
 **Protocol boundary:** a new observer position interpreting a representation of a prior observer state constitutes a new observer state. Relatedness of the states does not establish identity or uninterrupted continuity.
+
+
+## 9. Parallel branching experiment
+
+The three-condition parallel branching experiment is specified in [BRANCHING-EXPERIMENT.md](BRANCHING-EXPERIMENT.md). It distinguishes:
+
+1. **Non-continuation:** continue the source investigation from a new observer position, treating the result as information rather than an extension of Observer C.
+2. **Recursive reapplication:** apply AOR, TLR, RSR, and RSS to the represented prior state as a new terrain, developing a new cognitive trajectory with constraints appropriate to the new recursive level.
+3. **Control:** impose the assumption that the branch effectively continues Observer C, in order to examine material consequences of that assumption.
+
+All three branches must originate from the same clean-session reference state. Their prompts and expected result paths are recorded in the branching experiment specification. The original C0–C7 record remains unchanged.
+
+Each response must be preserved as a separate, attributable repository artifact. The clean/orchestrating session is responsible for capturing and verifying the complete response. If it cannot access a branch response directly, it must not reconstruct or summarise it; the producing branch may persist the exact response itself, or the inability to persist must be recorded explicitly. No manual transcription or cross-branch blending is to be treated as equivalent to the original response.
+
+The platform's branch-inheritance conditions remain partly unobservable. A shared visible starting point does not prove identical internal context. This uncertainty applies to all three arms and must qualify causal comparison.
+
