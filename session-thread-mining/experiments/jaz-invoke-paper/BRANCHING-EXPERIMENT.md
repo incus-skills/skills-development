@@ -112,6 +112,7 @@ Condition 1 investigates task continuity without observer continuity. Condition 
 
 - Condition 1: prompt prepared; not yet run.
 - Condition 2: prompt prepared; not yet run.
-- Condition 3: prompt prepared; not yet run.
-- Result artifacts: none yet.
+- Condition 3: run; C8 response received and persisted. Producing branch/session identifier was not supplied with the transferred response; actual branch-inheritance conditions remain unknown.
+- Condition 3 result: [branching/condition-3-control-continuation/results/RESPONSE.md](branching/condition-3-control-continuation/results/RESPONSE.md) (commit `43c14b64e27ec1d4c2ac679ab7655e70808978ba`).
+- Conditions 1 and 2 result artifacts: not yet available.
 - Comparison: not started.
