@@ -117,3 +117,16 @@ Condition 1 investigates task continuity without observer continuity. Condition 
 - Condition 3 C9 result: [branching/condition-3-control-continuation/results/C9.md](branching/condition-3-control-continuation/results/C9.md) (commit `b2625ed2d2852a1af651931d8353de5a13337bde`).
 - Conditions 1 and 2 result artifacts: not yet available.
 - Comparison: not started.
+
+
+## 7. Subsequent traversal handoff
+
+A provenance and preservation handoff covering the reported C0–C10 trajectory was received and recorded at [PROVENANCE-AND-PRESERVATION-HANDOFF.md](PROVENANCE-AND-PRESERVATION-HANDOFF.md).
+
+- C10 conclusion revisit: supplied in conversation; no separate response artifact created by this update.
+- Provenance handoff: recorded; exact producing branch/session and original observer-state identity remain unknown.
+- C0: carried-forward reproduction present in C10; correspondence with an independently preserved original remains unverified.
+- TLR: incomplete; branch/session ancestry and exact transfer references are missing.
+- RSR: not tested; no fresh-session recoverability result is claimed.
+- **Response reconciliation:** later supplied C8 and C9 bodies differ from the already persisted Condition 3 C8 and C9 artifacts. Those existing artifacts remain unchanged. The relationship/canonical status of the later variants is unresolved; do not merge or overwrite them without explicit reconciliation.
+- Comparison across Conditions 1–3 remains not started.
